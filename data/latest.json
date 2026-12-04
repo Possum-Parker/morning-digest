@@ -1,273 +1,300 @@
 {
-  "headline": "A rough day across the board — PLS.AX shed 5.3% and TTWO tumbled 4.6% last night, while the ASX 200 managed a small gain despite most of your holdings closing lower.",
+  "headline": "Roosters win the NRL Grand Final in a thriller; MSFT slid 3% last night on outage concerns while PLS copped a rough day on the ASX, dropping 5.3% to close at $2.70.",
   "portfolio": {
     "movers": [
       {
         "ticker": "PLS.AX",
         "name": "Pilbara Minerals",
         "change_pct": -5.26,
-        "note": "Pilbara had a rough session today, dropping 5.3% to $2.70. No specific catalyst emerged in the news, but lithium stocks remain under sustained pressure as global lithium prices stay weak and demand from EV makers hasn't recovered enough to support margins. The stock is now down nearly 60% on your total investment — a painful reminder of how tough the lithium cycle has been."
-      },
-      {
-        "ticker": "TTWO",
-        "name": "Take-Two Interactive",
-        "change_pct": -4.62,
-        "note": "Take-Two fell 4.6% last night to US$229.20. The drop appears tied to broad tech sector softness, with no single catastrophic news item. Interestingly, the company accidentally confirmed GTA VI is coming to PC while issuing takedown notices against unofficial port projects — a positive signal for long-term revenues, though the market shrugged."
+        "note": "PLS had a tough session today, dropping 5.3% to close at $2.70. No specific news catalyst in the data, but lithium stocks continue to face headwinds from soft global lithium prices and subdued EV demand. This is a continuation of the broader weakness that has pushed the position down nearly 60% from its invested cost."
       },
       {
         "ticker": "MSFT",
         "name": "Microsoft",
-        "change_pct": -1.98,
-        "note": "Microsoft slid 2% last night to US$467.11. Reports surfaced that a recent Microsoft outage could cost the company nearly half a billion dollars in lost revenue, which likely weighed on sentiment. Despite the dip, the long-term AI and cloud story remains intact, and the stock is still up 5.4% on your total investment."
+        "change_pct": -3.09,
+        "note": "Microsoft fell 3.1% last night to $452.68 USD. A reported outage made headlines, with one estimate putting the revenue cost at close to half a billion dollars. That spooked investors who already had tech stocks under pressure on the NASDAQ's tough night."
       },
       {
         "ticker": "GXAI.AX",
         "name": "Global X AI ETF",
         "change_pct": -1.5,
-        "note": "GXAI dropped 1.5% today to $15.71, tracking broader weakness in US tech names like Microsoft. The ETF holds a basket of AI-exposed companies globally, so when big names like MSFT have an off night, GXAI follows. Down 16.8% on your total investment — the AI theme has been rocky short-term."
+        "note": "GXAI slipped 1.5% today to $15.71, tracking weakness in US tech from last night. The ETF's underlying AI-focused holdings reflect the same NASDAQ pullback that hit Microsoft and Google hard overnight."
+      },
+      {
+        "ticker": "GOOG",
+        "name": "Alphabet (Google)",
+        "change_pct": -1.32,
+        "note": "Google fell 1.3% last night to $283.95 USD, dragged down by broader NASDAQ selling. Analysts remain constructive on the stock — one prediction piece out yesterday suggested Alphabet could deliver 30% gains over the next 12 months — but last night was a risk-off session for big tech."
       },
       {
         "ticker": "VGE.AX",
         "name": "Vanguard Emerging Markets ETF",
         "change_pct": -1.12,
-        "note": "VGE fell 1.1% today to $91.11, dragged lower partly by a weaker Australian dollar (which makes AUD-hedged returns less attractive) and ongoing uncertainty in emerging markets. JPMorgan's 2027 outlook flagged monetary tightening as the biggest risk to emerging markets — that's the headwind here."
+        "note": "VGE dipped 1.1% today to $91.11, with emerging markets feeling the pressure of a weaker AUD and broader global risk-off sentiment. The OECD's warnings about AI-driven market risks and ongoing Middle East tension are weighing on higher-risk assets like EM equities."
       },
       {
         "ticker": "VTS.AX",
         "name": "Vanguard US Total Market ETF",
         "change_pct": -0.58,
-        "note": "VTS slipped 0.6% today to $548.02, reflecting last night's mixed US session where the S&P 500 was essentially flat. The AUD also fell today, which is a mild tailwind for unhedged US-denominated holdings like VTS in the medium term. Still up 6.3% on your total investment."
-      },
-      {
-        "ticker": "GOOG",
-        "name": "Alphabet Inc. (Google)",
-        "change_pct": -0.26,
-        "note": "Google edged down 0.3% last night to US$287.74 — essentially flat on the session. Analysts at 24/7 Wall St. published a bullish piece arguing Alphabet could deliver 30% gains over the next 12 months, citing AI-driven ad growth. No bad news here; this is just noise."
+        "note": "VTS eased 0.6% today to $548.02, reflecting last night's US selloff. The S&P 500 and NASDAQ both fell meaningfully overnight, pulling this broad US market ETF lower when it priced in on the ASX today."
       },
       {
         "ticker": "VDHG.AX",
         "name": "Vanguard Diversified High Growth ETF",
         "change_pct": -0.19,
-        "note": "VDHG barely moved today, dipping just 0.2% to $77.35. Growth-focused ETFs like VDHG actually attracted over $1 billion in net inflows recently according to InvestorDaily, showing investors are still backing the long-term growth theme. Essentially flat on your total investment — steady as she goes."
+        "note": "VDHG slipped just 0.2% today to $77.35 — its diversification across asset classes and geographies cushioned it from the sharper tech falls. Growth-focused ETFs continue attracting strong inflows ($1.02bn in net inflows recently), which is a healthy sign for the long-term thesis."
       },
       {
         "ticker": "DHHF.AX",
         "name": "DHHF.AX",
         "change_pct": -0.14,
-        "note": "DHHF was almost perfectly flat today, down just 0.1% to $42.66. No specific news to report — this diversified ETF is just drifting with the broader market. Up 2.5% on your total investment; nothing to worry about here."
+        "note": "DHHF barely moved today, down just 0.1% to $42.66. This all-world equities ETF is well-diversified and largely absorbed the day's global volatility without issue. Nothing to worry about here."
+      },
+      {
+        "ticker": "TTWO",
+        "name": "Take-Two Interactive",
+        "change_pct": 0.02,
+        "note": "TTWO was essentially flat last night at $229.24 USD, bucking the broader tech selloff. Big news in the background: a legal filing from Take-Two all but confirmed GTA VI is coming to PC, which is a significant long-term revenue catalyst for the company beyond the console launch."
       }
     ]
   },
   "watch_today": [
     {
-      "title": "PLS.AX: Another painful drop — but hold steady",
-      "detail": "Pilbara fell another 5.3% today to $2.70, now down 60% on your investment. That's a gut-punch number, but the long-term lithium thesis hasn't fundamentally changed — the EV transition is still happening, the cycle will eventually turn. Selling now locks in that loss permanently. Unless your conviction in the lithium story is completely gone, this is a hold. Only consider your exit if you've genuinely given up on the long-term case.",
+      "title": "PLS.AX: Pilbara Minerals under serious pressure — hold for now",
+      "detail": "PLS dropped another 5.3% today to $2.70, taking the total loss on this position to nearly 60%. There's no fresh news catalyst in today's data, but lithium prices globally remain depressed. As a long-term hold, the thesis depends on a lithium price recovery — that hasn't happened yet. The position is small in dollar terms (~$60), so panic-selling locks in a big loss. Sit tight unless you've lost faith in the lithium recovery story entirely.",
       "urgency": "orange",
       "ticker": "PLS.AX",
       "action": "hold"
     },
     {
-      "title": "TTWO: Big drop last night, but GTA VI PC news is actually bullish",
-      "detail": "Take-Two fell 4.6% last night to US$229.20, but here's the thing: in the process of issuing copyright takedown notices, Rockstar/Take-Two accidentally confirmed GTA VI is coming to PC. That's a massive untapped revenue stream on top of the console version. You're still up 6.2% overall. For a long-term buy-and-hold investor, this dip looks more like a buying opportunity than a reason to worry. The long-term story is intact.",
+      "title": "MSFT: Sharp 3% drop last night — long-term case intact",
+      "detail": "Microsoft fell 3.1% last night, partly on news of a major outage estimated to cost nearly half a billion dollars in lost revenue. That sounds scary, but for a company Microsoft's size it's a one-off event, not a structural problem. The long-term AI and cloud story is unchanged. Your position is still slightly up overall (+2.2%). No reason to sell — this is exactly the kind of dip that long-term holders sit through.",
       "urgency": "orange",
-      "ticker": "TTWO",
-      "action": "hold"
-    },
-    {
-      "title": "MSFT: Outage cost news hurt last night — long-term story unchanged",
-      "detail": "Microsoft dropped 2% last night after reports suggested a recent outage could cost nearly $500 million in lost revenue. That's real but not structural — it's a one-off operational hit, not a sign the business is broken. Microsoft's AI and cloud dominance remains the story. You're up 5.4% overall. Sit tight.",
-      "urgency": "green",
       "ticker": "MSFT",
       "action": "hold"
     },
     {
-      "title": "RBA rate hike risk — watch impact on your ASX holdings",
-      "detail": "The RBA governor has spooked markets this week with comments that left the door open to further interest rate rises. At the same time, today's data showed the steepest job losses in five years, which complicates the picture. The mid-year budget update also showed a deteriorating bottom line. If the RBA does hike, it weighs on Australian equities and consumer spending. Worth watching — especially for holdings like VDHG and DHHF which have Australian equity exposure.",
-      "urgency": "orange"
-    },
-    {
-      "title": "GOOG: Analyst sees 30% upside over 12 months",
-      "detail": "Despite the small dip last night, 24/7 Wall St. published a bullish piece arguing Alphabet could gain 30% in the next year, driven by AI-powered advertising growth and the ongoing strength of Google Cloud. You're currently down 6.4% on a small position. No action needed — this reinforces the hold case.",
-      "urgency": "green",
-      "ticker": "GOOG",
+      "title": "GXAI.AX: AI ETF sliding — patience required",
+      "detail": "GXAI is down 1.5% today and sits 16.8% below your invested cost. The AI sector is going through a volatile patch — the NASDAQ dropped 2.2% last night and AI stocks bore the brunt. The long-term AI investment theme remains very much alive (AWS re:Invent announcements, ongoing AI tool launches), but this ETF needs US tech to stabilise. Hold — don't add right now while the sector is in a choppy patch.",
+      "urgency": "orange",
+      "ticker": "GXAI.AX",
       "action": "hold"
     },
     {
-      "title": "Gold drops 2.8% — watch for safe-haven shift",
-      "detail": "Gold fell sharply last night, down 2.8% to US$3,665/oz. This is worth watching as a signal — gold often falls when investors feel confident and move into riskier assets. If geopolitical tensions (Ukraine, Middle East) escalate, gold could spike back quickly. No direct portfolio impact, but a useful macro indicator to keep an eye on.",
+      "title": "TTWO: GTA VI PC version all but confirmed — positive for long-term holders",
+      "detail": "Take-Two's own legal filings (DMCA takedown notices) have inadvertently confirmed that GTA VI will be coming to PC, not just consoles. This massively expands the addressable market for the game. TTWO was flat last night but this is genuinely good news for the long-term investment thesis. Your position is up 6.2% overall. Hold — and this news makes the case to keep holding even stronger.",
+      "urgency": "green",
+      "ticker": "TTWO",
+      "action": "hold"
+    },
+    {
+      "title": "RBA rate decision in focus — watch AUD and your portfolio",
+      "detail": "Markets are buzzing about whether the RBA (Reserve Bank of Australia) will cut rates or hold at its next meeting. The Aussie dollar dipped 0.6% last night to US$0.6596, partly because traders think the RBA may keep rates on hold for longer than hoped. A weaker AUD lifts the value of your US holdings (GOOG, MSFT, TTWO) in Aussie dollar terms — so it's not all bad news.",
+      "urgency": "orange"
+    },
+    {
+      "title": "OECD warns of AI-driven market crash risk — worth monitoring",
+      "detail": "The OECD (the club of wealthy nations' economic body) today warned that an AI-driven market selloff is one of the biggest risks to global growth. They specifically flagged that if AI investment enthusiasm collapses — think of how the dot-com bubble burst — it could hammer global markets. This is a slow-burn risk, not an immediate sell signal, but it's worth keeping in mind given your exposure to GXAI, GOOG, and MSFT.",
       "urgency": "green"
     }
   ],
   "world": {
-    "summary": "A heavy global news day: Russia escalated strikes on Ukraine, Middle East shipping disruptions continue to mount, tech giants issued an urgent cybersecurity warning over AI, and El Niño is officially set to run well into 2027.",
+    "summary": "Big stories today: tankers hit in the Strait of Hormuz, OECD warns of AI market crash risk, tech giants demand encryption upgrades over AI threats, and a record-breaking El Niño looks set to run well into 2027.",
     "stories": [
       {
-        "title": "German embassy in Kyiv damaged as Russian strikes kill 25 across Ukraine",
+        "title": "Three oil tankers struck by naval mines in Strait of Hormuz — IRGC confirms",
+        "source": "The National",
+        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVlFSaTl5dGlOdVRtQ1dFVkFwMVJmV3NxNHFUd3NwOWNvWmR6YWlteUNlUnhqZDBJWWpDcmFsUDN4Q0hUWnVtX09QTnJLQXMwbE9XNWVwaFNqRVRYSG1ySHBTeVk5eWN4N0hzUzZfakgzWmRweFMyckpKb3k1Ni1JWkhuUktxcFFVczUwYQ?oc=5",
+        "why_it_matters": "Iran's Revolutionary Guard Corps (IRGC) confirmed that three oil tankers were hit by naval mines in the Strait of Hormuz — one of the world's most critical shipping lanes, through which roughly 20% of global oil flows. This comes as Gulf shipping attacks have now topped 150 total incidents. Oil prices actually fell today despite this news, because rising US oil inventories are offsetting the Middle East disruption. But if attacks escalate further, expect oil prices — and your petrol bills — to spike."
+      },
+      {
+        "title": "OECD warns world economy faces AI-driven market crash and Middle East war fallout",
+        "source": "The Guardian",
+        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSEhVRVhaYy12YjNwakljZGRDNVNGNXE5ekxRRGNrRGh4TkZvUHc0Nk05X2ROZXFTUllRcEIwY3VWLWtvTk1vVjZ6UUloanVQc1lfenRYOTBSUzZVeE9SMDJva0pVa3VMS0NSQU5qaXhrTFluU1VlX1hHYUNHZHU5Z3dsTDNfS01zTmYwMVRKeFBfczN3TklFUEdIOA?oc=5",
+        "why_it_matters": "The OECD (the Organisation for Economic Co-operation and Development — basically the economic think tank for the world's wealthiest countries) released a major report today warning that global economic buffers are 'wearing thin'. Their two biggest concerns: an AI investment bubble that could suddenly deflate like the dot-com crash of 2000, and the ongoing Middle East conflict spreading to disrupt global trade and energy supplies. They've raised growth forecasts slightly thanks to the AI investment boom, but warned the same boom could become the next big crisis if sentiment turns."
+      },
+      {
+        "title": "Major tech companies and US cybersecurity agencies issue urgent call to upgrade encryption",
         "source": "BBC",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9meThBYm1lUk16b3haRUlkNEV1UmlVbHBBNzM4aWVQUmVzRl9zWTZUMHlXYXBaUWxqeVFYOTlIOGU1Q0xwOWVvRGxvN1dwOHlLbFVKcGNzVWR5cDg?oc=5",
-        "why_it_matters": "Russia launched a major wave of strikes across Ukraine, killing at least 25 people and wounding many more. Among the buildings damaged was the German embassy in Kyiv — a significant escalation that hits a NATO country's diplomatic presence on Ukrainian soil. Germany is one of Ukraine's biggest military backers, so damaging its embassy carries both symbolic and diplomatic weight. The war shows no sign of winding down heading into the northern hemisphere winter, and ongoing conflict keeps global energy and defence markets on edge."
-      },
-      {
-        "title": "Middle East Gulf attacks pass 150 as LNG carrier struck — UN warns of new conflicts",
-        "source": "Lloyd's List / The National",
-        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbE5ZQlV1WGZBaFRFT2pVQnhxRUxRZDY4ckhydDNzc2V1Nk1fWXhXVjRSUFZidFJsWkk2a0R6TGdLLUdCaXowSWVaNXBmT3BlSE85R3owRWF1bEdEcldPWEJXNEhLTmVJMDA0NDNROUtkQXY1NGlrWVhwR0tJbl9iVDdydDRTVG1SbEpvQWN0R19jNUtLak9xUU14QW4?oc=5",
-        "why_it_matters": "Attacks on shipping in the Middle East Gulf have now surpassed 150 incidents, with the latest targeting a liquefied natural gas (LNG) carrier. The UN Secretary-General has warned that continued disruptions to shipping lanes could spark new regional conflicts. Oil prices have fallen slightly because rising US supply is offsetting the disruption for now, but any further escalation could quickly reverse that. This matters for Australians because disrupted LNG shipping affects global energy prices — and Australia is one of the world's biggest LNG exporters."
-      },
-      {
-        "title": "Tech giants issue urgent call: upgrade your encryption now, before AI breaks it",
-        "source": "BBC / The Guardian",
         "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE14LURyVGRyUHdHNlEtM3BzNlVCVjFLMDd2YWN0emxVcUFGSy00Skp3b2FqcFh1Y3N4c2EwYlpod1dfZFdPaGpPODZOTGVuVG9WQ3EtUHJIZmNTcDA?oc=5",
-        "why_it_matters": "Amazon, Google, Microsoft, OpenAI, Anthropic and US cybersecurity authorities issued a joint public warning saying organisations — from banks to hospitals to governments — need to urgently upgrade to 'post-quantum' encryption (security systems strong enough to resist AI-powered code-breaking). The concern is that AI is now powerful enough to crack the standard encryption protecting most of the internet far sooner than previously expected. The Guardian called it 'no longer a drill'. CNBC described a recent cryptography finding as a 'major earthquake' for digital security. If your bank, superannuation fund or government agency hasn't upgraded, your data could be at risk within years."
+        "why_it_matters": "Amazon, Google, Microsoft, OpenAI, Anthropic and US cybersecurity authorities have jointly issued what they're calling a 'do not ignore this' warning: AI is now powerful enough to crack older encryption systems (the digital locks that protect your bank accounts, emails, and government records). They're urging organisations to urgently upgrade to newer, AI-resistant encryption standards. The concern is that AI-powered attackers — including state-sponsored hackers — are already harvesting encrypted data now, planning to decrypt it later. This is a systemic risk to digital infrastructure worldwide."
       },
       {
-        "title": "Record-breaking El Niño set to continue until at least March 2027",
-        "source": "World Meteorological Organization",
+        "title": "Record El Niño to continue until at least March 2027 — WMO",
+        "source": "World Meteorological Organization WMO",
         "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcURxODBza2ZUZGtNUEM1ZHpvMmVjTENFYW5KYnFXb3pIZTRwbkFoWnFGWGprU043WlZZYmQ5UFFXUVk0VkUyQzlwNXYwTWMtd01aWWxyaGtRZWJDRmV1cVhnalNfUkJ5TmJnOHR5T2RLemJJaGVrSFBNZzY1dElhUEduTTFxb2g4Q1M4UFhUVXpCUjBval9oQg?oc=5",
-        "why_it_matters": "The World Meteorological Organization confirmed this El Niño event is record-breaking and will persist until at least March 2027. El Niño typically means hotter, drier conditions across eastern Australia — bad news for farmers, bushfire risk, and water security on the Gold Coast and beyond. It also drives extreme weather globally, contributing to floods in South America and droughts in Africa. For investors, prolonged El Niño can hit agricultural commodity prices and increase insurance claims."
+        "why_it_matters": "The World Meteorological Organization has confirmed that the current El Niño — the weather pattern that brings hotter, drier conditions to eastern Australia — is record-breaking and will persist until at least March 2027. For Gold Coast residents, this means continued elevated temperatures, increased bushfire risk, and the kind of hot, dry conditions that stress agriculture and water supply. It's also a significant factor in global crop production forecasts, which flows through to food prices."
       },
       {
-        "title": "McKinsey: Global trade is being reshaped by geopolitics — December 2026 update",
-        "source": "McKinsey & Company",
-        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1JNHpCV0pXQVBEaUNuOFdvMXJDZWxBR0hLWG9CNnRsbEQ4X2w3d3FuWjZEeXJnNUhUd1V0dExiQ0JNNjI2RTRfdW5IcXg4aFl6VXcwZG14eUF6YXBzNXdZMWItTUJYT0FudEFzMUtvTnQ1cDhJZURNdmFFQQ?oc=5",
-        "why_it_matters": "McKinsey's December 2026 update on global trade highlights how geopolitical tensions — US-China rivalry, the Russia-Ukraine war, and Middle East instability — are fundamentally changing the shape of world trade. Supply chains that used to run on pure efficiency are now being rerouted for political safety, raising costs. For Australians, this means continued pressure on import prices and potential disruption to our biggest export relationships, particularly with China. It's the macro backdrop behind why emerging markets (like your VGE holding) have been underperforming."
+        "title": "China's biotech industry eyes Europe amid US geopolitical pressure",
+        "source": "BioXconomy",
+        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVkRoLUJYbTcxbjZ6WWlyTnZfVGVDT0ZhdU9PN045aEJtZmxDQ1hjNmdYNjNxOUFwcVM3ZjlDeWJyV1dmRUJkWW9SUk5TUUF5TEYyWnlLakN3VGRHeWFFQzczQk5tU0tVSGJ4UFQ0ZC1jREpnMjJlLW54NlBnSVF3VUpGZExTSkQ5VEx4RVgtZW50SFBsTGN3?oc=5",
+        "why_it_matters": "Chinese biotech companies, squeezed out of the US market by tightening national security restrictions, are now pivoting to try to sell into the European Union. But geopolitical tensions are following them — the EU is increasingly wary of Chinese technology and pharmaceutical supply chains. This matters because it's part of a broader global trend of 'de-globalisation', where supply chains are fragmenting along geopolitical lines, pushing up costs for everything from medicines to tech components."
       }
     ]
   },
   "markets": {
-    "summary": "The ASX 200 managed a solid 0.44% gain today, closing at 9,161 — a decent result given the headwinds. Last night on Wall Street the S&P 500 was essentially flat (+0.06%) and the NASDAQ edged up 0.34%. The bigger moves were in commodities: gold dropped a sharp 2.8% to US$3,665/oz, oil slipped 0.8% to US$83.67, and the Australian dollar fell 0.84% to US65.8c.",
+    "summary": "The ASX 200 had a decent day today, rising 0.44% to 9,161. But last night in the US was rough — the NASDAQ dropped 2.2% and the S&P 500 fell 1.15%, dragging down tech-heavy holdings. Oil slipped 2.6% despite Strait of Hormuz tensions, as US oil stockpiles remain large. Gold was barely changed. The Aussie dollar weakened slightly to US$0.6596.",
     "indicators": [
       {
         "name": "ASX 200",
         "value": "9,161.9",
         "change_pct": 0.44,
-        "note": "Solid session for the broader market today, up 0.44% — though most individual holdings in the portfolio still fell."
+        "note": "Solid session today — ASX bucked the overnight US weakness."
       },
       {
         "name": "S&P 500",
-        "value": "7,405.98",
-        "change_pct": 0.06,
-        "note": "Barely moved last night — essentially a flat session on Wall Street."
+        "value": "7,320.8",
+        "change_pct": -1.15,
+        "note": "Last night's session saw a broad US selloff, led by tech stocks."
       },
       {
         "name": "NASDAQ Composite",
-        "value": "24,773.02",
-        "change_pct": 0.34,
-        "note": "A mild positive session last night for tech, though Microsoft and Google both dipped."
+        "value": "24,234.8",
+        "change_pct": -2.17,
+        "note": "Steep drop last night — Microsoft and Google both fell hard."
       },
       {
         "name": "Crude Oil (WTI)",
-        "value": "US$83.67",
-        "change_pct": -0.82,
-        "note": "Oil slipped 0.8% — rising US supply is offsetting Middle East disruptions for now."
+        "value": "US$82.15",
+        "change_pct": -2.62,
+        "note": "Oil fell despite tanker attacks in the Strait of Hormuz — large US inventories outweighed the Middle East risk premium."
       },
       {
         "name": "Gold",
-        "value": "US$3,665.20",
-        "change_pct": -2.8,
-        "note": "Sharp 2.8% fall last night — investors moved away from safe-haven assets in a relatively calm session."
+        "value": "US$3,768.8",
+        "change_pct": -0.06,
+        "note": "Gold was steady — essentially unchanged last night."
       },
       {
         "name": "AUD/USD",
-        "value": "0.6580",
-        "change_pct": -0.84,
-        "note": "The Aussie dollar fell 0.84% to US65.8c — RBA rate uncertainty is weighing on the currency. A weaker AUD boosts the AUD value of your US holdings (GOOG, MSFT, TTWO)."
+        "value": "0.6596",
+        "change_pct": -0.6,
+        "note": "Aussie dollar slipped on expectations the RBA may hold rates for longer than hoped."
       }
     ]
   },
   "politics": {
-    "summary": "A big domestic news day: the mid-year budget update revealed sweeping cuts and a deteriorating bottom line, the RBA governor has markets nervous about more rate hikes, and a steepest jobs drop in five years has complicated the economic picture heading into Christmas.",
+    "summary": "Two big domestic stories today: Australia's mid-year budget update revealed sweeping cuts and a steeper-than-expected revenue hit, and the jobs market posted its steepest fall in five years. The RBA's next move is very much in question.",
     "stories": [
       {
-        "title": "Mid-year budget update: sweeping cuts, lower tax revenue, bottom line deteriorates",
-        "source": "ABC News / SMH",
+        "title": "Mid-year budget update: sweeping cuts, lower tax collection, deteriorating bottom line",
+        "source": "ABC News",
         "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWFJlZFAzQzFHSXJsWmlIcm5qcDJiLTlUN012dktTTDg1elJaOFFaVTROMUlWamNuZzhXdnp5LS05MG82WEhNMmthbC1rZGRxQlpGZ0pCenN1ZURvVmp3YXl3WURtajBzR01MVzlhcmVHVGhkcjdFS3NfeERkTjZGbVBERHlHSmgzdG5uTUpOc1VJN09XcXFhX3dBTFBrUThNSFgydw?oc=5",
-        "why_it_matters": "The government released its mid-year budget update today, revealing sweeping spending cuts alongside a hit to tax revenue — meaning the budget bottom line is in worse shape than expected at the May budget. The SMH described it as 'short-term gain, long-term pain'. The government is insisting there's no 'slash and burn' approach, but the numbers tell a tighter story. For everyday Australians, this signals there's less fiscal room for new spending or relief measures heading into 2027."
+        "why_it_matters": "The government's mid-year economic and fiscal outlook (MYEFO — the budget update that happens halfway through the financial year) revealed sweeping spending cuts alongside sharply lower tax collection forecasts. The SMH described it as 'short-term gain, long-term pain', with the budget bottom line deteriorating significantly. The government says there'll be no 'slash and burn' approach, but the numbers tell a tighter story. For everyday Australians, this signals that the government has less room to deliver new spending or relief measures heading into 2027."
       },
       {
-        "title": "RBA governor sparks fears of further rate hikes",
-        "source": "Australian Broker",
-        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdG1vc1RodlRKcE94MWJ4UURtYTRrTXV3Znd4NXYybjN1dkZJSGxUZjJ6akVoX0UxUF8zbmdWVkN6Y2JiR3BoZUt4X3R3cE9YaDJxemJ3RDlwT0c1a2N3UnhGTjEyem5wM1NZd3V4cjByaGstRGl5MWpSUDZyNVVyZlVLOER6QmpwdWVXNkpKQkZBWFVfMjF3OXh4b0J6Rjd0YlNjelBucG1fZTc2NVQ0Y1h6NnQ?oc=5",
-        "why_it_matters": "RBA Governor Michele Bullock made comments this week that have spooked mortgage holders and markets alike, keeping the possibility of further interest rate hikes firmly on the table. Most economists had been expecting rate cuts to start soon, but the Governor's hawkish language (meaning she's leaning toward keeping rates high or going higher) has pushed those expectations back. For Gold Coast homeowners with mortgages, this means continued high repayments — possibly well into 2027. Property market pain is now expected to extend into next year."
-      },
-      {
-        "title": "Steepest job losses in five years hit budget forecast",
+        "title": "Steepest job fall in five years hits budget forecast",
         "source": "AAP News",
         "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRnhvT1A5XzMtQkhBZlhmRjRGVW8ySmNESDVhaGJLSjVUdTkyVC1DUXUyMi1xQWFzUjhncUhJTkRQeDBOQzhyZFJOakNEX2dFZFlmX3BubU05bUpXMkx4ek5SamFzanZ2R0FReUNENmZMTC1iNGZJb0hmbFJMZDVJeUx3QmotU0J5a2FHZWdUdw?oc=5",
-        "why_it_matters": "Australia recorded its steepest drop in employment in five years, which has directly hit the government's budget revenue forecasts — fewer people working means less income tax collected. This creates a difficult bind for the RBA: the economy is weakening (pointing to rate cuts) but inflation hasn't fully been tamed (pointing to keeping rates high). Crikey reported that the RBA 'got it wrong on jobs' and that a lot is riding on them getting it right from here. Workers and households are caught in the middle."
+        "why_it_matters": "Australia's jobs market posted its steepest fall in five years, which is a significant surprise given how resilient employment had been. This is a problem for the budget because fewer workers means less income tax collected — worsening the already-deteriorating fiscal picture. Crikey notes the RBA had been forecasting jobs staying strong, and getting that wrong has real consequences: it may now have to reconsider how much it can keep interest rates elevated without pushing the economy into a recession."
       },
       {
-        "title": "Draconian defence legislation rushed through — critics call it undemocratic",
-        "source": "The Point",
-        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNjA2dDVFX21faUhhcURyMHNRNWJWNGtTcER1WGRUb1BuMWR1WWVSQzZ3OWFMZFZLdGxyQjgtUTBnMkhnQ3duWnk5V1oxVGQwSXFJbnRfcEtqVmVJaVZkaDJ5bGFLZVZMc2gtelFxRG9VbVMtS1RFVTdlNVhfbEU1a0tCbmJkRjVLTlRTTU80QUJXTUFINTF6SXU2Q2h6VlE5ZDd4b0pLcEFNX1ZmbWtKSVBJQzRTWEpGemFmZ3RERQ?oc=5",
-        "why_it_matters": "The government is pushing through new defence legislation at speed, with critics arguing it's being rushed without proper parliamentary scrutiny. The Point described it as 'draconian' and said the government has failed to make a proper public case for the laws. Defence spending and legislation have become increasingly prominent in Australian politics given the regional security environment — but the speed of passage is raising concerns about accountability and civil liberties trade-offs."
+        "title": "Will the RBA raise rates again? Economists split ahead of next decision",
+        "source": "Australian Broker / WSJ",
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMndTeThETXh5RkdXMzRNdm1GRVVTdHpjRUNEbVctbUtwV0FmbmFCbWlwNkladkpDMlBHNVRfc2JNalY1MVRrVzRETWVFLUV1QndPMXZlbUswWDJVY0pvNGxVdVo3R3JFckgyWUg3UXBMUVl0NC1WdG5pTGlsSnNUMFNFWjAyYjBkR0k3NEJWYWIzNTBRZGc?oc=5",
+        "why_it_matters": "With the jobs market cracking and inflation showing signs of cooling, speculation is mounting about whether the RBA (Reserve Bank of Australia) will cut interest rates or stay on hold at its next meeting. The WSJ reports the RBA may 'keep guard up despite signs of slowdown'. Most analysts are tipping a Christmas rate reprieve (no hike), but property market pain could extend well into 2027. For mortgage holders, this means relief isn't guaranteed yet. For investors, lower rates eventually help growth assets — but the timing is uncertain."
+      },
+      {
+        "title": "James Paterson dares Labor to test hate speech laws after AFP taskforce makes zero charges",
+        "source": "ABC News",
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcUFHbnhyLTZzTHJPYktxcEVMSXBnbmVnb3FOMEZNZnZ2UFc1cGhJSVROMEtoTWI4a210czN6UTh4VElSNWpVWXdoa25CV2JMWkxzbkh3VG5ic2x1b1FRUE13ekpDVXU0QzVrSm10LWV1bWZ3YzlqQ1gzbWUxN2VjT0FEVmVPZldNVXhqY0lPUWpPY09YQWVCT0VFNmxHdUhYVXc?oc=5",
+        "why_it_matters": "Opposition Senator James Paterson is daring the Labor government to actually prosecute cases under its new hate speech laws, after a special AFP (Australian Federal Police) taskforce created to enforce the laws has made zero charges since it was established. Paterson argues the laws are either unenforceable or the government lacks the courage to use them — either way, it's an embarrassing result for Labor, which made the laws a centrepiece of its social policy agenda. The debate over where free speech ends and hate speech begins is likely to intensify heading into the next election cycle."
       }
     ]
   },
   "ai": {
-    "summary": "AI security dominated the news today: a rare joint call from the world's biggest tech companies — Google, Microsoft, Amazon, OpenAI and Anthropic — urged organisations everywhere to urgently upgrade their encryption before AI makes current security systems obsolete. AWS re:Invent also dropped a swag of AI product announcements.",
+    "summary": "The dominant AI story this week is a rare, unified warning from the world's biggest tech companies and US government cybersecurity authorities: AI is now powerful enough to threaten current encryption systems, and everyone needs to upgrade urgently. Meanwhile, AWS re:Invent dropped a bundle of AI product launches, Google unveiled a game-creation experiment, and Bill Gates warned that AI leaders now hold unprecedented unchecked power.",
     "stories": [
       {
-        "title": "'No longer a drill': Tech giants call for urgent switch to post-quantum encryption",
-        "source": "The Guardian / BBC / NYT",
+        "title": "'No longer a drill': OpenAI, Anthropic, Google, Amazon, Microsoft call for urgent encryption upgrade",
+        "source": "The Guardian / BBC / AP News",
         "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQX1FSZ09tVjg4ZHNFUDhuMEZTSGtUSktLLXhwNTBpTWw3Uk5iR2F3Z1paTzVJUmZNTWlsMjI4Nml5eXVJclVNT2R5ZHNoTDM0NFhoLXFrN0RDY3R3b1pKS0JRYU5Ed3NIYk5aRDJpcTNhT1F0QzhJaGYyZ29VbENYbUFZZGtiTzl4cVFTenl4N20xUDFTMTZaYW5fVmVEZlBVSWpGQ3IwSGY1dXUtYzlpdlg1ZkhhZWcwS1g4aENZc0pvYmpmc083UGM1c0ZJYUIzbmN6MU5rRHphOTUwS3c?oc=5",
-        "why_it_matters": "In an extraordinary joint public statement, Amazon, Anthropic, Google, Microsoft, OpenAI and US government cybersecurity agencies warned that AI is now capable of breaking the encryption (the digital locks) that protect most online communications, banking systems, and government data. They're calling on all organisations to upgrade to 'post-quantum cryptography' — new encryption standards resistant to AI-powered attacks. CNBC described a recent breakthrough in code-breaking as a 'major earthquake'. The Guardian noted this is 'no longer a drill' — the threat is real and present, not theoretical. If your bank, insurer or super fund hasn't started upgrading, they need to."
+        "why_it_matters": "In an extraordinary joint action, the CEOs and security teams of OpenAI, Anthropic, Google, Amazon, Microsoft and US government cybersecurity agencies issued a joint warning this week: advanced AI is now capable of breaking the encryption that protects the internet. They're calling on governments, banks, hospitals, and businesses to urgently shift to 'post-quantum' encryption standards — essentially new mathematical locks that AI can't yet crack. The concern isn't hypothetical: intelligence agencies believe adversaries are already stealing encrypted data today, intending to decrypt it once AI becomes powerful enough. The BBC described it as moving from drill to real emergency."
       },
       {
-        "title": "AWS re:Invent 2026: Amazon drops wave of AI innovations and product launches",
+        "title": "AWS re:Invent 2026: Amazon drops wave of AI product launches",
         "source": "About Amazon",
         "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5zLXRCSWN0UFhUT09RTmpiLVQ3XzhzbjNBeHRKbUJOTnZFdGcyQVBrVmxmMVBWcDJNR3hYcHF5ZXVPcERFU3ZtSERLNzcxaEd5bzhhQTFESWlMYmFvSzlubGlMa09zTmJVdEhpdVVieXFOYVFudkg1YmozWQ?oc=5",
-        "why_it_matters": "Amazon's annual cloud computing conference re:Invent 2026 wrapped up with a torrent of AI-related announcements, including new AI tools built into AWS (Amazon Web Services — the world's largest cloud platform). The specific products weren't detailed in the headline data, but re:Invent announcements typically set the direction for enterprise AI adoption worldwide over the coming year. As a holder of GXAI, an AI-focused ETF, broader adoption of AI tools by big business is the tailwind you're waiting for."
+        "why_it_matters": "Amazon's annual re:Invent developer conference wrapped up this week with a flurry of AI announcements. Amazon Web Services (AWS) — the cloud computing backbone for a huge chunk of the internet — unveiled new AI tools, services, and infrastructure. While specific product details weren't in the article text, re:Invent announcements typically set the direction for enterprise AI adoption for the next 12 months. This is relevant to your GXAI holding, as AWS AI tools flow through to the broader AI ecosystem the ETF tracks."
       },
       {
-        "title": "AI Hub app: ChatGPT, Claude, Gemini, and local models all in one free Android app",
+        "title": "Bill Gates warns AI leaders hold unprecedented, unchecked power — calls for regulation",
+        "source": "Quartz",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBzSHBpRk9ETTFqLWY2bVhoRlkwQlhIR3F0RF9iM3BoR1d2WHI1TEI3eE5pZ0g5OVcwT2dtV00wZVZuNUtxYzR6cFJ4ZmRfTTlOQWdwSzJoTGNoSy1UYXF6cy13aTc3b1dHWHNoSw?oc=5",
+        "why_it_matters": "Bill Gates has gone public with a stark warning: the small group of people running the world's leading AI companies — think Sam Altman at OpenAI, Sundar Pichai at Google, Satya Nadella at Microsoft — now hold a level of power over society that has no historical precedent, with almost no democratic accountability. Gates is calling for new regulatory frameworks before AI capabilities outpace society's ability to govern them. Coming from someone who built one of those very companies, it's a notable intervention in the AI governance debate."
+      },
+      {
+        "title": "Google launches 'Pillowfort' — an experimental AI-powered game creation tool",
+        "source": "blog.google",
+        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSS1WMkhIaVhraFB0MllHUHAxTnlPZ09DbEp1eTJsWktzMEJZWVFnRjQ1WEd2MGxUdUttRVREV0dYTkF2bXpyNmI5T1d0OEFoWTJwX3FqNTN0UllLaWpKLUUzX2twZWgwWXBsUU9mX29wbUZGRUpIdnk3Q19oUGc3anZsZEtpVHo2Ujh4d3Bn?oc=5",
+        "why_it_matters": "Google has released an experimental tool called Pillowfort that lets game creators build games using AI assistance — essentially letting people describe what they want and have AI help construct it. It's an early-stage experiment aimed at creators rather than consumers, but it signals where Google is pushing its AI: into creative tools that let non-programmers make interactive experiences. This is relevant to your GOOG holding as it shows Google continuing to build practical AI products, not just infrastructure."
+      },
+      {
+        "title": "AI Hub app brings ChatGPT, Claude, Gemini and local AI models together in one free Android app",
         "source": "Android Police",
         "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5rQmc0UGw2NWhpTk9EeU4xV3pZc0VlTERBX2MyX0xLT1RfTnFVZDI1RXNBbzBPZ2k0ZzBjeEt1TmEwS3BITVlBWTNpRnp0MTBSb1R3VTNyOFFtbU5RMmktLXd6ekhXVzRMWS1fX0tDNkt0ZVE2a1h0YXVPWmQ?oc=5",
-        "why_it_matters": "A new free Android app called AI Hub lets you access ChatGPT (OpenAI), Claude (Anthropic), Gemini (Google) and even locally-run AI models all from a single interface — without switching between apps. For everyday users who want to compare AI assistants or just use the best tool for each task, this is genuinely useful. It's a sign of how rapidly AI tools are becoming commoditised and accessible to anyone with a smartphone."
-      },
-      {
-        "title": "AI Consortium Report 2026: Calls grow for global AI regulation framework",
-        "source": "Global Regulation Tomorrow",
-        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8xaUIyM1pjSDFhZXJnSkdhdVROVGNOOXlIeXNGcC1SdGxFTU5MdUMtV09JSTBBY1RFOEdLem5mTzFqdWpuWEE3akJISC1KQTNhT0ZPeWhUZHZJQmdZWnVLbkEwNnhwa2l6S052RHYxN2lZVzV2Nm91MQ?oc=5",
-        "why_it_matters": "The 2026 AI Consortium Report highlights growing pressure from governments and industry bodies for a coherent global framework to regulate AI development. Currently, AI regulation is a patchwork — the EU has strict rules, the US is more hands-off, and China operates under its own system. Investors in AI stocks and ETFs (like GXAI) should note that tighter regulation could slow the pace of AI deployment, while a clearer framework could actually accelerate investment by reducing uncertainty."
+        "why_it_matters": "A new free Android app called AI Hub now lets you switch between ChatGPT (OpenAI), Claude (Anthropic), Gemini (Google) and even locally-run AI models all in one place — no switching between apps. For everyday users, this is a genuinely useful tool: you can compare answers from different AI systems or use whichever is best for a given task. It's a sign that AI assistants are rapidly becoming as everyday as search engines, and the competition between them is fierce."
       }
     ]
   },
   "sport": {
-    "summary": "NRL Grand Final result is in — the Roosters edged the Knights 19-18 in a thriller at Accor Stadium. Off-season NRL signings are buzzing, Craig Bellamy's departure from Melbourne Storm is dominating rugby league talk, and the Australian Open is shaping up as a blockbuster with Serena Williams and Nick Kyrgios potentially returning.",
+    "summary": "The NRL Grand Final is done — Roosters beat the Knights 19-18 in a heart-stopper at Accor Stadium. Off the field, big transfer news with Josh Addo-Carr heading back to the Tigers, plus controversy around PNG Chiefs' tax-free signing spree. Carlos Alcaraz is eyeing history at the Australian Open.",
     "stories": [
       {
-        "title": "NRL Grand Final: Roosters 19 defeat Knights 18 in a one-point thriller",
+        "title": "NRL GRAND FINAL: Roosters 19 def. Knights 18 — one-point thriller at Accor Stadium",
         "source": "NRL",
         "link": "",
-        "category": "NRL",
-        "why_it_matters": "The Sydney Roosters have won the 2026 NRL premiership, defeating the Newcastle Knights 19-18 in one of the tightest Grand Finals in recent memory at Accor Stadium. Just one point in it at the final siren — it doesn't get much closer than that. A heartbreaking result for Knights fans and the Newcastle region, but the Roosters claim another title in what's been one of the great NRL dynasties."
+        "why_it_matters": "The Sydney Roosters have won the 2026 NRL premiership, defeating the Newcastle Knights 19-18 in one of the tightest grand finals in recent memory at Accor Stadium. Just one point separated the two teams at full time. No article text was available, but it was clearly a nail-biter — the kind of game NRL fans will be talking about for years. Roosters fans are celebrating; Knights fans will be wondering what might have been.",
+        "category": "NRL"
       },
       {
         "title": "End of an era: Craig Bellamy exits Melbourne Storm — who replaces him?",
         "source": "Fox Sports",
-        "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPYzFjWlVWZzdtd2xhU2U5QWhVcnp4dUwwTXhCYlpLWTV4U2NDY2pxRmMwaWtlcTB2OHY2S25DWFZKX1pISTdKLW8zd1pvRGlTcXp5aDFRVmRqaFNjS1BpTFhOVVRfTTBEcDZQQVF1WXBDSXpQSUtqSXBmNU5OcXJiQjFwNHdVa2tNdVduX2RyZzh2T0lzOGs4SER3VEItX2J4NmRnbWhxaWNVMWVJb3RHc1dnb1VxZjU0ZllHU09tUXZYMDd0elZhaGNGN1pIT2Y0OXBkSHRCRFFWM0U1aXdISDd4cDJQSDlRZXYzd3JHV1dzN192OUdXZFRWbXhTMHM?oc=5",
-        "category": "NRL",
-        "why_it_matters": "Fox Sports has a deep dive on what Craig Bellamy's exit means for the Melbourne Storm — the greatest coach in NRL history is stepping back, and the club faces a genuine identity crisis for the first time in decades. Fox Sports reports on the frontrunner to replace him and the risks the Storm face without their master architect. It's the biggest coaching story in rugby league in years."
+        "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPYzFjWlVWZzdtd2xhU2U5QWhVcnp4dUwwTXhCYlpLWTV4U2NDY2pxRmMwaWtlcTB2OHY2S25DWFZKX1pISTdKLW8zd1pvRGlTcXp5aDFRVmRqaFNjS1BpTFhOVVRfTTBEcDZQQVF1WXBDSXpQSUtqSXBmNU5OcXJiQjFwNHdVa2tNdVduX2RyZzh2T0lzOGs4SER3VEItX2J4NmRnbWhxaWNVMWVJb3RHc1dnb1VxZjU0ZllHU09tUXZYMDd0elZhaGNGN1pIT2Y0OXBkSHRCRFFWM0U5aXdISDd4cDJQSDlRZXYzd3JHV1dzN192OUdXZFRWbXhTMHM?oc=5",
+        "why_it_matters": "Craig Bellamy — widely considered the greatest NRL coach of all time, having led the Storm to multiple premierships over more than two decades — is stepping down. Fox Sports is reporting on who the frontrunners are to replace him. This is a monumental moment for the Storm, who have built their entire identity around Bellamy's relentless system. Without him, the club faces a genuine succession challenge, and rival clubs will be watching closely.",
+        "category": "NRL"
       },
       {
-        "title": "Addo-Carr returns to Tigers, Yeo recommits to Panthers in off-season shuffle",
+        "title": "Josh Addo-Carr returns to Tigers as Jarome Luai re-commits to Panthers",
         "source": "SMH",
-        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdHhuVEVZTHk5NmxQRU1sVGVRbWpVWXc2S01FTUhyd2dZUzNDNlI1Wm5tOU9lSEp2V3R5QUM1Q3RqUlpkN0NlZG1EV0l1dTVkRnpMSy1jQ3NQWk1qWXdBbDE3Z3V5MWd5RWZEbmxReGZuR0pvNWtTaU1FUTJPd0ZDZkg1aG9pejdQWmtfSk9RUjJGUm5vNDRCVDJSYW1WNWYybE9qWUZYQWwydjg?oc=5",
-        "category": "NRL",
-        "why_it_matters": "Josh Addo-Carr (the 'Foxx') is heading back to the Wests Tigers after his time away, while Penrith powerhouse Liam Martin (Yeo) has recommitted to the Panthers — keeping their dynasty core intact. These are two of the biggest off-season moves so far as clubs rebuild for 2027."
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdHhuVEVZTHk5NmxQRU1sVGVRbWpVWXc2S01FTUhyd2dZUzNDNlI1Wm5tOU9lSEp2V3R5QUM1Q3RqUlpkN0NlZG1EV0l1dTVkRnpMSy1jQ3NQWk1qWXdBbDE3Z3V5MWd5RWZEbmxReGZuR0pvNWtTaU1FUTJPd0ZDZkg5aG9pejdQWmtfSk9RUjJGUm5vNDRCVDJSYW1WNWYybE9qWUZYQWwydjg?oc=5",
+        "why_it_matters": "Josh Addo-Carr (the 'Foxx') is returning to the Wests Tigers after his time away, in a signing that gives the club a genuine x-factor out wide. Meanwhile, Jarome Luai has re-committed to the Penrith Panthers rather than testing the market, keeping one of the game's best playmakers at a club that has dominated the last several years. These are two of the bigger off-season moves confirmed so far.",
+        "category": "NRL"
       },
       {
-        "title": "Serena Williams and Nick Kyrgios could both return for the 2027 Australian Open",
-        "source": "The Tico Times / Yahoo Sports",
-        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeWlxN0wyNVZKaFhkSFVzRWVnWUloa0tJdDNsNlVScm9BSlhjdm5ucEZDaU1OaHJyYXBHdldBVkNLMjNFelpGY0JEQTNCWmJnTXVaSXBPbjNHcEx5ZHlIUGJVNkxJWUp2N3V4dEJYNFJrRDBOVGFuVHNPZGw1dTRmaGNKYw?oc=5",
-        "category": "Tennis",
-        "why_it_matters": "Reports are circulating that both Serena Williams and Nick Kyrgios could receive wildcards to play the 2027 Australian Open. Serena, who retired in 2022, has a wildcard spot still available, with Yahoo Sports arguing she 'clearly deserves' one. Kyrgios has also been linked with a return. If both show up in Melbourne in January, it would be the biggest Australian Open storyline in years — an enormous boost for local tennis and ticket demand."
+        "title": "PNG Chiefs' tax-free signing spree sparks controversy across NRL",
+        "source": "Nacionale",
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZXFNbzUyZUdlZjJTMDBITVlXMXNsMEV1OHJXZ2tBaDBtR2R6LTVQQzhhTlh4YS15djNCekt3TEVIRjR2MkFsRTRoOTJXNDVjWE40TVRfZ0tVYlhOanFjUGJKRnQxeWdILWYwRU5BY3ZQTlJ4VC1RMnpBZUpSVm9iMVdLT25fbFRxbGpKWFNXRGpkaUVyem9fX0NLRm44V0VyWXBBVjFBZHNCVXJzNF96TA?oc=5",
+        "why_it_matters": "The PNG Chiefs — the NRL's newest franchise — are under fire for using Papua New Guinea's tax-free status to offer players significantly higher after-tax salaries than Australian clubs legally can. Because PNG doesn't tax income the same way Australia does, players signing with the Chiefs can effectively earn more take-home pay for the same contract value. Other clubs are crying foul, arguing it creates an uneven playing field that undermines the salary cap system the entire competition is built on.",
+        "category": "NRL"
+      },
+      {
+        "title": "Carlos Alcaraz chasing feat never achieved before at the Australian Open",
+        "source": "Yahoo Sports",
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdWhLbnY5blNaVXlKaXBXSnlXWjMtY1pycVVtRTdlbEh2WEdCMmhqOVFBNEU1QU5VV2sxQTN2dG9Bd0NHZkk0Q0E0T3hVaklORF83NnB1WkhLamVnUjM1WWxjQ0pRMk9MbGpybXdHTk1XZXlXQnJRZ0pnNDM4cHh6aHRUX2lyS0dTX0hpaDljakI0UQ?oc=5",
+        "why_it_matters": "World tennis superstar Carlos Alcaraz is apparently in a position to achieve something at the upcoming Australian Open that no player has ever managed in the tournament's history. No article text was available to confirm exactly what that feat is, but Alcaraz has been in exceptional form and the Australian Open is shaping up as must-watch tennis for the summer.",
+        "category": "Tennis"
       }
     ]
   },
   "weather": {
     "location": "Gold Coast",
-    "error": "HTTPSConnectionPool(host='api.open-meteo.com', port=443): Read timed out. (read timeout=15)"
+    "icon": "⛅",
+    "condition": "Partly cloudy",
+    "temperature_c": 20.7,
+    "high_c": 30.1,
+    "low_c": 20.2,
+    "rain_chance_pct": 61,
+    "rain_mm": 0.0,
+    "tomorrow": {
+      "icon": "⛅",
+      "condition": "Partly cloudy",
+      "high_c": 27.2,
+      "low_c": 21.8,
+      "rain_chance_pct": 27,
+      "rain_mm": 0.0
+    }
   },
   "nrl_round": "Grand Final",
   "nrl_draw": [
@@ -293,43 +320,43 @@
         "ticker": "GOOG",
         "shares": 0.2277,
         "currency": "USD",
-        "current_price": 287.74,
-        "current_value_native": 65.51,
-        "current_value_aud": 99.57,
+        "current_price": 283.945,
+        "current_value_native": 64.65,
+        "current_value_aud": 98.02,
         "total_invested": 70.0,
-        "total_invested_aud": 106.38,
-        "pnl_native": -4.49,
-        "pnl_aud": -6.82,
-        "pnl_pct": -6.41,
-        "day_change_pct": -0.26
+        "total_invested_aud": 106.12,
+        "pnl_native": -5.35,
+        "pnl_aud": -8.11,
+        "pnl_pct": -7.64,
+        "day_change_pct": -1.32
       },
       {
         "ticker": "MSFT",
         "shares": 0.6319,
         "currency": "USD",
-        "current_price": 467.11,
-        "current_value_native": 295.17,
-        "current_value_aud": 448.58,
+        "current_price": 452.675,
+        "current_value_native": 286.05,
+        "current_value_aud": 433.66,
         "total_invested": 280.0,
-        "total_invested_aud": 425.53,
-        "pnl_native": 15.17,
-        "pnl_aud": 23.05,
-        "pnl_pct": 5.42,
-        "day_change_pct": -1.98
+        "total_invested_aud": 424.5,
+        "pnl_native": 6.05,
+        "pnl_aud": 9.17,
+        "pnl_pct": 2.16,
+        "day_change_pct": -3.09
       },
       {
         "ticker": "TTWO",
         "shares": 4.4474,
         "currency": "USD",
-        "current_price": 229.2,
-        "current_value_native": 1019.34,
-        "current_value_aud": 1549.15,
+        "current_price": 229.24,
+        "current_value_native": 1019.52,
+        "current_value_aud": 1545.66,
         "total_invested": 960.0,
-        "total_invested_aud": 1458.97,
-        "pnl_native": 59.34,
-        "pnl_aud": 90.18,
-        "pnl_pct": 6.18,
-        "day_change_pct": -4.62
+        "total_invested_aud": 1455.43,
+        "pnl_native": 59.52,
+        "pnl_aud": 90.23,
+        "pnl_pct": 6.2,
+        "day_change_pct": 0.02
       },
       {
         "ticker": "VDHG.AX",
@@ -416,11 +443,11 @@
         "day_change_pct": -0.14
       }
     ],
-    "total_invested_aud": 3376.7,
-    "total_value_aud": 3354.28,
-    "total_pnl_aud": -22.42,
-    "total_pnl_pct": -0.66,
-    "aud_usd_rate": 0.658
+    "total_invested_aud": 3371.87,
+    "total_value_aud": 3334.33,
+    "total_pnl_aud": -37.55,
+    "total_pnl_pct": -1.11,
+    "aud_usd_rate": 0.6596
   },
-  "generated_at_utc": "2026-12-04T07:38:23.216697+00:00"
+  "generated_at_utc": "2026-12-04T16:14:42.950353+00:00"
 }
