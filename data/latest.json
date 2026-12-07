@@ -1,284 +1,280 @@
 {
-  "headline": "Tech stocks took a beating last night as NASDAQ dropped 2.4%, with MSFT down 3.7% and GOOG off 2.1% — but the ASX held relatively steady today, and the Roosters won a thriller NRL Grand Final 19-18.",
+  "headline": "NRL Grand Final thriller: Roosters pip Knights 19-18, while Middle East tensions heat up and the RBA is widely tipped to hold rates this week.",
   "portfolio": {
     "movers": [
-      {
-        "ticker": "MSFT",
-        "name": "Microsoft",
-        "change_pct": -3.66,
-        "note": "MSFT had a rough night, sliding 3.7% as the broader NASDAQ sold off sharply. Some chatter in the market about whether MSFT's AI valuation is stretched — one analyst note flagged it's trading at 18x revenue versus Apple's 33x, suggesting the gap may be closing. The long-term AI story remains intact; this looks like broader tech nervousness rather than anything company-specific."
-      },
-      {
-        "ticker": "GOOG",
-        "name": "Alphabet (Google)",
-        "change_pct": -2.08,
-        "note": "Google fell 2.1% last night alongside the wider NASDAQ tech selloff. No major company-specific news drove it — it moved with the market. Interestingly, Google is launching new AI models to sharpen its rivalry with OpenAI and Anthropic, which is a positive long-term signal, but couldn't save it on a rough night for tech."
-      },
-      {
-        "ticker": "TTWO",
-        "name": "Take-Two Interactive",
-        "change_pct": 1.39,
-        "note": "Take-Two bucked the market trend, rising 1.4% last night. GTA VI news continues to generate buzz — a Take-Two legal action accidentally confirmed a PC port is in the works, which is bullish for the game's total revenue potential. Some China backlash to GTA VI content is a minor headwind to watch, but overall sentiment around the title remains strong."
-      },
       {
         "ticker": "PLS.AX",
         "name": "Pilbara Minerals",
         "change_pct": -1.85,
-        "note": "PLS slipped another 1.9% today, continuing its extended downtrend as lithium prices remain depressed globally. There's no specific news catalyst today — this is the ongoing lithium market slump weighing on the stock. The position is now down over 60% from cost, reflecting just how brutal the lithium cycle has been."
+        "note": "Pilbara slipped another 1.85% today to close at $2.65, continuing its painful slide — it's now down over 60% from your entry price. No fresh news today, but the lithium market remains deeply oversupplied globally, keeping prices and sentiment weak. The long-term EV battery story is still alive, but the recovery timeline is very uncertain — this is one to monitor closely."
       },
       {
         "ticker": "VGE.AX",
-        "name": "Vanguard Emerging Markets ETF",
+        "name": "Vanguard FTSE Emerging Markets ETF",
         "change_pct": -1.37,
-        "note": "VGE dropped 1.4% today, pulled lower by weakness across emerging market assets. The stronger US dollar (Aussie fell slightly too) tends to pressure emerging market ETFs as it makes debt repayments harder for those economies. No single country event drove it today."
+        "note": "VGE fell 1.37% today, the sharpest drop in the portfolio. Emerging markets are under pressure from a weaker Aussie dollar and ongoing geopolitical tensions — particularly the Iran/Middle East situation and jitters in global oil markets. Nothing structurally broken here; emerging markets go through cycles like this."
+      },
+      {
+        "ticker": "MSFT",
+        "name": "Microsoft",
+        "change_pct": 1.75,
+        "note": "Microsoft had a strong session last night, up 1.75% to $457.89. The market is rewarding its AI positioning — analysts note MSFT trades at a significantly cheaper multiple (around 18x) than Apple (33x), and a new AI deal with Snowflake is adding to positive sentiment. Good momentum for your holding."
       },
       {
         "ticker": "GXAI.AX",
-        "name": "Global X AI ETF",
+        "name": "Global X Artificial Intelligence ETF",
         "change_pct": -0.57,
-        "note": "GXAI slipped 0.6% today, tracking the overnight weakness in US AI-related tech stocks. The ETF's holdings are heavily skewed toward NASDAQ-listed AI companies, so when the NASDAQ drops nearly 2.4% overnight, GXAI tends to follow the next morning on the ASX."
+        "note": "GXAI slipped 0.57% today in a broadly flat local session. The ETF continues to trade below your entry — it's down about 17% overall. The AI sector debate around valuations (some stocks looking priciest in decades) is weighing on sentiment short-term, but no specific bad news today."
+      },
+      {
+        "ticker": "GOOG",
+        "name": "Alphabet Inc. (Google)",
+        "change_pct": 0.66,
+        "note": "Google gained 0.66% last night to $283.60, helped by positive coverage of its new AI models which are reportedly strong enough to genuinely challenge Anthropic and OpenAI. Good news for the AI story underpinning this holding."
+      },
+      {
+        "ticker": "TTWO",
+        "name": "Take-Two Interactive",
+        "change_pct": 0.04,
+        "note": "Take-Two was essentially flat last night, up just 0.04%. There's plenty of GTA 6 chatter — leaked PC port code was taken down by Take-Two's lawyers (effectively confirming a PC version is coming), and rumours of a 100-player online mode are circulating. None of this moves the stock overnight, but the hype machine is building."
       },
       {
         "ticker": "VTS.AX",
-        "name": "Vanguard US Total Market ETF",
+        "name": "Vanguard US Total Market Shares ETF",
         "change_pct": -0.44,
-        "note": "VTS eased 0.4% today, reflecting the overnight fall in US markets. As a broad US market ETF, it tracks the overall direction of Wall Street — and last night's NASDAQ and S&P falls filtered through to today's ASX price. Still up 5.8% overall from your cost base."
+        "note": "VTS slipped 0.44% today, reflecting last night's US market weakness (S&P 500 fell 1.09%). The dip is minor in context — your position is still up nearly 6% overall. The US market was soft last night on no single dramatic catalyst, just some profit-taking after a strong run."
       },
       {
         "ticker": "VDHG.AX",
         "name": "Vanguard Diversified High Growth ETF",
         "change_pct": -0.28,
-        "note": "VDHG nudged down 0.3% today — a very minor move for a diversified fund. Its mix of Aussie and international shares means it absorbs single-market falls reasonably well. Essentially flat on the day."
+        "note": "VDHG eased 0.28% today — essentially a rounding error. The diversified nature of this fund means small daily moves are totally normal. Nothing to see here; long-term story completely intact."
       },
       {
         "ticker": "DHHF.AX",
-        "name": "DHHF",
+        "name": "BetaShares Diversified All Growth ETF",
         "change_pct": -0.3,
-        "note": "DHHF slipped just 0.3% today, another quiet session for this diversified ETF. It holds shares across Australia and global markets, so a 0.3% move is well within normal daily noise. Still up 2.2% overall from your cost."
+        "note": "DHHF dipped 0.3% today in a quiet session on the ASX. With the broader ASX 200 down just 0.22%, this is just following the market. Your position is still marginally in the green overall — no concerns here."
       }
     ]
   },
   "watch_today": [
     {
-      "title": "MSFT: Sharp drop last night, but long-term case unchanged",
-      "detail": "Microsoft fell 3.7% last night in a broad NASDAQ tech selloff — its biggest single-session drop in a while. There's no structural bad news here. MSFT's AI partnerships (OpenAI, Copilot across Office) remain a major long-term growth driver. For a buy-and-hold investor, this is noise. Sit tight.",
-      "urgency": "orange",
-      "ticker": "MSFT",
-      "action": "hold"
+      "title": "RBA Rate Decision This Week — Hold Expected",
+      "detail": "The Reserve Bank of Australia is set to make its final interest rate call of the year, and the overwhelming consensus is a hold. After a year of hikes that have left homeowners roughly $640/month worse off, most economists and brokers expect no change. This matters for property, consumer spending, and the broader market. Watch for any surprise language about the 2027 outlook.",
+      "urgency": "red"
     },
     {
-      "title": "PLS: Down again, now -60% from cost — but no thesis change to act on",
-      "detail": "Pilbara Minerals dropped another 1.9% today and is now down over 60% from your cost base. This is painful, but selling now locks in a large loss at the bottom of the lithium cycle. The long-term case for lithium (EV batteries, energy storage) hasn't disappeared — the question is how long the cycle takes to turn. Only sell if you've genuinely lost faith in the multi-year outlook. Otherwise, hold.",
+      "title": "Pilbara Minerals — Still Bleeding",
+      "detail": "PLS dropped another 1.85% today to $2.65, and you're now down more than 60% on this position. The lithium oversupply problem hasn't resolved. As a long-term holder, the thesis still depends on EV demand picking up and supply being cut — but that recovery is taking much longer than anyone expected. No reason to panic-sell, but worth acknowledging this is a genuinely difficult position, not just short-term noise.",
       "urgency": "orange",
       "ticker": "PLS.AX",
       "action": "hold"
     },
     {
-      "title": "TTWO: GTA VI PC port confirmed — good news for long-term holders",
-      "detail": "Take-Two rose 1.4% last night and there's fresh positive news: a Take-Two legal action against a modder accidentally confirmed a PC version of GTA VI is in development. That expands the game's total addressable audience significantly. Some China backlash to GTA VI content is worth watching, but the PC confirmation is a genuine tailwind. Hold comfortably.",
+      "title": "MSFT on a Roll — Sit Tight",
+      "detail": "Microsoft jumped 1.75% last night, now up over 3% on your entry. Analyst commentary highlights it's trading at a relatively cheap 18x earnings compared to peers, and its AI strategy (Azure, OpenAI partnership, Snowflake deal) is generating real momentum. Nothing to do here except enjoy it — this is the long-term AI infrastructure story playing out.",
       "urgency": "green",
-      "ticker": "TTWO",
+      "ticker": "MSFT",
       "action": "hold"
     },
     {
-      "title": "RBA decision tomorrow — rate hold expected but watch the language",
-      "detail": "The Reserve Bank of Australia meets tomorrow and almost all economists expect rates to be held. The more important thing to watch is what the RBA says about the future — if they signal cuts are coming sooner, Aussie bank stocks and property could lift. If they sound hawkish (i.e. still worried about inflation), it could weigh on the market. This affects your ASX ETFs (VDHG, DHHF).",
-      "urgency": "red"
-    },
-    {
-      "title": "GXAI: AI ETF under pressure but sector news is mixed-positive",
-      "detail": "GXAI fell 0.6% today following the NASDAQ tech drop. However, the underlying AI story has some positive developments — Google is rolling out new AI models to compete with OpenAI and Anthropic. The NSA is reportedly mulling restrictions on AI cryptography research, which is a mild regulatory headwind to watch. Long-term AI growth thesis still intact.",
-      "urgency": "green",
+      "title": "GXAI — AI Valuation Debate Worth Watching",
+      "detail": "Your AI ETF is down 17% from entry and slipped again today. The broader debate about whether AI stocks are overvalued is running hot, with some analysts flagging they look priciest in decades. That said, Google's new models and ongoing enterprise AI adoption are genuine tailwinds. For a long-term holder, this is a hold — but be aware short-term volatility in this space could continue.",
+      "urgency": "orange",
       "ticker": "GXAI.AX",
       "action": "hold"
     },
     {
-      "title": "NASDAQ sold off hard last night — US markets open again tonight",
-      "detail": "The NASDAQ fell 2.37% and the S&P 500 dropped 1.47% last night, led by tech weakness. US markets open again tonight around 11:30 PM AEST. If the selloff continues, your US holdings (GOOG, MSFT, TTWO) and US-exposed ETFs (VTS, VDHG) could face more pressure tomorrow morning. Nothing to act on now — just be aware.",
-      "urgency": "orange"
+      "title": "US Markets Soft Last Night — Don't Panic",
+      "detail": "The S&P 500 fell 1.09% and the NASDAQ dropped 1.53% last night. This dragged on VTS and VDHG today. No single dramatic catalyst — just some profit-taking after a strong run. For a long-term buy-and-hold investor, a single soft session in the US is completely normal background noise. Sit tight across your diversified holdings.",
+      "urgency": "green"
+    },
+    {
+      "title": "GTA 6 PC Version Confirmed (Accidentally) by Take-Two",
+      "detail": "Take-Two issued a legal takedown of leaked GTA VI PC port code, which essentially confirms a PC version is in development — something Rockstar had never officially announced. Combined with rumours of a massive 100-player online mode, the GTA 6 hype cycle is building. This is a medium-term positive for TTWO as the release window approaches.",
+      "urgency": "green",
+      "ticker": "TTWO",
+      "action": "hold"
     }
   ],
   "world": {
-    "summary": "The Middle East remains the dominant global story, with a US fighter jet hit by friendly fire in the Strait of Hormuz, Iran seeking a ceasefire deal in Lebanon, Houthi missiles hitting Riyadh, and Israel claiming it has killed the latest Hamas leader in Gaza.",
+    "summary": "The Middle East remains the dominant global story, with Iran-backed tensions spreading across multiple fronts — from Gulf shipping to Lebanon — while Trump takes a calculated waiting game on Iran's finances. Meanwhile, the global economic outlook for 2027 is being heavily pinned on AI delivering the goods.",
     "stories": [
       {
-        "title": "US F-16 hit by friendly fire in Strait of Hormuz",
+        "title": "Fujairah Becomes New Flashpoint in Gulf Tanker War",
+        "source": "Splash247",
+        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE95Nzl3TzNXb1FGdEVKbHp5eGlQZlBmV296UXBiM044a0FJbXJMTURJaDd4a3RXRjhTUEJ1dDE2ajNZdko1VlZ3bEp1blpWMTI5S1cwZDE4ZEx4SENwQVlXcHJUVEd3Nlh4bDFOUndJemlpbjhDUlk0aVF5aGVWZw?oc=5",
+        "why_it_matters": "The UAE port of Fujairah — one of the world's busiest oil bunkering hubs — has emerged as the latest flashpoint in an escalating tanker conflict in the Gulf. Ships in the area are reporting attacks or threats, raising concerns about safe passage for oil tankers through the region. For everyday Australians, disruptions to Gulf shipping can push oil prices higher and flow through to petrol prices at the bowser."
+      },
+      {
+        "title": "Trump Playing 'Strategic Patience' as Iran's Oil Revenue Set to Run Dry by Year's End",
+        "source": "CBS News",
+        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdUhEcnA3cElRYlo1U01tVFc3UXV0MG5aQldKZlJocnNyaG9NUEp1NzBkc1Zzbk5hbTgySkpKQi1HVUxCa1I5aFVXLXNUZDk3di0xdUtZT0xMbGVoVzhoMGY3cVZ2ZnZqWUpZdU51Zlp4OVlFcmV5MWh6VUdPeEt1dzVSRVByTFhBWmdHZ1ZlaXEzUGxRS293TklPQ1psYVJZTDlBdHJMajNxZVpXMDBlcTBR?oc=5",
+        "why_it_matters": "The CIA has told the Trump administration that Iran's oil export revenue — squeezed hard by sanctions — is on track to run out by the end of this year. Trump is reportedly exercising 'strategic patience', betting that financial collapse will force Iran to the negotiating table without military action. If true, this could either de-escalate the region significantly or trigger a desperate move by Tehran — both scenarios would have big implications for oil prices and global markets."
+      },
+      {
+        "title": "Iran-Backed Hezbollah Protests Spark Chaos in Lebanon Amid Civil War Fears",
+        "source": "WFIW",
+        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQYlN1ZXlHZlRuU18xZkhvRXVkOWMtemE2Nzg3RnQwVzVlVW8zSVd0MjVfbF94eExjRUFLb0dySWMwQWtHUklCYjFCVXJ0YWZycExzTXR0ay1CM056NjFpb0k3dGZVa0xaYUZJZWNhNUMtdUwyanhsUW5VeFBjT0NfOFBIajdKRkVQWTVaSlJaS1VZTVNpMTlDMUtoZXhaLVB3NkVueEFmZU9KME9GRUNxSmJRT29BalFPM0Y0M2Q0aVE0bWhpX2g1czBR?oc=5",
+        "why_it_matters": "Iran-backed Hezbollah has launched large-scale protests across Lebanon, unleashing significant civil unrest in a country already on the economic brink. Lebanese officials are openly warning about the risk of a return to civil war. This adds another layer of instability to the broader Middle East picture, with knock-on effects for regional stability and humanitarian conditions for millions of people."
+      },
+      {
+        "title": "Iran's Foreign Minister to Visit Iraq This Week",
         "source": "The National",
         "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOakF5SDJhMkpCQ3MyUlA0TU9lRnVPYzlneEwtYm1IX001ZE14ellDd0pOcW50UEtXNFNMak9ObERNUHpvU3BJaVI4eDh0bjlyRWZoZDBQdTNlQy12WUNCMTZra1hZVmltbDB3eGhxNFNxQ2N5TEdUWFFnUFRqVWRfdjhWSUc1aTlULUFoQ25yWF9fQ08tMVE?oc=5",
-        "why_it_matters": "A US F-16 fighter jet was struck by friendly fire in the Strait of Hormuz, one of the world's most strategically critical waterways — roughly 20% of global oil passes through it. The incident raises tensions in an already volatile region and highlights the risk of military miscalculation. Oil prices nudged up 1.5% to $84.36 overnight, partly reflecting this elevated risk. If the Strait were ever seriously disrupted, oil prices and global shipping costs would spike sharply."
+        "why_it_matters": "Iran's Foreign Minister is heading to Baghdad this week for high-level talks, seen as part of Iran's effort to shore up regional alliances as its financial position worsens. Iraq sits at the crossroads of US and Iranian influence in the Middle East — these talks could either help broker a de-escalation or signal Iran is building a coalition to push back. Worth watching as the region remains extremely fragile."
       },
       {
-        "title": "Iran seeks ceasefire deal in Lebanon, talks with US ongoing",
-        "source": "VOV World",
-        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOV05ZNXc5MUxyNk5telFvOWlzdGxma2l2TVY0b2dITEFDQkV6VGRNTk1Lb25wU3h6YllXYUFOYlJyenBzS3E2Q0FCVzhtbWhkcnBkN0tBdGRDTU44Z0lzSlV0dXRfQ1QwMzNFMnhXck40WVowYTZEeUlxa1Y1c2JQZTBxMjR6SE9uV3d1M2otWHdMTkdNRnFJdFo3SzBMSzNDYlBjUHMxWUN6QVBaR1ZWY1Y1WFozR0F2N1dsN0lESlpwaVdoYS00Y2h0Yw?oc=5",
-        "why_it_matters": "Iran is reportedly seeking an end to hostilities in Lebanon as part of a broader interim deal being negotiated with the United States. This is a significant diplomatic development — if it holds, it could reduce the risk of a wider regional war involving Hezbollah and Israel. It's also a rare sign of diplomatic back-channel progress between Washington and Tehran, two countries that have been at loggerheads for decades. Markets would react positively to any sustained de-escalation."
-      },
-      {
-        "title": "Houthis strike a skyscraper in Riyadh",
-        "source": "NPR",
-        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOaTdhcmdiMEg5YktBYmhrcWY2cC05dUtzTWRxYnZnZHBjSFRwNjF6TzVnb3dZQU5naTlwd1hkMkdDVFdwV2p2Z3ptVF9jMGYwS3RRQUo0QzN6Mkw5TDhoeWxqV0pGTWZYejluU0VLUmhxQXNQeURDdDRxdFJzUW8tc0hUWElYZ0ZFbU5SOWFXWklkU2NzMnVTTGp3?oc=5",
-        "why_it_matters": "Iran-backed Houthi rebels have claimed responsibility for a missile or drone strike on a skyscraper in Riyadh, Saudi Arabia's capital. This is a serious escalation — Saudi Arabia is the world's largest oil exporter, and strikes on its capital are rare and deeply provocative. The Houthis have been firing on Saudi and UAE targets as retaliation for the ongoing Yemen conflict. Any sustained campaign on Saudi infrastructure could push oil prices significantly higher, which flows through to petrol prices globally."
-      },
-      {
-        "title": "Israel says it has killed the latest Hamas leader in Gaza",
-        "source": "NBC News",
-        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSjZ4NmhzTVdPa3k3WXZwQzIzZm1VUFZ6STJ5OU9sQWQ2S2MtRlRsSVZuTFV6TnJoNVRpYXVoOFBBMTlOUUR3SWZyLUZmWnhjT19JUWVGa1FPWTNyX1JNbHV6b3F3cy1aaXFWU0pQTENJNkUzeFZwMkZwVW5nRjA0a3l5VXpENUlvUm1OUzkzMDZVMmJUTUtwZ2xoOGJOQQ?oc=5",
-        "why_it_matters": "Israel has claimed it killed the most recent Hamas leader in Gaza, as a political deadline looms domestically for moves to oust Prime Minister Netanyahu. Hamas has cycled through leadership repeatedly during the conflict, so the military impact of losing another leader is debated — but politically it gives Netanyahu a headline win at a critical moment. The broader Gaza conflict shows no sign of ending, and the pressure on Netanyahu's government continues to mount."
-      },
-      {
-        "title": "US NSA weighing restrictions on AI-powered encryption research",
-        "source": "The Block",
-        "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPNE5WYW1fVEZjaHN4dGFSX3NiSUdsVWdJNGhhLVgxdUdVenMyRWZpT29yUXFEZHN6VXJVX2pjVlFkaHd4X2Q1RldOM2loQUlKWFQ3RGtaQnhhWGk0ODNoUDdPaktpeG92b3hlaFJPeXJkWjNkZlpkS3JudzFhOHdtcHZIV05wVHYyb3lNNzN2blNlbmMydGxaZXlqRFRTSmc0Y3VuelpmVmlBeFdoVW9YM09CVHhRRUtwSHlJWU8xc0RRSzh0aWRGYzQyMk1Xd3lVT2EzRHpsUnlpVGRYWXZNTl9lSVh5QnJUTmdWNGlHbVIzd1dxUnh5Wm8yUQ?oc=5",
-        "why_it_matters": "The US National Security Agency (NSA) is reportedly considering restrictions on AI research involving cryptography (the science of encrypting and securing digital communications), after some AI labs warned their models could potentially crack current encryption standards. Reports say the NSA has at times slowed AI model releases from Google, OpenAI and Anthropic when this risk appeared plausible. This matters because modern encryption protects everything from banking to government secrets — and if AI can break it, the implications for digital security globally are enormous."
+        "title": "2027 Global Economic Growth 'Heavily Reliant on AI Boom', Says Munich Re",
+        "source": "Reinsurance News",
+        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdXA1OTNaM19hWS1sNDBEM19yTVYwZkpfVVlwSDA4NTI3M1FtOW5VQ3k1M3ZjcVB4WkVUdkg0blZ6TlZwNmVtTzFuS1VrdlNuelVNM0R3WlJKU3piTjhZbTZ1NEhhQVF1aXI2emtUbzAxZ0lrYkVubml5cGdPRFZZS3BYTFdkZEpObGVINWE3Y2xYTmhlUDVwYUhUTQ?oc=5",
+        "why_it_matters": "Munich Re — one of the world's largest reinsurance companies and a major economic forecaster — has warned that 2027 global growth projections are now heavily dependent on the AI boom actually delivering. If AI investment and productivity gains don't materialise as expected, growth forecasts could be revised down sharply. This matters for anyone holding tech or AI-linked investments (hello, MSFT, GOOG, GXAI), and for the broader global economy."
       }
     ]
   },
   "markets": {
-    "summary": "Last night's US session was rough — the NASDAQ fell 2.4% and the S&P 500 dropped 1.5%, dragged down by big tech names. The ASX held up comparatively well today, slipping just 0.2%. Oil rose 1.5% on Middle East tension, gold nudged up slightly, and the Aussie dollar edged lower against the USD.",
+    "summary": "Last night the US fell — the NASDAQ dropped 1.53% and the S&P 500 slid 1.09% — as markets took a breather after a strong run. The ASX 200 today closed just 0.22% lower, holding up relatively well. Oil dropped sharply, gold nudged higher, and the Aussie dollar softened a little.",
     "indicators": [
       {
         "name": "ASX 200",
         "value": "9,142",
         "change_pct": -0.22,
-        "note": "Quiet session today — the ASX largely shrugged off the overnight US selloff."
+        "note": "Quiet session today, down just 22 points. Held up better than US markets."
       },
       {
         "name": "S&P 500",
-        "value": "7,297",
-        "change_pct": -1.47,
-        "note": "Last night's session saw a broad selloff, led by tech stocks. Not a crash, but a meaningful down night."
+        "value": "7,217",
+        "change_pct": -1.09,
+        "note": "Last night's session saw the S&P give back over 79 points — no single dramatic catalyst, just profit-taking after a strong stretch."
       },
       {
-        "name": "NASDAQ",
-        "value": "24,187",
-        "change_pct": -2.37,
-        "note": "Tech stocks led the declines last night. MSFT and GOOG both fell sharply as part of this."
+        "name": "NASDAQ Composite",
+        "value": "23,815",
+        "change_pct": -1.53,
+        "note": "Tech-heavy NASDAQ fell hardest last night, dropping over 370 points. AI and tech stocks saw some selling."
       },
       {
         "name": "Crude Oil (WTI)",
-        "value": "US$84.36",
-        "change_pct": 1.46,
-        "note": "Oil climbed on Middle East tension — a US jet hit by friendly fire in the Strait of Hormuz and Houthi strikes on Riyadh."
+        "value": "$81.32",
+        "change_pct": -2.2,
+        "note": "Oil dropped over 2% last night to $81.32/barrel, despite the Gulf tensions. Market seems to be pricing in the demand side of the equation more than supply fears right now."
       },
       {
         "name": "Gold",
-        "value": "US$3,792",
-        "change_pct": 0.22,
-        "note": "Gold nudged up slightly, reflecting mild safe-haven demand amid geopolitical uncertainty."
+        "value": "$3,803",
+        "change_pct": 0.53,
+        "note": "Gold ticked up slightly to $3,803/oz as Middle East uncertainty kept safe-haven demand ticking along."
       },
       {
         "name": "AUD/USD",
-        "value": "0.6592",
-        "change_pct": -0.43,
-        "note": "The Aussie dollar slipped slightly. A weaker AUD means your US holdings are worth a touch more in AUD terms."
+        "value": "0.6587",
+        "change_pct": -0.5,
+        "note": "The Aussie dollar slipped half a percent to around 65.9 US cents, partly on soft global risk sentiment. A weaker AUD boosts returns on your US holdings when converted back to dollars."
       }
     ]
   },
   "politics": {
-    "summary": "All eyes are on the Reserve Bank of Australia tomorrow, with economists almost universally expecting rates to be held — but the question is what the RBA signals about future moves. Meanwhile, Australians are being warned about a 'fundamental problem' in household finances after borrowers were hit with $6,500 in extra costs in 2026.",
+    "summary": "The RBA's final rate decision of the year is the dominant story in Australian domestic news. The Treasury has also dropped its mid-year budget update (MYEFO), and it's not pretty — slower growth and higher unemployment forecast for 2027.",
     "stories": [
       {
-        "title": "RBA decision tomorrow — hold expected, but what comes next?",
-        "source": "The Adviser",
-        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOeVFvM0VzSWlyM2NQOGpwY2pzRjF4WElHWmZjNG55ejJ4d0R5R3RmU2oyMEdFY0xYXzNGWjVkMmpEcXJQcjFZZ3g0bEMwZkVORmdfcUhrellzQzBoOU5CTm90NjNJVEUzdWtCSEZMR0J1MmxRVkhyTWMzZjI2cWlLUGpBUFpqMmhKWlZ2bDdwRFBLVGtTVF9N?oc=5",
-        "why_it_matters": "The RBA meets tomorrow and almost all economists expect the cash rate to stay on hold. But the real story is what the RBA says about where rates go next. The Australian economy is cooling — GDP growth is slowing, households are under financial stress, and inflation is gradually falling. If the RBA signals cuts could come soon, that would be a relief for mortgage holders and could lift consumer spending. If it stays cautious, the squeeze on household budgets continues."
+        "title": "RBA Expected to Hold Rates at Final Meeting of 2026",
+        "source": "Crikey",
+        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcnpWQjlza3ZuQlZzQ1h4ZVFiQW5rdDVQSXlOVnljazVRNS1aUGRlS2JHaklvUjJfTUUyRGVrQm9pMGpSNTFVemtxVDQ3bEtJUEFmM2FxaEdlcDhlYUE1NkcydnJQNG83YVEydExHOFlPVUY0WFpwR1BMbGpNSW1HWEtnaEI0Nmw0S1R2ZXZ3Nm5qa3R4c2Y0SnZ1aTlBejZTblhmV0czM2JBbl9tVk5vMTVka3MzUWRseXV6eUhGb2Z3eTJl?oc=5",
+        "why_it_matters": "The Reserve Bank of Australia is widely tipped to leave the cash rate unchanged at its December meeting — the last of the year. This comes after a year of hikes that have added approximately $640/month to repayments for average mortgage holders. Most brokers and economists see the RBA pausing to assess whether inflation (currently sitting above target) is coming down fast enough before making any further moves. The question now is what 2027 looks like — the RBA's forward guidance will be closely read."
       },
       {
-        "title": "Borrowers cop $6,500 hit in 2026 — warnings of a 'fundamental problem'",
-        "source": "Yahoo Finance Australia",
-        "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWkhIV1dNcmJpRC1CN2Y0dm9vMUE1d01McElPSjhUbUpkaWNoQmJKRFl4MnUxaDctQ2VfN3VvMnRwRl9VdHVHRXlfajZqaHlIcG1kSFk1elJ0bGpTUzhQTTJtMlAtNWlIWTlaaEVIOHA1VGhxVkU0WENBV0VDMU9aVG9VaXBVMWVLSGhuVFBwNExQdnUtZVgtRmg5bVFXVXZXS0pxQUdhenBQMzVLMG5KY1pwMEgyTG5ia2lHRWlaOHNXeVAzb1hsOVJjVjZYSVpwZExnZFpwUUZTZw?oc=5",
-        "why_it_matters": "Australian borrowers have been hit with an average $6,500 in additional costs in 2026, according to new analysis — a combination of higher mortgage repayments, rising insurance premiums, and increased utility bills. Analysts are warning of a 'fundamental problem' with the structure of household finances, as wage growth hasn't kept pace with these cost increases. This is squeezing consumer spending, which is a major part of the Australian economy, and helps explain why the RBA is under pressure to consider cutting rates."
-      },
-      {
-        "title": "Will inflation ever fall back to 2%? ABC takes a look",
+        "title": "Treasury MYEFO: Slower Growth, Fewer Jobs, Tighter Budgets Ahead",
         "source": "ABC News",
-        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVk1GQWVlT2Q2ay1tQjh3QW83NjZTMzRPNk9tdlZNSUR2TVh0Si1mR0pJQ2xHUzNSYmxsa0x4YTdrUTNjV05XYkFxd29jeGoyeFNpRzVDREtHNmNxMThDVXhuU3VodUhlRXp4TXNlZlA3Y0taTHFkeXBuTjViVTVUMXFWUzItOFBQVG83eVRZN3FjaUNHUnVPXw?oc=5",
-        "why_it_matters": "ABC is asking whether Australian inflation will ever settle back below 2% — the bottom of the RBA's target band (2-3%). The concern is that some price pressures, particularly in housing, insurance and services, have become 'sticky' — meaning they're not responding to higher interest rates the way goods prices did. If inflation stays persistently above target, the RBA may keep rates higher for longer, which continues to hurt mortgage holders and slow the economy."
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZDdpN0VFcGtFWGFBUUFxLW8weElISnQ4dllkQXZFOHEyLVQ5TGJXOW5PakRwVUYwOXIzV2ZqejV1Q0FZRzdEeGFpanN1WXVnUmlsYUc3X3ZZd2ItQnFkWmhDWktnVUFaMXV2VG1ocVFQRl8tckpSdmRHcTBoelA1QW9VNl9RZ0ZIZzZHTEVzYTZMUWRKemp0ZzRUUGd3OE9iUExfaHk1aTFiaDQ?oc=5",
+        "why_it_matters": "Australia's Treasury has released its Mid-Year Economic and Fiscal Outlook (MYEFO) — essentially the government's mid-year report card on the economy. The headlines are gloomy: Treasury now forecasts slower economic growth and higher unemployment in 2027, with households expected to rein in spending. More job losses are flagged across various sectors. For everyday Aussies, this means the cost-of-living squeeze isn't easing as fast as hoped, and the job market may get tougher before it gets better."
       },
       {
-        "title": "Could the RBA actually raise rates again? Motley Fool weighs in",
-        "source": "The Motley Fool Australia",
-        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPODhLVjZtRzA2VXNxMFZhYzA4bFhjMk9MU3pPemRiYW9KWDYzcEJIZExaZmNjdHdMNTRYZXRnUnZ3YzZPd2VPQUtpYUQxVEFYSU1tNVY4R2lQRHhGaFJobXNRaXNhU0h5b0l1MFB3d015dHFzeDE0MVdjRV8yR2FzX0pYdVRCMHg0WVg1d3hKa0tFUS1GcHFxYzdBb19OSGJPbnp1MDloN1luRDd3OFVjNVlXSjJfOTV2Wmw4VmlLOVlZY043Zk5jMXFUMA?oc=5",
-        "why_it_matters": "Despite near-universal expectations of a hold, some economists haven't ruled out another rate rise. The Motley Fool Australia notes the Australian economy is cooling fast — which argues against a hike — but persistent services inflation could keep the RBA on edge. A surprise rate rise tomorrow would shock markets, hit the Aussie dollar and ASX, and add more pain to already-stressed mortgage holders. It's unlikely, but not zero probability."
+        "title": "Will Inflation Ever See a '2' Again? The RBA's Big Question",
+        "source": "ABC News",
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVk1GQWVlT2Q2ay1tQjh3QW83NjZTMzRPNk9tdlZNSUR2TVh0Si1mR0pJQ2xHUzNSYmxsa0x4YTdrUTNjV05XYkFxd29jeGoyeFNpRzVDREtHNmNxMThDVXhuU3VodUhlRXh4TXNlZlA3Y0taTHFkeXBuTjViVTVUMXFWUzItOFBQVG83eVRZN3FjaUNHUnVPXw?oc=5",
+        "why_it_matters": "ABC News is asking the question on every mortgage-holder's lips: will Australian inflation ever fall back to the 2-3% target band? After years above target, the RBA and Treasury are both hedging their bets. If inflation stays sticky, more rate hikes remain possible in 2027 — directly affecting mortgage repayments, consumer confidence, and the property market. The answer will shape financial conditions for millions of Australians next year."
       }
     ]
   },
   "ai": {
-    "summary": "Google is pushing back hard in the AI race with new models, the US NSA is reportedly considering restrictions on AI cryptography research, hundreds marched in London demanding AI regulation, and the UK government pushed back — saying it won't pass new AI laws.",
+    "summary": "Big AI regulation stories dominating today — the NSA is scrambling to control AI-powered code-breaking research, Google is mounting a serious comeback against OpenAI and Anthropic, and protests in London are demanding governments step up and regulate the technology.",
     "stories": [
       {
-        "title": "Google launches new AI models to rival OpenAI and Anthropic",
+        "title": "NSA Moves to Restrict AI-Powered Encryption Research",
+        "source": "Axios",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAtZ1lxN3EtTTBwVjRiN0FFRWNyT0w4R3NaYmdONXJ4My1QMzZGT3lHWUVmQUZQU3dSVWk4QlB4SmIzZjNuc1RzWXAtTi0tb3N0NVFLX0xjQmJqSFpuNmpaTHV6cmZtRTYtWC1ndWp6eVRnSGhwOFE?oc=5",
+        "why_it_matters": "The US National Security Agency is reportedly scrambling to put new rules in place after OpenAI, Anthropic, and Google discovered that their AI models can find weaknesses in internet encryption — the technology that protects everything from your bank account to private messages. The companies have voluntarily paused this line of research at the NSA's request, but the revelation that AI can crack encryption algorithms is alarming for global cybersecurity. The NSA is now working on formal restrictions to prevent this research being published or misused."
+      },
+      {
+        "title": "Google's New AI Models Make It a Real Rival to OpenAI and Anthropic Again",
         "source": "The Information",
-        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMVB3RUt1WDZJNm9MR1lXdFA5UTZFdTFwSFBSZnVRZ1loQTZwdnNRYUpFenk3QmJQR2RKem5sUDZGUWlCWHZiUFJzR3VyQnRtOGdHWUM5OThxaC1iTk5XRkpLOXh5TUNZckUwNXZ4NWV3LUpNZzViZHRELVk0Rk51TUo0SFEwRlB3Q19lUld1d1hEcVAzdks2OTVsUFhuelBNRVE?oc=5",
-        "why_it_matters": "Google has released a new suite of AI models designed to sharpen its competition against OpenAI (maker of ChatGPT) and Anthropic (maker of Claude). After a period where Google was perceived as playing catch-up in the AI race, these models are described as putting it back on a genuinely competitive footing. This is relevant to your GOOG holding — a stronger AI product line means Google can defend its core Search business from AI-native competitors and grow its cloud AI revenues."
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMVB3RUt1WDZJNm9MR1lXdFA5UTZFdTFwSFBSZnVRZ1loQTZwdnNRYUpFenk3QmJQR0RKem5sUDZGUWlCWHZiUFJzR3VyQnRtOGdHWUM5OThxaC1iTk5XRkpLOXh5TUNZckUwNXZ4NWV3LUpNZzViZHRELVk0Rk51TUo0SFEwRlB3Q19lUld1d1hEcVAzdks2OTVsUFhuelBNRVE?oc=5",
+        "why_it_matters": "Google has released a new generation of AI models that industry insiders say are genuinely competitive with — and in some areas better than — the latest from OpenAI and Anthropic. After a period where Google was seen as playing catch-up in the AI race, this marks a significant shift. The new models are being integrated across Google's products and cloud services. For GOOG holders, this is a meaningful positive for the long-term revenue story."
       },
       {
-        "title": "NSA reportedly pausing AI model releases over encryption concerns",
-        "source": "The Block",
-        "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPNE5WYW1fVEZjaHN4dGFSX3NiSUdsVWdJNGhhLVgxdUdVenMyRWZpT29yUXFEZHN6VXJVX2pjVlFkaHd4X2Q1RldOM2loQUlKWFQ3RGtaQnhhWGk0ODNoUDdPaktpeG92b3hlaFJPeXJkWjNkZlpkS3JudzFhOHdtcHZIV05wVHYyb3lNNzN2blNlbmMydGxaZXlqRFRTSmc0Y3VuelpmVmlBeFdoVW9YM09CVHhRRUtwSHlJWU8xc0RRSzh0aWRGYzQyMk1Xd3lVT2EzRHpsUnlpVGRYWXZNTl9lSVh5QnJUTmdWNGlHbVIzd1dxUnh5Wm8yUQ?oc=5",
-        "why_it_matters": "The US National Security Agency has reportedly been quietly slowing the release of AI models from Google, OpenAI and Anthropic when those labs warn their AI could plausibly crack current encryption systems. Encryption is what keeps your banking, emails and government data secure. The fact that frontier AI models are even approaching the point where they could break this is a major development — and it explains why the NSA is now considering formal rules around AI and cryptography research."
-      },
-      {
-        "title": "Hundreds march in London demanding AI regulation",
-        "source": "A News",
-        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSGQ5U0xjdTNGZ2dId3FUYTJYNWV4bmh1bmxoT0JabkdnYm1yVVdBdDhCWFozZ1IybFJ4MFhmRTZxdEdIY2ZheGdobnV0d3VXMjYwTzhSZEpqUXNITGx3N1RmV1NVRTJyTlBVOHlTMDVpTjVpM25tUFVIVjkzQXZ1eV9UNDVtRlNFWjV4bXptdF9iVWM3SFFCSC1lOWVhZW1XS092UjR6Q3pOR2UtT3Nyek9YbkdkTmhvWncxNEN3YU00ams?oc=5",
-        "why_it_matters": "Hundreds of protesters took to the streets in London this weekend calling on the British government to introduce stronger laws governing artificial intelligence. The marchers are concerned about AI's impact on jobs, privacy, and the spread of misinformation. The protest reflects growing public unease about how fast AI is developing without clear rules or accountability — a tension playing out in governments around the world."
-      },
-      {
-        "title": "UK government says no new AI laws — prioritising growth over regulation",
+        "title": "Hundreds March in London Demanding Government AI Regulation",
         "source": "The Guardian",
-        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVGZNT0xWU3V2Y2M1bGZ5SWJocmJGX3ZkT2ctdGNwSmFzMllOWHZzTkZ4T1MtMDRkSHN3dGJKQVJZLTdfUHA2U29leDJOaV94M2hMU1BHTWdmLWI2cVI4T19IaTd3S1UycUZmMnVka2c1ejVpMlNYR1R0ZnJMRzk2RlFWdFJVSTdoTGZnbjB5MjRldVJ3N0syV2pUUDdwWXRSaklQQkJHbHpfZUVBVmtDMF84em1uMXJ5NXBpYjg2dlVaZw?oc=5",
-        "why_it_matters": "The UK's Business Secretary came out firmly against introducing new AI regulation laws, saying the government's priority is to make Britain a hub for AI development rather than slow it down with legislation. This directly contradicts what protesters outside were demanding. The UK is betting that attracting AI investment will drive economic growth — but critics argue that without guardrails, the risks of unchecked AI (bias, misinformation, job losses) will fall on ordinary people."
+        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUEdJRkxSM2w0Y1IwX0dpNGdMNlRyWndMcXFhQksxcTM3ZXpwZ0s0OHNMajRoUjB3b0hrR3RySzdRbFZ3ckd0VzdraWZ1WWhJX0Noa2V3cHZkd080eVM2bDhrWUtfMURDNERsTS1tQVF6amtpb1hzQ0IzQ2FVYkwyaTVwSWRMVmRKT0l3YmlfcGpPMDlMSHZYR09UOA?oc=5",
+        "why_it_matters": "Hundreds of people marched through London on Sunday demanding the UK government regulate artificial intelligence, with protesters describing themselves as 'unified across the political spectrum' — a rare mix of left and right joining forces. The demonstration comes as the UK's Business Secretary has simultaneously warned against laws that could slow AI development, highlighting the deep tension between innovation and safety that governments worldwide are grappling with."
+      },
+      {
+        "title": "UK Business Secretary Warns Against Laws Slowing AI Development",
+        "source": "BBC",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBOai1aT3dCZjBIWVdWY1NaVGNmS3M4TXZ4VnkzMlIwLWRzdVpCVTM0dTUtYXl2bU52dnhsbUxsX294TGc1ZkVlU1Rnb3lDdVlRemI1cExZTkUtbm8?oc=5",
+        "why_it_matters": "Britain's Business Secretary has pushed back against calls for heavy AI regulation, arguing that overly restrictive laws risk stifling innovation and economic growth. This puts the government at odds with protesters and many AI safety advocates. The debate reflects a global tension: how do you get the economic benefits of AI while preventing its risks? The outcome of these policy battles will shape how quickly AI companies can operate and grow — directly relevant to holdings like MSFT, GOOG, and GXAI."
       }
     ]
   },
   "sport": {
-    "summary": "The Roosters edged the Knights 19-18 in a Grand Final thriller at Accor Stadium. Mark Nawaqanitawase scored on his rugby union return, Herbie Farnworth's signature went to Budgy Smuggler in a quirky off-season move, and Nick Kyrgios is in fresh controversy over 'misogynistic abuse' claims.",
+    "summary": "NRL Grand Final delivered a classic — the Roosters edged the Knights 19-18 in a nailbiter at Accor Stadium. Meanwhile Nick Kyrgios is in a fresh controversy off the court, and young Aussie tennis talent Cruz Hewitt is chasing an Australian Open wildcard.",
     "stories": [
       {
-        "title": "Roosters win the NRL Grand Final 19-18 over the Knights",
+        "title": "Roosters Win 2026 NRL Grand Final 19-18 Over Knights in Last-Gasp Thriller",
+        "source": "ABC News",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5aVUxZNDhMLWlibHZITzZmUUxfTE96QkQ0VDVHUFBWcHpSYTF0dll2Q3JZZmRnQmxKU1ZHQ29Eclh1TUM3YWE2Vm5QaDduaGhZXzdtcEV6blUydUdoZHdVeDdyR0t5UQ?oc=5",
         "category": "NRL",
-        "why_it_matters": "The Sydney Roosters claimed the NRL premiership in an absolute nail-biter at Accor Stadium, defeating the Newcastle Knights 19-18. It doesn't get closer than a one-point Grand Final. It's a massive result for the Roosters club — and a heartbreaking near-miss for the Knights, who were one point away from ending a 25+ year drought. Full result: Roosters 19, Knights 18."
+        "why_it_matters": "The Sydney Roosters claimed the 2026 NRL premiership, defeating the Newcastle Knights 19-18 in a Grand Final that went right down to the wire at Accor Stadium. One point separated the teams at the final whistle — a result that will sting the Knights and their fans. The Roosters add another title to their storied history in what was clearly one of the best Grand Finals in recent memory."
       },
       {
-        "title": "NRL premiership winner Mark Nawaqanitawase returns to rugby union — and scores",
-        "source": "Rugbypass.com",
-        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdGtzSE4takotekJHaXVXdEd3T3FJa1BUSUplVGppNElBb0lQRjFjd3cxRGU1bUNjeXViR1AwaVJlU2w4OHNhdF9wdG9kTHVpM21oanNRVVJtVV9FZlNSczhFX2JFZ2lWbklCdHZNLWR6eXlrdzhMb0VHTHpqX0IwNlV2VXZlR1loTXl6b19vSUpENHhMaExBaEV2azdCNWk5SndYQnV3?oc=5",
-        "category": "Rugby Union",
-        "why_it_matters": "Mark Nawaqanitawase, who won the NRL premiership with the Roosters, has made his return to rugby union — and marked the occasion with a try. 'Nawa' is one of Australian rugby's most exciting talents and his cross-code journey has been closely watched. His return to the 15-man game is a boost for the Wallabies as they look to rebuild depth in the backline."
-      },
-      {
-        "title": "Herbie Farnworth signs with... Budgy Smuggler",
-        "source": "B&T",
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZ1FwR0g1Y3FzRkVkYjc0bXhNaGR2TUQ5TVN6OUpsR1VwWW1SVzN2SGJWV2N6VEJZZkJfVEhpWXBlN0JCTDhNSEY2X0ZFNGE5U3ZGS2ppTjRpMk5IUVVBWHVkdklQaHlyQ01iNklVM0RTLTdKTnBkbGdTbDBoblpPYUx5Q2VMSGYwR0cwdFNEOWU?oc=5",
-        "category": "NRL",
-        "why_it_matters": "In a funny off-season twist, Broncos and Blues winger Herbie Farnworth has signed a sponsorship deal with Australian swimwear brand Budgy Smuggler — beating out several NRL clubs apparently keen on him. It's a lighthearted story but shows NRL players increasingly building personal brand deals outside their club contracts."
-      },
-      {
-        "title": "Kyrgios fires back at 'misogynistic abuse' claims",
+        "title": "Kyrgios Hits Back Over 'Misogynistic Abuse' Claims Against Tennis Icon",
         "source": "Fox Sports",
         "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNUmFla2dSRmpjMkRSRXpVNHNLUjNzV1BMSmZqUkFDYmhnVTh1WVZGVVpnaUxoSkxBblp5MVduTXFvWlIyeFNKMENtRC0zNURFSXJQM1dZcVBDaWVvUE1HZms5ZWxiNW4xWU9oQnF2YkZBQnF6M0ZySVJFMlFFWkRmejFjMjIxNlM5UE53M0xfQWU5Sm1ETWowNjhRMV9KdlBWT1JhQlhLN3pHTV9iM2EtYkw3RUNlemF2bk1LYVZObDBCSTF0bndlMVI0eFJYVDI3NjBYRk1LRlBOZk5zVFV3?oc=5",
         "category": "Tennis",
-        "why_it_matters": "Nick Kyrgios has hit back at claims he engaged in a 'drunken tirade' and 'misogynistic abuse' against a tennis icon, saying 'enough is enough'. Kyrgios took to social media to defend himself and slam the person making the accusations. The tennis off-season is heating up with fresh controversy around Australia's most polarising player — right as the Australian Open prep ramps up."
+        "why_it_matters": "Nick Kyrgios has fired back at claims that a prominent tennis icon made 'misogynistic' remarks during a 'drunken tirade', publicly saying 'enough is enough'. Kyrgios took to social media to defend himself and slam the claims, keeping Australian tennis in the headlines for the wrong reasons as the Australian Open approaches. No names of the alleged icon have been confirmed in reporting."
+      },
+      {
+        "title": "Cruz Hewitt Eyes Australian Open Wildcard",
+        "source": "Eastern Riverina Chronicle",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdElWWk5ydWN1SkRkN2tCUnhOWG1DdlVNMGlyckR1SG5NZTdyeFZadVNOM213ZnlMbDlUZ3p1MGFFNUN0RmZ1aThlRm5wQ08wWE5meFFPZ25xNk1tV0RucUEyN3lsdVc3WEJ0aFRPcGxoMTRXb3RfaEYzR083NVRoR28zeGxlQWNUY2Z0THdwZTNUQzI1Z0pxSlJwWGlMVzhP?oc=5",
+        "category": "Tennis",
+        "why_it_matters": "Cruz Hewitt — son of Lleyton — is reportedly chasing a wildcard entry into the 2027 Australian Open, calling it his 'dream'. The young Aussie is working hard to earn a spot at Melbourne Park and would generate significant local interest given his famous surname. With the Aus Open just weeks away, the wildcard selection will be one to watch."
+      },
+      {
+        "title": "Herbie Farnworth Signs with Budgy Smuggler Over NRL Clubs",
+        "source": "B&T",
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZ1FwR0g1Y3FzRkVkYjc0bXhNaGR2TUQ5TVN6OUpsR1VwWW1SVzN2SGJWV2N6VEJZZkJfVEhpWXBlN0JCTDhNSEY2X0ZFNGE5U3ZGS2ppTjRpMk5IUVVBWHVkdklQaHlyQ01iNklVM0RTLTdKTnBkbGdTbDBoblpPYUx5Q2VMSGYwR0cwdFNEOWU?oc=5",
+        "category": "NRL",
+        "why_it_matters": "NRL star Herbie Farnworth has reportedly chosen swimwear brand Budgy Smuggler as a sponsor over competing offers from NRL clubs themselves — a quirky off-season signing that highlights how athletes are increasingly managing their personal brands independently of their clubs. It's a sign of the times in professional sport, and a bit of fun at the end of the NRL season."
       }
     ]
   },
   "weather": {
     "location": "Gold Coast",
-    "icon": "🌤️",
-    "condition": "Mainly clear",
-    "temperature_c": 27.6,
-    "high_c": 31.2,
-    "low_c": 21.7,
-    "rain_chance_pct": 100,
-    "rain_mm": 9.1,
+    "icon": "🌦️",
+    "condition": "Light drizzle",
+    "temperature_c": 21.2,
+    "high_c": 25.1,
+    "low_c": 20.0,
+    "rain_chance_pct": 52,
+    "rain_mm": 0.6,
     "tomorrow": {
       "icon": "🌦️",
-      "condition": "Light drizzle",
-      "high_c": 24.6,
-      "low_c": 20.4,
-      "rain_chance_pct": 60,
-      "rain_mm": 0.1
+      "condition": "Drizzle",
+      "high_c": 29.8,
+      "low_c": 19.1,
+      "rain_chance_pct": 78,
+      "rain_mm": 1.1
     }
   },
   "nrl_round": "Grand Final",
@@ -305,43 +301,43 @@
         "ticker": "GOOG",
         "shares": 0.2277,
         "currency": "USD",
-        "current_price": 281.75,
-        "current_value_native": 64.15,
-        "current_value_aud": 97.32,
+        "current_price": 283.6,
+        "current_value_native": 64.57,
+        "current_value_aud": 98.03,
         "total_invested": 70.0,
-        "total_invested_aud": 106.19,
-        "pnl_native": -5.85,
-        "pnl_aud": -8.87,
-        "pnl_pct": -8.36,
-        "day_change_pct": -2.08
+        "total_invested_aud": 106.27,
+        "pnl_native": -5.43,
+        "pnl_aud": -8.24,
+        "pnl_pct": -7.75,
+        "day_change_pct": 0.66
       },
       {
         "ticker": "MSFT",
         "shares": 0.6319,
         "currency": "USD",
-        "current_price": 450.0,
-        "current_value_native": 284.36,
-        "current_value_aud": 431.36,
+        "current_price": 457.89,
+        "current_value_native": 289.34,
+        "current_value_aud": 439.26,
         "total_invested": 280.0,
-        "total_invested_aud": 424.76,
-        "pnl_native": 4.36,
-        "pnl_aud": 6.61,
-        "pnl_pct": 1.56,
-        "day_change_pct": -3.66
+        "total_invested_aud": 425.08,
+        "pnl_native": 9.34,
+        "pnl_aud": 14.18,
+        "pnl_pct": 3.34,
+        "day_change_pct": 1.75
       },
       {
         "ticker": "TTWO",
         "shares": 4.4474,
         "currency": "USD",
-        "current_price": 232.38,
-        "current_value_native": 1033.48,
-        "current_value_aud": 1567.78,
+        "current_price": 232.48,
+        "current_value_native": 1033.92,
+        "current_value_aud": 1569.64,
         "total_invested": 960.0,
-        "total_invested_aud": 1456.31,
-        "pnl_native": 73.48,
-        "pnl_aud": 111.47,
-        "pnl_pct": 7.65,
-        "day_change_pct": 1.39
+        "total_invested_aud": 1457.42,
+        "pnl_native": 73.92,
+        "pnl_aud": 112.23,
+        "pnl_pct": 7.7,
+        "day_change_pct": 0.04
       },
       {
         "ticker": "VDHG.AX",
@@ -428,11 +424,11 @@
         "day_change_pct": -0.3
       }
     ],
-    "total_invested_aud": 3373.08,
-    "total_value_aud": 3346.39,
-    "total_pnl_aud": -26.69,
-    "total_pnl_pct": -0.79,
-    "aud_usd_rate": 0.6592
+    "total_invested_aud": 3374.59,
+    "total_value_aud": 3356.87,
+    "total_pnl_aud": -17.72,
+    "total_pnl_pct": -0.53,
+    "aud_usd_rate": 0.6587
   },
-  "generated_at_utc": "2026-12-07T07:38:06.805970+00:00"
+  "generated_at_utc": "2026-12-07T20:56:36.650051+00:00"
 }
