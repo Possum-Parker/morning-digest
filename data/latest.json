@@ -1,292 +1,299 @@
 {
-  "headline": "Roosters win the NRL Grand Final by one point, PLS.AX surges 8% on the ASX, while four US states sue OpenAI, Google and Anthropic over \"ultrahazardous\" AI — big day all round.",
+  "headline": "US markets surged last night with the NASDAQ up 1.5%, ASX barely moved today, while four US states sued OpenAI, Google and Anthropic over AI safety — and the Roosters won the NRL Grand Final by one point.",
   "portfolio": {
     "movers": [
       {
-        "ticker": "PLS.AX",
-        "name": "Pilbara Minerals",
-        "change_pct": 8.13,
-        "note": "Pilbara surged 8.1% today — the best mover in the portfolio by a country mile. No specific news catalyst in the data, but lithium stocks can swing sharply on any hint of improving demand from China or battery makers. Despite today's pop, the stock is still down 60% from your cost base, so this is welcome relief but not a rescue."
-      },
-      {
         "ticker": "TTWO",
         "name": "Take-Two Interactive",
-        "change_pct": -2.92,
-        "note": "Take-Two fell nearly 3% in last night's US session. There's been a lot of noise around GTA 6's budget and whether the game can live up to its enormous hype and cost. The market may be getting jittery about the gap between blockbuster expectations and delivery — but nothing has changed fundamentally about the GTA 6 thesis yet."
+        "change_pct": -2.94,
+        "note": "Take-Two slipped nearly 3% last night in a session where most of the market was up — no specific news catalyst was available, but the stock has been under pressure. With GTA VI still the long-term story here, one bad night doesn't change the thesis. Down ~6.6% overall from your entry price."
       },
       {
-        "ticker": "VGE.AX",
-        "name": "Vanguard Emerging Markets ETF",
-        "change_pct": 0.82,
-        "note": "VGE nudged up 0.82% today, a quiet positive session. Emerging markets got a mild lift, possibly helped by the AUD slipping (which boosts unhedged international holdings valued in AUD terms when the local currency weakens)."
+        "ticker": "PLS.AX",
+        "name": "Pilbara Minerals",
+        "change_pct": -2.63,
+        "note": "Pilbara fell again today, dropping 2.6% to $2.59. Jefferies just downgraded rival Lithium Americas citing continued lithium price weakness — that bearish sentiment is dragging the whole lithium sector down. PLS is now down over 61% from your entry price, reflecting the brutal lithium market downturn."
       },
       {
         "ticker": "GXAI.AX",
-        "name": "Global X AI ETF",
-        "change_pct": 0.64,
-        "note": "GXAI.AX ticked up 0.64% today, riding positive sentiment around AI — Google's new Gemini releases and broader AI optimism gave the AI-focused ETF a small boost in today's session."
+        "name": "Global X Artificial Intelligence ETF",
+        "change_pct": 2.22,
+        "note": "GXAI had a solid session today, up 2.2% to $16.14, riding the wave of Google's major Gemini AI announcements this week. AI stocks broadly benefited from bullish sentiment around new model launches. Still down about 14.5% from your entry — but the momentum is pointing in the right direction."
       },
       {
-        "ticker": "GOOG",
-        "name": "Alphabet Inc. (Google)",
-        "change_pct": 0.32,
-        "note": "Google edged up 0.32% in last night's session. The stock has had a rough year overall (down ~15% in 2026 despite 53 analyst buy ratings), but JPMorgan sees 41% upside from here. The new Gemini AI model releases and a fresh cybersecurity AI tool are positive signs for the long-term story."
-      },
-      {
-        "ticker": "MSFT",
-        "name": "Microsoft",
-        "change_pct": 0.6,
-        "note": "Microsoft gained 0.6% last night. JPMorgan added MSFT to its top picks list, arguing the stock is cheap at 21x forward earnings and that investors are missing the bigger AI-driven growth story — they see 48% upside. Good tailwind for a long-term hold."
-      },
-      {
-        "ticker": "DHHF.AX",
-        "name": "BetaShares Diversified All Growth ETF",
-        "change_pct": -1.13,
-        "note": "DHHF slipped 1.13% today, dragged down by a broader ASX selloff. The ASX 200 fell 1.32% today — DHHF's global equities exposure cushioned it slightly relative to the index. No specific news; this is just the market pulling back after recent gains."
+        "ticker": "VGE.AX",
+        "name": "Vanguard FTSE Emerging Markets ETF",
+        "change_pct": 1.28,
+        "note": "VGE closed up 1.3% today to $91.06, lifted by broad global market optimism flowing through from last night's strong US session. Emerging markets caught a tailwind as risk appetite improved globally."
       },
       {
         "ticker": "VTS.AX",
         "name": "Vanguard US Total Market Shares ETF",
-        "change_pct": -1.09,
-        "note": "VTS.AX fell 1.09% today despite US markets actually rising last night — this apparent mismatch is because VTS trades on the ASX in AUD, and today's 1.1% drop in the AUD/USD exchange rate dragged the AUD price down. The underlying US market holdings are doing fine."
+        "change_pct": 1.36,
+        "note": "VTS gained 1.4% today to $540.31, directly tracking last night's strong US market performance — the S&P 500 rose 1.2% and the NASDAQ gained 1.5%. This is your only holding in the green overall, up 4.8% from your entry."
+      },
+      {
+        "ticker": "GOOG",
+        "name": "Alphabet Inc. (Google)",
+        "change_pct": 1.17,
+        "note": "Google rose 1.2% last night to $261.96, boosted by the company's flurry of Gemini AI announcements including the new Gemini Titanium cybersecurity model and updated Gemini Live conversational features. Despite the bounce, still down about 14.8% from your entry in AUD terms."
+      },
+      {
+        "ticker": "DHHF.AX",
+        "name": "BetaShares Diversified All Growth ETF",
+        "change_pct": 1.14,
+        "note": "DHHF had a good day, up 1.1% to $41.70, benefiting from broad global market strength flowing through its diversified international exposure. Barely in the green overall — essentially at breakeven from your entry."
       },
       {
         "ticker": "VDHG.AX",
         "name": "Vanguard Diversified High Growth ETF",
-        "change_pct": -0.91,
-        "note": "VDHG dipped 0.91% today, mostly reflecting the ASX's broad decline. Its mix of international and Australian shares means it tracks the global mood, and today that mood was cautious on the ASX side."
+        "change_pct": 0.59,
+        "note": "VDHG ticked up 0.6% today to $75.28, a steady if unspectacular session. The fund's broad diversification across global and Australian assets meant it captured some of the market's positive tone without the full upside of pure US-equity plays."
+      },
+      {
+        "ticker": "MSFT",
+        "name": "Microsoft",
+        "change_pct": 0.0,
+        "note": "Microsoft barely moved last night, closing essentially flat at $422.29. The stock has been under pressure lately — reports of Copilot AI doubts and another Azure cloud outage last week saw it sink 11% over the prior week. JPMorgan has however added it to their top picks list with a 48% upside target, so institutional confidence remains. Down about 4.7% from your entry overall."
       }
     ]
   },
   "watch_today": [
     {
-      "title": "PLS.AX: Big bounce — but keep perspective",
-      "detail": "Pilbara Minerals surged 8.1% today which feels great, but you're still down over 60% on this position. There's no specific news catalyst in today's data — lithium stocks can spike on thin volume or rumours. For a long-term holder, sit tight and enjoy the green day, but don't read too much into a single session. The lithium recovery story needs sustained demand improvement to really play out.",
+      "title": "PLS.AX: Lithium pain continues — hold for now",
+      "detail": "Pilbara dropped another 2.6% today and is down 61.6% from your entry. Jefferies downgraded a rival lithium miner this week citing ongoing price weakness. The lithium market remains in a structural oversupply and there's no near-term catalyst for a recovery. That said, selling now locks in your losses — the long-term case for lithium in EV batteries is still intact. Sit tight unless you need the capital.",
       "urgency": "orange",
       "ticker": "PLS.AX",
       "action": "hold"
     },
     {
-      "title": "TTWO: GTA 6 jitters pulling the stock lower",
-      "detail": "Take-Two fell almost 3% last night and is now down 6.6% from your cost base. The market is getting nervous about GTA 6 — budget uncertainty, delivery timelines, and now Epic's COO making claims about AI-generated games stirring up debate. None of this changes the fundamental thesis: GTA 6 is one of the most anticipated games ever made and hasn't launched yet. For a long-term holder, this is noise. Hold firm.",
+      "title": "TTWO: Dropped ~3% last night — long-term story unchanged",
+      "detail": "Take-Two fell nearly 3% last night with no major news catalyst. The stock is down 6.6% from your entry overall. GTA VI remains one of the most anticipated game releases in history and is the core long-term thesis here. One weak session is noise — don't be rattled. Hold and wait for the GTA VI catalyst.",
       "urgency": "orange",
       "ticker": "TTWO",
       "action": "hold"
     },
     {
-      "title": "MSFT: JPMorgan sees 48% upside — a long-term tailwind",
-      "detail": "JPMorgan added Microsoft to its top picks last night and argues the stock is undervalued at 21x forward earnings. They say investors are underestimating Microsoft's AI-driven revenue growth. MSFT is currently down about 4% from your entry point — if you have spare cash, this could be a reasonable moment to top up a long-term position.",
-      "urgency": "green",
+      "title": "MSFT: Flat last night but JPMorgan sees 48% upside",
+      "detail": "Microsoft went nowhere last night after a rough week (down ~11% over 7 days on Copilot concerns and an Azure outage). But JPMorgan just added it to their top picks with a 48% price target upside. If you've been thinking about adding to your MSFT position, the current dip could be an interesting entry point for a long-term holder. Tech earnings expectations for 2027 are strong.",
+      "urgency": "orange",
       "ticker": "MSFT",
       "action": "buy"
     },
     {
-      "title": "GOOG: Down 15% this year but analysts still bullish",
-      "detail": "Despite 53 analyst buy ratings and no sell ratings, Google stock has underperformed in 2026. JPMorgan sees 41% upside. Today Google launched a powerful new cybersecurity AI model and new Gemini agent updates — the AI product pipeline is active. You're down about 15.5% on this position in AUD terms. The long-term case (AI, search, cloud) remains intact. Hold.",
+      "title": "GXAI.AX: AI ETF catching a tailwind from Google's Gemini blitz",
+      "detail": "GXAI gained 2.2% today as Google rolled out a string of AI announcements — Gemini Titanium (a new cybersecurity model), Gemini Live Duplex (natural conversation upgrades), and new agent capabilities. AI sentiment is running hot right now. Still down 14.5% from entry, but momentum is building. Hold — no need to add right now, let it run.",
       "urgency": "green",
-      "ticker": "GOOG",
+      "ticker": "GXAI.AX",
       "action": "hold"
     },
     {
-      "title": "AUD fell 1.1% — watch the currency effect on your US holdings",
-      "detail": "The Australian dollar dropped to US$0.638 today, down from US$0.645. This actually boosts the AUD value of your US holdings (GOOG, MSFT, TTWO) when you eventually convert back — but it also means your VTS.AX looks like it fell today even though US markets rose last night. No action needed, just useful context.",
-      "urgency": "green"
+      "title": "RBA rate cut timeline: Vanguard says don't hold your breath until 2028",
+      "detail": "Vanguard's economists are calling no RBA rate cuts before 2028 — that's later than most market forecasts. If true, that keeps mortgage pressure on Australian households longer, which could weigh on consumer spending and ASX-listed retail/property stocks. Worth keeping in mind for your broader portfolio outlook.",
+      "urgency": "orange"
     },
     {
-      "title": "ASX had a rough day — down 1.32%",
-      "detail": "The ASX 200 fell 116 points (1.32%) today, dragging DHHF, VDHG, and VTS lower. The Middle East shipping disruptions and rising oil prices may be spooking the local market. For long-term buy-and-hold investors, a single down day is irrelevant — all three of these ETFs are designed to ride out exactly this kind of short-term volatility.",
-      "urgency": "green"
+      "title": "US states sue OpenAI, Google & Anthropic — watch for GOOG impact",
+      "detail": "Four US states filed lawsuits overnight against OpenAI, Google (Anthropic), Meta, and SpaceX alleging their AI technology is 'ultrahazardous' and demanding safety oversight. This is a headline risk for GOOG — regulatory action on AI could dampen sentiment. It's early days and likely years from resolution, but it's a developing story to monitor.",
+      "urgency": "orange"
     }
   ],
   "world": {
-    "summary": "The Middle East conflict is hitting global shipping hard, Iran is in a deepening energy crisis, and Japan's oil import costs are at a 47-year high. Meanwhile, CommBank has published its 2027 economic outlook — cheaper oil ahead but fewer rate cuts than expected.",
+    "summary": "The Middle East conflict continues to push energy markets higher, with oil above $79 and coal demand hitting record highs. Meanwhile gold is surging past $3,700 as global uncertainty mounts, and economists are warning of a tougher 2027 ahead.",
     "stories": [
       {
-        "title": "Middle East conflict disrupts global shipping: tanker hit, two seafarers missing, 30+ supertankers out of service",
-        "source": "The National / safety4sea",
+        "title": "Houthi attack on Saudi power plant cuts electricity in Jazan",
+        "source": "The National",
         "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOR0IyTVBKTHd2SzFTOUs1ZXJDOU8tWGxEU0dBWHhjOEx4dDVBTENMOU5jcHhkRV8wbWl4eVU4WVEyT2dnRDVybU5DaVJfX3VZdG5sWjRSOE1Gdko1V3ZZcmdnZ1VScHlfcF9Zay1aRjZUOFh6ZktGTmdyWHpqTnlFSmlnY0xhTy05R1J0M3BwUEFkUQ?oc=5",
-        "why_it_matters": "A tanker was struck by a projectile off Saudi Arabia today, sparking an engine room fire — the latest in a string of attacks on shipping in the region. More than 30 Very Large Crude Carriers (supertankers) are now out of service due to Middle East attacks, and two seafarers are missing following recent strikes. This is squeezing global oil supply chains, pushing crude oil prices up 3.15% last night to US$78.48 a barrel. Higher oil prices flow through to petrol prices and broader inflation — something every Australian household feels."
+        "why_it_matters": "Yemen's Houthi rebels struck a Saudi power plant today, knocking out electricity supplies to the Jazan region in southwestern Saudi Arabia. It's the latest in a string of Houthi attacks on Gulf infrastructure tied to the broader Middle East conflict. For everyday Australians, this matters because Saudi Arabia is a cornerstone of global oil supply — attacks on its infrastructure keep oil prices elevated, feeding into higher petrol prices and broader inflation."
       },
       {
-        "title": "Iran shuts schools, factories and businesses as energy crisis deepens",
-        "source": "The New York Times",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZUNTSkVDTC1DbmluUVlUSWVUOVczUHE5OG9DQUd4RExybzFVUVFrMGF5ZUxOWmE5eVhFT0NxRmYwby1fQW5LcWZlWU1KVXJMbjl1MkNnNF9fU3RsRzA1SGJxeUlLbzBocXdWc09wY2IwUnluTFJoYmZWZjhFMWtWQUhjNEdsV00?oc=5",
-        "why_it_matters": "Iran has been forced to shut schools, factories and businesses across the country as an energy crisis takes hold. Sanctions, infrastructure underinvestment, and the ongoing conflict have strangled Iran's ability to supply its own population with enough power and fuel. This is a sign that the economic pressure on Iran is reaching a breaking point — which has unpredictable consequences for regional stability and global oil markets."
+        "title": "Middle East war pushing global coal demand to record highs in 2026 — IEA",
+        "source": "Reuters",
+        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOeHdPUnFJeHZjU1NXaHpoYm1BVUZxYkNtR28tQUFXWDVCRHAtOTlTQXZFSXNMWEJwVmY1Z1NTS29wSEtJcThHeDRnRHl5Sm1iQjNQU09Idm15SlgybWZDNXpTNldBdWlYbWxqRS1seTNldHJNWlBIMkw3LUttYlJubzd5alNkdDIxQ213V2lYeTF3cll1YzJ5d0F5VzJNQUJ5NUJNT2VHRl85U0hWdTNjUklVRDR3RG16dTNvX3kwalNfQkpya3RxNHZHNjU?oc=5",
+        "why_it_matters": "The International Energy Agency (IEA) reports that global coal demand is on track to hit a new all-time record in 2026, partly driven by Middle East energy disruptions forcing countries to burn more coal as a substitute. This is a major headache for climate targets globally, and signals that the energy transition is under serious pressure. For Australian coal exporters, it's a short-term demand boost — but long-term policy pressure remains."
       },
       {
-        "title": "Japan's crude oil import costs hit a 47-year high",
-        "source": "Tekedia",
-        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNd2FoWjhtTlhQNUh2VThPZ3ZYaUs0X05nYXAyS1FrMXFYSGhVS2pycm01eVFGdTlGWEFuOUQ3a25vRTdJZGxvZ2QzclotbjVrNFB5NWRHRmxEZHRJZjF3Y2pCMkFiN1J5ZFFHWjNIZ3J0ZGZleXJOTzc4MlN6RDdsTTZKNmxtSWxtVkNNSFhQYUM3TGNDSmxWVnF1aGdrT2g3VUd2TkxlWnVpazJndl9SWURQWTFvTW1JN05acGh5OA?oc=5",
-        "why_it_matters": "Japan is spending more on crude oil imports than at any point in the past 47 years — a combination of surging Middle East war risk pushing oil prices higher, and a weak Japanese yen making every barrel of oil more expensive in local currency. Japan is one of Australia's biggest trading partners and a major buyer of Australian LNG (liquefied natural gas), so a struggling Japanese economy matters for Australian exporters and the broader regional economic picture."
+        "title": "Over 100 massive oil tankers shuttling Middle Eastern crude as shipping reroutes",
+        "source": "Cyprus Shipping News",
+        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNeDFkSFJkeGZ2a01CUjc0RUhrclQ5elM2SVNfaFZJdGVCX01fOE9Xb3h6ZEdkek0tRG4zN3BjMlJBaEZmYWpLNHoyRDUxcHV5ekt3YkhSYWxNN05MOXZfVUwtLUYtczlHUFlDZl9paW5UemlUOUx1TmhMeVNTUG05VDJpcDlZeTRvQzBjdlM0UjlEMDN1ME1YbW81enB0WHBYV0pYVUhTRFJSWnVMYTNSTkZSS3hMMGgtcWc?oc=5",
+        "why_it_matters": "More than 100 Very Large Crude Carriers (VLCCs — the biggest oil supertankers in the world) are now rerouting to shuttle Middle Eastern crude around conflict zones. This is pushing up shipping costs and extending delivery times for oil globally. Higher shipping costs eventually filter through to consumer prices on everything from petrol to manufactured goods. It's a sign of just how much the Middle East conflict is scrambling global supply chains."
       },
       {
-        "title": "CommBank's 2027 global outlook: cheaper oil, fewer rate cuts, rising cyber threats",
+        "title": "Global economic outlook for 2027: cheaper oil eventually, but fewer rate cuts and rising cyber threats",
         "source": "CommBank",
         "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPR1ZNNXc4c0dUdWZKVExrMlU0am13NktERWw3U3NQNENoTFM1UU5fdFFPOFhsTGN1eWFsUExsbzYtUDdZVnVpUTQ5YV8tNTlUeGxBcm0wdTdkdEtWbUpPMVlkX2dhQTNKZml3S0ROUnNQUVV0cHU4eUtmZDI3dk9nT3lUaHRFRjRfRmc?oc=5",
-        "why_it_matters": "CommBank has published its economic outlook for 2027, forecasting that oil prices will fall back as Middle East tensions eventually ease, but warning that interest rate cuts globally will be fewer and slower than markets currently expect. They also flag growing cyber threats as a key risk to the global economy. For Australian investors, the message is: don't count on rate relief arriving quickly, and keep an eye on geopolitical risks."
+        "why_it_matters": "CommBank's economists are forecasting that while oil prices may ease in 2027, global interest rates won't fall as fast as markets hope — central banks remain cautious. They're also flagging growing cyber threats as a major economic risk. For Australian investors, this means borrowing costs stay higher for longer, and businesses face rising cybersecurity costs eating into profits. Not a catastrophe, but not the 'everything eases' scenario the market has been hoping for."
       },
       {
-        "title": "US/Israel conflict with Iran escalating — UAE residents on alert",
-        "source": "Gulf News",
-        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNOGpwZHM3OFZTZWJTTUd1V1hLcy1PVUMwN2gwbnNSMFcyQkJWNExoQ3JEWmpCWlQ3dkF3dWdHZ0pfWG1EVHlwY0lzMUdJd1VSOEVWNFpoSldGY1k3VThwSkEwUmxKWUh0UEJyOVpJdlQ1ZHl6T00yMFlnNVBIU0dPUlFWeTZYOHNHUmUzMW9jRF92TDVyT29rRk1YRzRicHJKX2s0QVJfSdIBtwFBVV95cUxPRldraEF6TkxrR0RFNjVvd3hjTEtDRUdISUJHMVJ6VXlaYzg4MFhaRE5wNWRvbzd3bHJMOExTTmRtRm9MR0dqd3h3WU16WnpqcV9FcjNsYTlPZTJva3F1R1BldGJYSkwyN08yZjVQNmQ0eEZpaWRBUzJtbjRKek9UX0xka1JvdUh2T3R1ZmR4b2g5WTlBQmllY3lZU3JTRDhqNHNtdFVzZS16M2M2WFNIMkdyNEVwLVU?oc=5",
-        "why_it_matters": "The conflict between the US/Israel coalition and Iran is widening, with Gulf states now issuing daily guidance to residents about what the escalation means for them. The UAE sits right in the middle of the region's shipping lanes and is a major hub for global commerce. Any further escalation risks disrupting trade routes that carry goods — and oil — to Asia, Europe and beyond, with knock-on effects on global prices."
+        "title": "The 20 biggest economic risks for 2027 — ranked",
+        "source": "Visual Capitalist",
+        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOV2xtTEY4RVlEV3haLXhOMkxqSHliOU4wdU5DeHZfTHZoOGlNSnZPZ3F1NkpWd1VHVVRKdEEzR2FCTEVvcHlRbWM1Uy1MUmR6QVdkRjNtVEFzQWY2NnZUaTJULUVmVFJ1UldVUjhEUzFNcWEzZkM0M2ItLUpwZnlJd2pjOHFSWWJFQnc?oc=5",
+        "why_it_matters": "Visual Capitalist has published a ranked list of the top 20 economic risks heading into 2027. While the full article text wasn't available, the headline risks circulating in financial media include Middle East energy disruption, US-China trade tensions, AI-driven labour displacement, and sovereign debt stress in emerging markets. Worth a look if you want a big-picture sense of what could rattle global portfolios next year."
       }
     ]
   },
   "markets": {
-    "summary": "The ASX had a tough day, falling 1.32% while US markets (last night) pushed higher. Oil spiked on Middle East shipping disruptions, gold pulled back sharply, and the Aussie dollar weakened against the USD.",
+    "summary": "Last night's US session was a cracker — the NASDAQ jumped 1.5% and the S&P 500 gained 1.2%, both closing at strong levels. The ASX barely moved today, up just 0.03%. Gold surged past $3,700 an ounce — a new high — while oil climbed above $79 on Middle East tensions. The Aussie dollar slipped slightly to US64 cents.",
     "indicators": [
       {
-        "name": "ASX 200",
-        "value": "8,721.8",
-        "change_pct": -1.32,
-        "note": "The local market had a rough Wednesday session, falling 116 points. Middle East tensions and rising oil prices spooked investors."
-      },
-      {
         "name": "S&P 500",
-        "value": "6,943.6",
-        "change_pct": 0.73,
-        "note": "Last night the S&P 500 rose 0.73% — US investors remain relatively upbeat despite global tensions."
+        "value": "6,974",
+        "change_pct": 1.17,
+        "note": "Strong session last night — tech and growth stocks led the charge."
       },
       {
-        "name": "NASDAQ",
-        "value": "23,297.9",
-        "change_pct": 0.83,
-        "note": "Last night the NASDAQ gained 0.83%, helped by tech optimism and new AI product launches from Google."
+        "name": "NASDAQ Composite",
+        "value": "23,449",
+        "change_pct": 1.48,
+        "note": "Best performer of the major indices last night, driven by AI and tech enthusiasm."
+      },
+      {
+        "name": "ASX 200",
+        "value": "8,724",
+        "change_pct": 0.03,
+        "note": "Virtually flat today — the local market barely responded to Wall Street's strong night."
       },
       {
         "name": "Crude Oil (WTI)",
-        "value": "US$78.48",
-        "change_pct": 3.15,
-        "note": "Oil jumped over 3% last night as Middle East shipping attacks took more supertankers out of service, tightening supply."
+        "value": "$79.90",
+        "change_pct": 1.99,
+        "note": "Oil pushed higher on the Houthi attack on a Saudi power plant and ongoing Middle East tension."
       },
       {
         "name": "Gold",
-        "value": "US$3,636.60",
-        "change_pct": -2.72,
-        "note": "Gold fell nearly 3% — a sharp pullback, possibly as investors rotated back into equities on the stronger US market session last night."
+        "value": "$3,706",
+        "change_pct": 1.84,
+        "note": "Gold surged nearly 2% — investors are piling into safe-haven assets amid geopolitical uncertainty."
       },
       {
         "name": "AUD/USD",
-        "value": "0.638",
-        "change_pct": -1.14,
-        "note": "The Aussie dollar slipped 1.1% to US$0.638. This makes imports pricier and boosts the AUD value of your US share holdings when you eventually cash them out."
+        "value": "0.6405",
+        "change_pct": -0.39,
+        "note": "The Aussie dollar slipped slightly — traders are factoring in the RBA staying on hold longer than expected."
       }
     ]
   },
   "politics": {
-    "summary": "Australia is grappling with questions about its gold reserves, the prospect of a 2027 recession, and what the RBA might do with interest rates next year. A big week for economic commentary.",
+    "summary": "Australia's economic story is in focus today — unemployment has ticked down slightly, but Vanguard is warning the RBA won't cut rates until 2028, and questions are swirling about why Australia quietly sold half its gold reserves. Treasurer Jim Chalmers has been speaking on navigating global uncertainty.",
     "stories": [
       {
-        "title": "Australia quietly sold half its gold reserves — here's why",
-        "source": "Al Jazeera / Bloomberg",
+        "title": "Vanguard says RBA won't cut rates before 2028",
+        "source": "Financial Newswire",
+        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdzcyaFBoamVzYm9pUkpobTl1T01SaFc3Sk1SRVc1TEs5U1ZPeC1mYW9jc2taOFRIODNxMXdIMlVoWWNsZHhqT0FTeXZvNllrSmQ4cl9jWlFsM0I1Y2tNMHVwd1pWOUMtbnpJdXIyRUIxWUIwNkJLeGdZVkViajdGZmN1VzByUEFib25Zd2s2OVM0aEE?oc=5",
+        "why_it_matters": "Vanguard's economists are now forecasting that the Reserve Bank of Australia won't cut the official interest rate until at least 2028 — later than almost every other forecast out there. That means Australian mortgage holders face at least another two years of elevated repayments. For investors, it means the economic drag on consumer spending and housing activity continues well into next term of government. If you're holding Australian bank or retail stocks, this is relevant."
+      },
+      {
+        "title": "Australia's unemployment falls slightly",
+        "source": "Australian Broker",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNR294cks2eG1KZzY1bVdwdkRobHp2NWtoUlU3QjhVbDJCaHlGSDJvR3lnWWdhNk4tTGMwbmNsYUFGZTljTzVKcWd0VUlNUml2cWhBTjZIMnRZaS1NR2VZcnhsZVE1TTd3clNWaDQxQVlYei1sU0NmRGpPMnF3T1hVTkUwUUtBUGRVQkZndFhfSjFkNG5CbXJCOThvR1VSOFo4?oc=5",
+        "why_it_matters": "Australia's unemployment rate edged slightly lower in the latest data, which is a positive sign for household income and consumer confidence. However, a still-tight labour market is one of the reasons the RBA feels it doesn't need to cut rates yet — good news for workers, but it means rate relief for borrowers stays on hold. The article text wasn't available for specific figures."
+      },
+      {
+        "title": "Why has Australia sold half its gold reserves?",
+        "source": "Al Jazeera",
         "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPc1RoYVFYaVkxYV9fSmZhaWxDcmtSOHA3ckhFRnlkX2x5WEt6S3pHVjVsYVdqN053TkpMbXowdVFoUzVsaFYzR3lkQ29Bd3MxUkdfRVVZNjBFRS1UQ2VFUGxBc0Nia1NBazlUZWZpazRvT2hVNWtCRmVnWUdFcDR3Y2gxVEY1VVVycHdwY3hHUGRSRU010gGaAUFVX3lxTFBzc08wbDdkY3VKTEtFVUpzQV9pMy1qOFZCQjcyTmFDcHo3NkJrNEo5aGhuV2hIbjJucDJZWVA5UmdRYjRkWTNHekJOb1RSZFh3dWpTWWtITXlBT0ZlenRrUVc2aWdJN3o3M182YmhXeDMwX21WamR4NWFFUVZ5cVBzaTZXczl1X01PaVJqeFYwYm94M21PbjlwcHc?oc=5",
-        "why_it_matters": "Australia has sold approximately half of its gold reserves, a move that's raised eyebrows internationally given that gold just hit record highs above US$3,700/oz this year. The Reserve Bank of Australia's decision to sell is unusual — most central banks have been buying gold, not selling. The government hasn't fully explained the rationale, but analysts suggest it may be about rebalancing reserves or locking in profits. At a time when gold is falling back (down 2.7% last night), the timing looks savvy — but the debate about whether Australia should hold more gold as a financial safety net is heating up."
+        "why_it_matters": "Al Jazeera is asking why Australia has quietly sold off roughly half of its official gold reserves in recent years — a move that's raised eyebrows given that gold is currently hitting record highs above $3,700 an ounce. The Reserve Bank of Australia holds gold as part of its foreign reserves, and selling at lower prices to buy US dollar assets looks like poor timing in hindsight. The full reasoning from Treasury hasn't been fully explained publicly, which is fuelling the scrutiny."
       },
       {
-        "title": "AMP forecasts a 'mild recession' for Australia in 2027",
-        "source": "The West Australian",
-        "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQNmZfa0N5SU1hS1hxcURLa0tRellSMEdhQW12TktYcDk4V3lsZkQtRzVrazd6MVBHUnZ1SjJqalRHY0k0NUJaM1BEakI0UkExdEp1S0xRR2gxZ3cxcV94VkZXOVowbW00LVdxTjZ1eE1uQ2JJalRUS291NjhCZjV1MUREUG91bHpfYzFmOTgweVhHYTV1MExoM3dYY20xSUZUQ3ZyZURJV2FzWmFPZUt3ZklLRUJ2ck1GNVJYaGdmTlhTV1ZOck9zQlk5VTdnTnY2Y004c3V4eXZRM19zS1ZkWUd5OUdHdU10VEI1LU4wOA?oc=5",
-        "why_it_matters": "AMP Capital has become one of the first major forecasters to publicly call a 'mild recession' for Australia in 2027. Rising living costs, subdued consumer spending, and slow global growth are cited as the key drivers. A recession means rising unemployment and lower corporate earnings — which typically hits share prices. For everyday Australians, it means tougher conditions for jobs and household budgets. Worth watching closely as more forecasters weigh in."
-      },
-      {
-        "title": "Interest rates in 2027: when might the RBA finally cut?",
-        "source": "The Australian",
-        "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOZXJibklXTUoxRl9Gc0h3NS1vbE9ZUVZsR01XeU9YYUdJTmg2bVVfcmlQcHpYX2RmNEN1NEJBaE11cGpWbURWdEVlcGVSSWRELW9hZVBHcnZGQVE2TGhkbXg2TWlRbm41RjFKNGRuSDhOZVVrQ01PV1ZUeUJ2SGt3ZTVGWnBzRktaLWtXV0tDdVd1WFh5SjJkelFBV3hWSFpyOFlvb0d4cEp4VDB1UjdCZnZzWXNsanI5ZUFkZThfVHM1MV9HUW8zSWM0MVBwSEh3Sm4tR2ZObGZ4LUVEZDZIWUtFM3BPdlNBckZQZUJjYVRLMkFSMTBlYjVua1RIWGV6?oc=5",
-        "why_it_matters": "Markets and analysts are trying to pinpoint when the RBA (Reserve Bank of Australia) will start cutting interest rates, with most bets now on 2027 rather than 2026. The RBA has been one of the last major central banks to cut, keeping rates elevated to fight inflation. For mortgage holders, any rate cut is real money back in the pocket — but the timing remains uncertain, and CommBank's 2027 global outlook warns that rate cuts everywhere will be fewer and later than hoped."
-      },
-      {
-        "title": "AFR: Interest rates aren't as high as you think — here's why",
-        "source": "AFR",
-        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUVVqdnZkVzl1RGtWeEs2VXRKY1ktMFFMXzBWQV91elFRQ2pBNGY0NzlCZkctaUp6UkdnY09fcEdaVE1fa2NnUldJeXh1VXhGXzU2UTN2em5zVjZhaWpQSzJxWlJuWGNMSUNhVFB3eDJQQnNaeTFjM0JxLTlQQjZqZ2FxVTB6eWpib1dTaDZmU0JXMXNlQWdfQ2F2Zk5IUTA?oc=5",
-        "why_it_matters": "The AFR is pushing back on the narrative that Australian interest rates are painfully high, arguing that in real terms (adjusted for inflation), rates are not as restrictive as the headline numbers suggest. This matters for the RBA's thinking — if rates aren't actually that tight, there's less urgency to cut, which is bad news for anyone hoping for quick mortgage relief. The article is behind a paywall, but the debate is an important one for anyone with a home loan or investment property."
+        "title": "Jim Chalmers speaks on Australia's 'Age of Uncertainty'",
+        "source": "Bloomberg",
+        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNcDVneW1KbXdCV2xna3ZlNURpM3lPOVRoZEstWERuNmlfaTQ4Q1ZPYjh2X0pob0k4WnNrSjdCTlJ6WjdTaDdjU1hyRnlJSDlwZEg5aENNblF5cGRNLUlCWTRrV2JtSXhXbVB4VjJVa1BaS3h1TEEwTzVzTFVrQmQ0Ym56Z1haaWJGUzFSMGticy1qczR0OE95YWExbjVQd3FFOV90cnBhX252S3N6MWlNRzlpeTU2b2hPOVdhZ0RWaWZ1YkhTRlMyYQ?oc=5",
+        "why_it_matters": "Treasurer Jim Chalmers sat down with Bloomberg to discuss navigating what he's calling an 'Age of Uncertainty' — referencing US-China trade tensions, Middle East energy disruptions, and slower global growth. Chalmers appears to be setting expectations that Australia's economic conditions will remain challenging heading into 2027, and signalling the government is focused on resilience rather than stimulus. The full interview text wasn't available, but the framing suggests the government is bracing for a tougher year ahead."
       }
     ]
   },
   "ai": {
-    "summary": "A landmark day for AI regulation: four US states have sued OpenAI, Google, Anthropic and other AI labs to halt frontier AI development, calling it 'ultrahazardous'. Meanwhile Google dropped major new AI products, and Trump is pushing back against global AI rules.",
+    "summary": "It's been a massive week for AI news. Google dropped a bundle of major Gemini updates — a new cybersecurity model, smarter conversational AI, and a new decision-making model. Meanwhile, four US states sued OpenAI, Google, Anthropic and others over AI safety risks, and Trump rejected coordinated global AI regulation.",
     "stories": [
       {
-        "title": "Four US states sue OpenAI, Google and Anthropic — want frontier AI development halted",
-        "source": "BBC / NYT / Washington Post",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE82RUtkY1ZiYkc1aUhsXzJJSWJnTEtmWm9yYXhjdUlRV0U3ZUZjVHQ0MWpNekstT1JfcXZYcllXQktwamg4X3BaVk51bGlONU1qSU56S3RES2pvNjA?oc=5",
-        "why_it_matters": "Four US states have launched lawsuits against OpenAI, Google, Anthropic and other leading AI companies, arguing that building increasingly powerful AI systems constitutes an 'ultrahazardous activity' — the same legal category as things like storing explosives or toxic chemicals. The states want courts to force these companies to slow or stop development of frontier AI (the most advanced, most powerful AI models) until safety standards are established. This is a major legal challenge: if successful, it could directly constrain what Google and Microsoft — two of your holdings — can do with their AI divisions. The suits are unlikely to succeed quickly, but they signal that legal and political pressure on AI companies is now a real and growing risk."
+        "title": "Google unveils Gemini Titanium — its most powerful cybersecurity AI yet",
+        "source": "Wccftech",
+        "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOdERYWTZtdFVmcGFBMEc2ZzhHRWp3MXFPeTFiUXBwaXYtRWdwZWdFZWdYTmYxb1dObThkd2toVDh2a1hmMUkzVmNSRXNUUlN5cG1PcGN3NHVWSTg2RDhQVDJfNzJvLS1pVllDVnZvZHJ2VGJrVjlkSzBpd1N6ZFp3aVRYSDh2SUJUN0p1QTI5OU9Qbnl5ZlFYQ3o3WnRuQU95azlWWXRQXzFtY1NXSjdld1kwZlo4WUFTS3B4ZXkyLWpOcEZmX1BxTEhzVDAzZFdSMGVvcmlaWTlQcnp4OXZZZjh4SGZGdi14ZkHSAe8BQVVfeXFMT29nSy1rdUtFZnhNaDZ5bU9iWk1RRmxva0JDclA5TjJraEtneWRQVmZuTXBHaThBU19xVmF4dl9nZ084RzVRc1NwZ29YelJQSHVRbWNvbHEwd1F1TDRBQ2JXajdvR2JWb2lrRjA2cmJ4dlBOMUlfZDNrY29DVnV1WGtNRXFuQzlwLWpHUEFVWGlWTW9fS05HTmNlQW9sUUp0WkY0VFV4TEYzZlN2Rm1YNTh2RWZQUW1hbHR2RWFzTGpISG1zS0tWVS1UOVJkN3ZOUDUxRGtsMkdXS3dCR0lLSG51VXktbGRUd2YwbTQzRk0?oc=5",
+        "why_it_matters": "Google launched Gemini Titanium, a new AI model specifically built for cybersecurity, claiming it outperforms rivals including OpenAI's GPT Astra and Anthropic's Claude Mythos on key security benchmarks. In plain terms, it can detect threats, analyse malicious code, and respond to cyberattacks faster than previous tools. This is a big deal because cyber threats are one of the fastest-growing risks for businesses and governments — an AI that's genuinely better at catching attacks could be worth billions in contracts. Good news for GOOG holders."
       },
       {
-        "title": "Google launches most powerful cybersecurity AI model yet",
-        "source": "CNBC",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbzFXM0RiSGFQZ21KUXBfSm9mZGVmTlZ4MGtrdGVSNl8wd2h1Y195dHJWZDF4RkxFbUFTdEtJNGI3WWQzZDZ1ek9TajBFNTljYXdwTWJXcV9KdklleUtydWEtZFlQdzFuT2p6WlpJQW85VmpNQUlsMWhDMDRBcndHYVEtNEtZQXfSAYwBQVVfeXFMT0FiVjlFYmx0V2pBdkRfU1NIN2RXcTF0VnFjWGdoU3otb2VLV1Y4dVVpVGFkTEZRR05WY1JrNUdVNXB2NHZIOXJ6Z3pEUHNoY2RmR0V2ejF4NDdFOWpwSWp0UEx0bDZyMEd2cGtFTnQ0dUlDX0FWd3paTTJJSlZHZjlqU3ZUSzlHY3N0cEw?oc=5",
-        "why_it_matters": "Google today launched what it's calling its most powerful AI model specifically designed for cybersecurity. The tool is built to identify and respond to hacking attempts, vulnerabilities, and cyberattacks faster than human security teams can. As cyber threats grow — CommBank just flagged them as a top 2027 risk — this is a genuinely valuable product. It's also a commercial opportunity for Google's cloud division, which competes directly with Microsoft Azure. Good news for GOOG holders."
-      },
-      {
-        "title": "Google releases new Gemini agent and 'Decision 2' frontier model",
+        "title": "Google's new Gemini Live can hold natural, real-time conversations",
         "source": "blog.google",
-        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQb1gycjdPWU5SLVdDcFpweHgxV3BwYldZTTZtdENtRGM1Y3MtOF9RY3otcTN2SmFPbWhxV1NQWUlEdDlFZTN5MWtHNkxTWkRGQ3lwUGNIdUJUblE1R1ZaY1RmSGVfOXdoRVJSRDZDQkhvamh4UEMwZ1NoeDNZZXRuQQ?oc=5",
-        "why_it_matters": "Google dropped two significant AI releases today: a new 'Gemini agent' designed to anticipate what you need and act autonomously on your behalf (not just answer questions, but actually do tasks), and 'Gemini Decision 2', a new frontier model aimed at complex reasoning and decision-making. These are Google's answer to OpenAI's latest models. For everyday users, it means AI assistants that can plan, book, research and act — not just chat. For GOOG investors, it shows Google is staying competitive in the AI race."
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNlhSYlVuZERJTWlOOXJFMjhHTzRGVGJBcDAtQ25nWDFMdVdiVmhhRUtvRnhXT0NtTzBXNFJVZTNubUt0RnFRZ1g3MXhRbkpDYTA5NjVoVnE5d0RDRWxLR1cxbjNPUk1YVlBGZjdmdHJjNEZUVVBJUm5lRlpyZm1UdGxoMkV5SWhYLWl0bF83cWdFaHBId3k1VA?oc=5",
+        "why_it_matters": "Google released Gemini Live 1 and Gemini Live Duplex 1 — updated AI conversation models that can hold natural, back-and-forth voice conversations without awkward pauses or robotic responses. 'Duplex' means the AI can handle interruptions and overlapping speech, much like a real conversation. Think of it as a major upgrade to Google's voice assistant — it can now carry on a proper chat rather than answering one question at a time. This pushes Google ahead of competitors in real-time voice AI."
       },
       {
-        "title": "Trump rejects global AI regulation — wants major powers to cooperate instead",
-        "source": "Newsreel.com.au",
+        "title": "Four US states sue OpenAI, Google, Anthropic and Meta over 'ultrahazardous' AI",
+        "source": "BBC",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE82RUtkY1ZiYkc1aUhsXzJJSWJnTEtmWm9yYXhjdUlRV0U3ZUZjVHQ0MWpNekstT1JfcXZYcllXQktwamg4X3BaVk51bGlONU1qSU56S3RES2pvNjA?oc=5",
+        "why_it_matters": "Four US states — the article names haven't been specified in the available text, but reports confirm they include major states — filed lawsuits against OpenAI, Google/Anthropic, Meta, and SpaceX overnight, alleging these companies have deployed AI technology that is 'ultrahazardous' and demanding mandatory safety oversight and regulation. The lawsuits claim the companies rushed powerful AI to market without adequate safeguards. For GOOG holders, this is a headline risk — legal costs and potential regulatory constraints could weigh on AI revenue projections if the lawsuits gain traction. That said, US litigation of this scale typically plays out over years."
+      },
+      {
+        "title": "Trump rejects coordinated global AI regulation",
+        "source": "newsreel.com.au",
         "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQS3ZUbHZzbThzM2tqNkFQYUFsb2xyalVaQTd1eFFHZ1oyY254X3pOUk1wRm1RcV9uRUVydC1TQ2ZsRVljWUpQb1hPNTg2ZGFQQXo1TERkREItQ01ZTzhKSnVxY2tKejR4TjhfcXJPQ1NJLW5lcmhTcWRXb1BldEVXbjdYdjV0WG0xYXd5NVBJNkNBRnl0?oc=5",
-        "why_it_matters": "Donald Trump has formally rejected the idea of a consistent global framework for regulating AI, instead preferring a model where the US and a small group of leading powers cooperate on their own terms. This pushes back against EU-style AI laws and multilateral agreements. For AI companies like Google, Microsoft and OpenAI, less global regulation means more freedom to develop — but it also means a patchwork of different rules in different countries, which creates its own compliance headaches and legal risks (as today's state lawsuits show)."
+        "why_it_matters": "President Trump has officially rejected the idea of consistent, coordinated global regulation of artificial intelligence, breaking with a trend of international cooperation that had been building under previous administrations. This means US AI companies like OpenAI, Google and Meta will likely face a lighter regulatory touch domestically, even as individual US states push back with their own lawsuits. For global AI companies, it creates a patchwork of rules — strict in Europe and some US states, looser federally. Short-term, it's a mild tailwind for US AI stocks."
       },
       {
-        "title": "OpenAI pitches a new US regulatory body for AI oversight",
+        "title": "OpenAI pitches a new US regulatory body specifically for AI oversight",
         "source": "Australasian Lawyer",
         "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVml2UlduNkd5N3Q0djVYdnJRMUowbk9lZHlTVVdEYlllSkxzU1RmX296SE0zVHRpanRYdUNBeHoyZDZmUkFhSk1GVklXSktJZWtRMzhOODdDYWpoVmZVZ1VKUnJCOXZPSzA5ZWd5WG5ZZXhyX1pNdm01UEoyNzFxdm94bkJSei1qZWY3UnNxdUV4MVNEeGphNDVjd3BHNUI0NUdzaGxvaV9zd25YcXc?oc=5",
-        "why_it_matters": "OpenAI is now lobbying for a new, purpose-built US government body to oversee AI development — essentially asking Washington to create its own regulator rather than letting individual states or the courts set the rules. It's a classic 'regulate us before someone else does' play, designed to head off tougher patchwork rules. This comes on the same day four states filed lawsuits against OpenAI and others — the battle over who controls AI regulation is very much underway."
+        "why_it_matters": "In the same week it's being sued by multiple US states, OpenAI has proposed creating a new dedicated US government body to regulate AI — essentially offering to help design the rules rather than have them imposed. It's a classic tech-industry move: get ahead of regulation by proposing a framework you can influence. The proposal would create a federal AI safety body, potentially giving OpenAI more certainty about the rules of the road. Whether it goes anywhere under a Trump administration that's already rejected global AI regulation is another question."
       }
     ]
   },
   "sport": {
-    "summary": "The Roosters have won the 2026 NRL Grand Final in a thriller, beating the Knights 19-18. The Australian Open is coming into focus with wildcards being handed out, and Lleyton Hewitt gets a Centre Court naming honour.",
+    "summary": "The NRL Grand Final is done — the Roosters edged the Knights 19-18 in a one-point thriller at Accor Stadium. The off-season transfer market is heating up with a major move involving Bostock to Newcastle. The WSL also released its 2027 Championship Tour schedule.",
     "stories": [
       {
-        "title": "ROOSTERS WIN THE 2026 NRL GRAND FINAL — beat Knights 19-18 in a one-point classic",
+        "title": "Roosters win the 2026 NRL Grand Final 19-18 over the Knights in a thriller",
         "source": "NRL",
         "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQlp2eHhHakxteE5rTWtkRk5yV1BfblduQ0xyanBycWRrNk5GYnl0eXN3TlNjSW9tLVlFS2E0TWVJSlpMUnlvOEJFLVMtWFBWc1N3cmExRkZqeHJhdU9KSVlXeU0zZzZTdmVab1NkRDBRV19WeFpzVTFUVERLRVJCQjN4a19VMnNobFppYnVZcVU?oc=5",
         "category": "NRL",
-        "why_it_matters": "The Sydney Roosters have claimed the 2026 NRL premiership, defeating the Newcastle Knights 19-18 in what must have been an absolute nail-biter at Accor Stadium. One point in it at the final whistle — it doesn't get much tighter than that in a Grand Final. The Knights will be devastated having come so close to their first title in years, while the Roosters add another premiership to their proud history."
+        "why_it_matters": "The Sydney Roosters are the 2026 NRL premiers, defeating the Newcastle Knights 19-18 in a one-point Grand Final at Accor Stadium on Sunday. It doesn't get closer than that — one converted try or one field goal separating the two sides at full time. A gut-wrenching loss for Newcastle fans; a spine-tingling win for the Roosters. No specific try-scorer details were available in the data."
       },
       {
-        "title": "Cruz Hewitt handed Australian Open wildcard — following in his father's footsteps",
-        "source": "Al Jazeera / Daily Express",
-        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOdk1SdS1TcFJlSlBvdXlMcmpOWFh6cmxIYVJWbHBYQU5INmFtZFdHUjRGWVo2aS1PX05QTVRYZDRCRUdjRlVRa1BuRTdzMS1CMzhxeEQ3dW42T2xZMlI5RGhhRDhNUlpLSFQ1NmxNZ0hDVW02X1ZtUFVvRjJ4a0dFeVFObGpMOHhjVVB1aFdyeHlTYmFabEF3eUNhV285TzhlVS1uc3JtMHpqRE1JdWNYRTEzQjRUYlpHUFHSAb8BQVVfeXFMTThWRHo4R2hsQ2k3eXZuVjFaWXNQOW9PMDhGWWt3dC1iS1NTYjJNLTRhWWhvSFMzQUpSWFpZZzFvZWZYY2liSjh4SlhIS2k2cWJsdzNobXEySTcxQXpzREFkZVpkYVE2MXU5SlVmeEpWaDV1Y0pPYzdpWTVMWXBCY1hfSVdVSUEyMlVQbklSWE1EUndDRllzTzJOYWtXV2p0RzFPWmhOZHI1WVVXQTc2OWxGVXQ2UDlvcGxHeFJlMTA?oc=5",
-        "category": "Tennis",
-        "why_it_matters": "Cruz Hewitt — son of Wimbledon legend and Davis Cup hero Lleyton Hewitt — has been handed a wildcard into the 2026 Australian Open, just days after receiving a new honour. Ivory Coast's Moise Kouame also received a wildcard. Cruz hasn't yet played a main draw slam, so this is a huge step up. With the Australian Open just around the corner, wildcards are a big talking point — Serena Williams is among the names still being considered for remaining spots."
-      },
-      {
-        "title": "Lleyton Hewitt gets Centre Court named in his honour at Melbourne Park",
-        "source": "Tennis Australia",
-        "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNa2NHekE2dmRLeUQ1WnRlemJvVXQwbmdVb05sakYyb1RXMXRSNzI0N2Q2VHQ4UUpPUFlqa3hNaVh1M1BmSmw4Tk1sVmU4RDVkLXhkdTNBbE9vcUVuaFlkUENFVlhCMFpELUd2NC16dkx1Q09KeElqYWFQS2JwbjRmdTItejdLbHROUERScHd0ZVNaUDhsV2Jmc0xvT2ZjOVc0WEtGRkRSNGExTUtoNUVsQTZmNVlwY1NpbE5Ib3p2M1lxLTVfOEVuMkVYYTBZT0dxOEJicUVjUGxzV1VTNUI1VmZLNE5ha2RLRlBwTXc3Y2d6ei1KX3c?oc=5",
-        "category": "Tennis",
-        "why_it_matters": "Australian tennis icon Lleyton Hewitt has returned to Melbourne Park to be honoured with a Centre Court naming — a fitting tribute for one of Australia's greatest ever tennis players and a two-time Grand Slam champion. Hewitt has been a central figure in Australian tennis for decades, most recently as Davis Cup captain. The ceremony adds to the pre-Australian Open buzz building around Melbourne Park."
-      },
-      {
-        "title": "NRL 2026: The best signing from every club this season",
-        "source": "CODE Sports",
-        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcDVBR3NjXzVPZzFpcXhxUUloSDliazJFbEw2d2N1RWRLZ3BjUDI2eE95MHk1Skx1SU4wNXh1ZnBseV9lbU0yQXZaWlFuZHBBc1lHZzVacHlLa21pOG9OaDd6eFVqSndqWHhaV1ZqWk9HNVV6eTRsSEtrdDROdGhzYmpYY0lPS0FzSzZDZ2xMazJFVmM3MkJtNEtUeks0elhHb3o3eFlOeUJXbnBpc1lIM25lM1BpVEhR?oc=5",
+        "title": "Bostock set to stun NRL by joining Newcastle in 2028, Saifiti to leave Knights",
+        "source": "ABC News",
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQk9BVThxRWRGa2RZb2xuNmF5aE42c05VLXdZMk9LTEVHU0N2TVN6S0lpT1RJNFNQLW5EeFRXbVR5UUttRUhYd3l1NGEzWlpMMTd3Nmg4aWY4bVRlTDRBdTFzWFFfUnR6QmcxSWplakpWSzFzWWNnRXI4VVZHV1l0SnFzVk95NUVFZ1Z6dW42V3BDV1hnSElDX21iOGtrM3I3OXc1cXNSSQ?oc=5",
         "category": "NRL",
-        "why_it_matters": "CODE Sports has rounded up the standout signings from every NRL club in 2026 — a good read as the season wraps up after the Grand Final. With the off-season recruitment race about to kick off, it's a snapshot of which clubs made smart moves and which are heading into 2027 needing reinforcements."
+        "why_it_matters": "In a move described as stunning the NRL, Bostock has agreed to join the Newcastle Knights from 2028 — reportedly with his girlfriend's connections to the region playing a role in the decision per News.com.au. Simultaneously, Knights prop Jacob Saifiti has been told he won't be retained at Newcastle beyond his current deal, with Bostock apparently earmarked to take a prominent role in the team's rebuild. The Knights, who just lost the Grand Final by one point, are clearly planning seriously for the future."
+      },
+      {
+        "title": "World Surf League announces 2027 Championship Tour schedule",
+        "source": "Surfing Victoria",
+        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPYWFVQm9tMGNiQ0lYUFFOSlFjRHA3X3RMYTRlMnZwZ1lsRXhjb0NaNE9VVXQ1WFBXU2xFYmh3QWJaaW05QUpkbkNZekZVZko3UDNzUHBPU0dkaFVpQ1dIbUZRakJVLUE0OC1xZW9VYmdQeVhub3AzamN4QmsyaVYzalppVEgwc0FWUktn?oc=5",
+        "category": "Surfing",
+        "why_it_matters": "The World Surf League has officially revealed its 2027 Championship Tour schedule. For Gold Coast fans, this is particularly relevant — the Rip Curl Pro at Bells Beach and the Quiksilver Pro Gold Coast are traditional CT fixtures. The article text wasn't available for specific event dates, but the announcement signals the tour is locked in for another full year of elite competition."
+      },
+      {
+        "title": "AFL world mourns death of former Richmond captain",
+        "source": "Yahoo News Australia",
+        "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNSE5VMlRCc090bEY2Q3dJaG1vNVJnUFNEWlhYNGVUZk9oRDd4VVNEcVpHNjFBazFmQ3U1bHBMeTFZaFJJdHFOOWFrczlVTElBRS05eE9hd2ItUTZGVXVSMjkwMVpDRlExTWQ3ZGxZRUd6enpsTDNiRjRIdXZBclp2cTdiNUM4bGxWckpFZlNYSDA0YWtjMkU5aU1NRVdhNkFrXzZqRi04YlRsLWgxOVVSazMwTXlySU14TmRJUUFtQXdWV2d6TE1OX0ZNOC1LSEU?oc=5",
+        "category": "AFL",
+        "why_it_matters": "The AFL community is mourning the passing of a former Richmond captain, with the football world paying tribute. The article describes it as 'end of an era', though the specific name wasn't available in the article text provided. Richmond have had many beloved captains over the years — this is clearly a significant loss for the club and its fans."
+      },
+      {
+        "title": "Top 50 AFL players of 2026: positions 10 to 1 revealed",
+        "source": "Zero Hanger",
+        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPODN0V3RCd2xEMXFRalRlTjM4Vy1lOWxnUmNyVmtiWTg3eUtaNnVIZHhVZDh4SHBBcGt6bGlhdVU4dlZXaFctMy1yTXEzWjBEbGdheDdvTkpERXN3N1NsMGRMdVJic0RXbmVUanhJb1dHMV9pZzhhbndZU1BGY3I2dlRyWQ?oc=5",
+        "category": "AFL",
+        "why_it_matters": "Zero Hanger has published the top 10 AFL players of the 2026 season as part of its end-of-year top 50 countdown. The specific players and rankings weren't in the available article text — but if you follow the AFL, the full list is worth checking out to see who made the definitive ranking of the year's best performers."
       }
     ]
   },
   "weather": {
     "location": "Gold Coast",
-    "icon": "🌫️",
-    "condition": "Fog",
-    "temperature_c": 23.1,
-    "high_c": 28.8,
-    "low_c": 23.1,
-    "rain_chance_pct": 100,
-    "rain_mm": 1.1,
+    "icon": "☁️",
+    "condition": "Overcast",
+    "temperature_c": 26.5,
+    "high_c": 28.7,
+    "low_c": 22.8,
+    "rain_chance_pct": 99,
+    "rain_mm": 2.1,
     "tomorrow": {
       "icon": "⛈️",
       "condition": "Thunderstorm",
-      "high_c": 30.7,
-      "low_c": 23.0,
-      "rain_chance_pct": 84,
-      "rain_mm": 3.8
+      "high_c": 31.1,
+      "low_c": 21.8,
+      "rain_chance_pct": 86,
+      "rain_mm": 4.0
     }
   },
   "nrl_round": "Grand Final",
@@ -313,134 +320,134 @@
         "ticker": "GOOG",
         "shares": 0.2277,
         "currency": "USD",
-        "current_price": 259.7601,
-        "current_value_native": 59.14,
-        "current_value_aud": 92.7,
+        "current_price": 261.96,
+        "current_value_native": 59.65,
+        "current_value_aud": 93.12,
         "total_invested": 70.0,
-        "total_invested_aud": 109.72,
-        "pnl_native": -10.86,
-        "pnl_aud": -17.02,
-        "pnl_pct": -15.51,
-        "day_change_pct": 0.32
+        "total_invested_aud": 109.29,
+        "pnl_native": -10.35,
+        "pnl_aud": -16.17,
+        "pnl_pct": -14.79,
+        "day_change_pct": 1.17
       },
       {
         "ticker": "MSFT",
         "shares": 0.6319,
         "currency": "USD",
-        "current_price": 424.815,
-        "current_value_native": 268.44,
-        "current_value_aud": 420.75,
+        "current_price": 422.29,
+        "current_value_native": 266.85,
+        "current_value_aud": 416.62,
         "total_invested": 280.0,
-        "total_invested_aud": 438.87,
-        "pnl_native": -11.56,
-        "pnl_aud": -18.12,
-        "pnl_pct": -4.13,
-        "day_change_pct": 0.6
+        "total_invested_aud": 437.16,
+        "pnl_native": -13.15,
+        "pnl_aud": -20.54,
+        "pnl_pct": -4.7,
+        "day_change_pct": 0.0
       },
       {
         "ticker": "TTWO",
         "shares": 4.4474,
         "currency": "USD",
-        "current_price": 201.62,
-        "current_value_native": 896.68,
-        "current_value_aud": 1405.45,
+        "current_price": 201.58,
+        "current_value_native": 896.5,
+        "current_value_aud": 1399.69,
         "total_invested": 960.0,
-        "total_invested_aud": 1504.7,
-        "pnl_native": -63.32,
-        "pnl_aud": -99.25,
-        "pnl_pct": -6.6,
-        "day_change_pct": -2.92
+        "total_invested_aud": 1498.83,
+        "pnl_native": -63.5,
+        "pnl_aud": -99.14,
+        "pnl_pct": -6.61,
+        "day_change_pct": -2.94
       },
       {
         "ticker": "VDHG.AX",
         "shares": 6.7821,
         "currency": "AUD",
-        "current_price": 74.84,
-        "current_value_native": 507.57,
-        "current_value_aud": 507.57,
+        "current_price": 75.28,
+        "current_value_native": 510.55,
+        "current_value_aud": 510.55,
         "total_invested": 523.96,
         "total_invested_aud": 523.96,
-        "pnl_native": -16.39,
-        "pnl_aud": -16.39,
-        "pnl_pct": -3.13,
-        "day_change_pct": -0.91
+        "pnl_native": -13.41,
+        "pnl_aud": -13.41,
+        "pnl_pct": -2.56,
+        "day_change_pct": 0.59
       },
       {
         "ticker": "VGE.AX",
         "shares": 1.4485,
         "currency": "AUD",
-        "current_price": 89.91,
-        "current_value_native": 130.23,
-        "current_value_aud": 130.23,
+        "current_price": 91.06,
+        "current_value_native": 131.9,
+        "current_value_aud": 131.9,
         "total_invested": 137.0,
         "total_invested_aud": 137.0,
-        "pnl_native": -6.77,
-        "pnl_aud": -6.77,
-        "pnl_pct": -4.94,
-        "day_change_pct": 0.82
+        "pnl_native": -5.1,
+        "pnl_aud": -5.1,
+        "pnl_pct": -3.72,
+        "day_change_pct": 1.28
       },
       {
         "ticker": "VTS.AX",
         "shares": 0.4363,
         "currency": "AUD",
-        "current_price": 533.05,
-        "current_value_native": 232.57,
-        "current_value_aud": 232.57,
+        "current_price": 540.31,
+        "current_value_native": 235.74,
+        "current_value_aud": 235.74,
         "total_invested": 225.0,
         "total_invested_aud": 225.0,
-        "pnl_native": 7.57,
-        "pnl_aud": 7.57,
-        "pnl_pct": 3.36,
-        "day_change_pct": -1.09
+        "pnl_native": 10.74,
+        "pnl_aud": 10.74,
+        "pnl_pct": 4.77,
+        "day_change_pct": 1.36
       },
       {
         "ticker": "GXAI.AX",
         "shares": 15.7252,
         "currency": "AUD",
-        "current_price": 15.79,
-        "current_value_native": 248.3,
-        "current_value_aud": 248.3,
+        "current_price": 16.14,
+        "current_value_native": 253.8,
+        "current_value_aud": 253.8,
         "total_invested": 297.0,
         "total_invested_aud": 297.0,
-        "pnl_native": -48.7,
-        "pnl_aud": -48.7,
-        "pnl_pct": -16.4,
-        "day_change_pct": 0.64
+        "pnl_native": -43.2,
+        "pnl_aud": -43.2,
+        "pnl_pct": -14.54,
+        "day_change_pct": 2.22
       },
       {
         "ticker": "PLS.AX",
         "shares": 22.2551,
         "currency": "AUD",
-        "current_price": 2.66,
-        "current_value_native": 59.2,
-        "current_value_aud": 59.2,
+        "current_price": 2.59,
+        "current_value_native": 57.64,
+        "current_value_aud": 57.64,
         "total_invested": 150.0,
         "total_invested_aud": 150.0,
-        "pnl_native": -90.8,
-        "pnl_aud": -90.8,
-        "pnl_pct": -60.53,
-        "day_change_pct": 8.13
+        "pnl_native": -92.36,
+        "pnl_aud": -92.36,
+        "pnl_pct": -61.57,
+        "day_change_pct": -2.63
       },
       {
         "ticker": "DHHF.AX",
         "shares": 1.2704,
         "currency": "AUD",
-        "current_price": 41.23,
-        "current_value_native": 52.38,
-        "current_value_aud": 52.38,
+        "current_price": 41.7,
+        "current_value_native": 52.97,
+        "current_value_aud": 52.97,
         "total_invested": 52.86,
         "total_invested_aud": 52.86,
-        "pnl_native": -0.48,
-        "pnl_aud": -0.48,
-        "pnl_pct": -0.91,
-        "day_change_pct": -1.13
+        "pnl_native": 0.11,
+        "pnl_aud": 0.11,
+        "pnl_pct": 0.22,
+        "day_change_pct": 1.14
       }
     ],
-    "total_invested_aud": 3439.11,
-    "total_value_aud": 3149.16,
-    "total_pnl_aud": -289.96,
-    "total_pnl_pct": -8.43,
-    "aud_usd_rate": 0.638
+    "total_invested_aud": 3431.1,
+    "total_value_aud": 3152.04,
+    "total_pnl_aud": -279.06,
+    "total_pnl_pct": -8.13,
+    "aud_usd_rate": 0.6405
   },
-  "generated_at_utc": "2026-12-16T18:13:00.594858+00:00"
+  "generated_at_utc": "2026-12-17T07:38:07.280054+00:00"
 }
