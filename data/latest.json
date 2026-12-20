@@ -1,280 +1,280 @@
 {
-  "headline": "A strong night for US tech stocks lifts the portfolio, while AI safety concerns and the NRL Grand Final dominate today's headlines.",
+  "headline": "Tech stocks surge on both sides of the Pacific as Microsoft and Google lead the charge, the NRL Grand Final goes down to the wire with the Roosters edging the Knights 19-18, and AI regulation takes centre stage heading into 2027.",
   "portfolio": {
     "movers": [
-      {
-        "ticker": "MSFT",
-        "name": "Microsoft",
-        "change_pct": 2.95,
-        "note": "Microsoft had a strong night on the NASDAQ, rising 2.95% to $452.15 USD. The market continues to reward Microsoft's deep integration with OpenAI and its AI-led enterprise growth story — investors see it as one of the clearest beneficiaries of the AI boom heading into 2027."
-      },
       {
         "ticker": "PLS.AX",
         "name": "Pilbara Minerals",
         "change_pct": 3.47,
-        "note": "Pilbara bounced 3.47% today to close at $2.68, its best single-day move in a while. No specific news catalyst, but lithium stocks have been catching a bid on renewed optimism about electric vehicle demand into the new year. The stock is still deeply underwater from its highs — this is a recovery flicker, not a full turnaround."
+        "note": "Pilbara bounced strongly today, up 3.47% to close at $2.68. No specific news catalyst in the data, but lithium stocks have been getting some short-covering interest heading into year-end. The long-term story here remains heavily challenged — PLS is still down over 60% on your cost base as lithium prices stay depressed. No fundamental change today, just a welcome breather."
+      },
+      {
+        "ticker": "MSFT",
+        "name": "Microsoft",
+        "change_pct": 2.95,
+        "note": "Microsoft had a strong night last session, jumping nearly 3% to $452.15 USD. The buzz around Sam Altman's potential departure from OpenAI — where Microsoft is a major investor — appears to be driving some repositioning, with traders speculating Microsoft could gain more direct influence over its AI investments. Good momentum heading into the new year."
       },
       {
         "ticker": "TTWO",
         "name": "Take-Two Interactive",
         "change_pct": 2.2,
-        "note": "Take-Two climbed 2.2% last night to $210.01 USD. GTA VI buzz remains a major tailwind — the game is dominating headlines, including a PC bootleg controversy that ironically highlights just how anticipated the title is. Take-Two also issued cease-and-desist notices to the PC port developers, protecting its IP ahead of the official launch."
-      },
-      {
-        "ticker": "GOOG",
-        "name": "Alphabet Inc. (Google)",
-        "change_pct": 1.21,
-        "note": "Alphabet rose 1.21% last night to $278.61 USD. Google launched a major new Gemini AI agent (more in the AI section), and analysts are flagging it could unlock billions in new revenue. Elon Musk even praised Google's 'very impressive model production line' — when your biggest critic is complimenting you, the market takes notice."
+        "note": "Take-Two climbed 2.2% last session to $210.01 USD, buoyed by intense GTA 6 hype. A limited $100 card box sold out in minutes (and was immediately resold for $299.95), signalling enormous pent-up demand. Fans are so eager they even ran an unofficial PC port that Take-Two was forced to issue cease-and-desist notices over. The GTA 6 excitement is real and tangible."
       },
       {
         "ticker": "GXAI.AX",
-        "name": "Global X Artificial Intelligence ETF",
+        "name": "Global X AI ETF",
         "change_pct": 1.12,
-        "note": "GXAI rose 1.12% today to $16.32, riding broad strength in AI-related stocks on the ASX. The fund tracks global AI companies, so last night's strong NASDAQ session flowed through positively."
+        "note": "GXAI edged up 1.12% today to $16.32, riding the wave of positive AI sentiment after Google's new Gemini model launch and OpenAI's GPT-Live-1.2 release. The ETF is still down about 13.6% on your total investment, but today's move is a positive sign the sector is finding its feet."
+      },
+      {
+        "ticker": "GOOG",
+        "name": "Alphabet (Google)",
+        "change_pct": 1.21,
+        "note": "Google rose 1.21% last session to $278.61 USD. A Morgan Stanley note highlighted that Google spends just 40% of its compute on training (vs Anthropic's 76%), meaning it has far more capacity available for inference and product deployment — a structural efficiency advantage. Seeking Alpha also called Alphabet 'unloved and on sale', suggesting the market may be undervaluing it. Still down about 9.4% on your cost base, but the fundamentals look solid."
       },
       {
         "ticker": "VTS.AX",
-        "name": "Vanguard US Total Market Shares ETF",
+        "name": "Vanguard US Total Market ETF",
         "change_pct": 1.08,
-        "note": "VTS added 1.08% today to $546.12, reflecting last night's strong US market session. The NASDAQ jumped nearly 2% and the S&P 500 gained 1.46%, so this broad US market ETF followed suit."
+        "note": "VTS climbed 1.08% today to $546.12, reflecting last night's strong US market session where the S&P 500 and NASDAQ both rallied solidly. This is your best-performing position overall, up nearly 6% on what you've put in. Broad US market exposure is doing its job."
       },
       {
         "ticker": "VDHG.AX",
         "name": "Vanguard Diversified High Growth ETF",
         "change_pct": 0.78,
-        "note": "VDHG gained 0.78% today to close at $75.87. As a diversified multi-asset fund, it moves more gently than pure equity plays, but benefitted from broad gains across both ASX and global markets today."
+        "note": "VDHG ticked up 0.78% today to close at $75.87. The diversified nature of this fund means it captures global market gains without being too exposed to any single sector. Slight positive day, nothing dramatic — exactly what you'd expect from a broad high-growth ETF."
       },
       {
         "ticker": "DHHF.AX",
-        "name": "DHHF.AX",
+        "name": "DHHF (BetaShares Diversified All Growth)",
         "change_pct": 0.36,
-        "note": "DHHF nudged up 0.36% today to $41.85, just about flat on the day. This broad global equity ETF is doing exactly what it should — slow and steady, absorbing daily market noise without drama."
+        "note": "DHHF nudged up 0.36% today to $41.85, fractionally above your average cost. A quiet but steady session — this one is a long-term core holding and today's small gain keeps it essentially at breakeven overall."
       },
       {
         "ticker": "VGE.AX",
-        "name": "Vanguard FTSE Emerging Markets ETF",
+        "name": "Vanguard Emerging Markets ETF",
         "change_pct": -0.68,
-        "note": "VGE slipped 0.68% today to $90.44, the only red in the portfolio. Emerging markets continue to face headwinds from Middle East tensions and a stronger US dollar environment. Nothing structurally broken here — this is normal volatility for an emerging markets fund."
+        "note": "VGE slipped 0.68% today to $90.44 — the only red in your portfolio today. Emerging markets have been under pressure from a firmer US dollar and ongoing uncertainty around China's economy. Down about 4.4% overall on your investment, but emerging markets are known for volatility and the long-term diversification case remains intact."
       }
     ]
   },
   "watch_today": [
     {
-      "title": "PLS.AX: Big bounce today but still deeply underwater",
-      "detail": "Pilbara Minerals jumped 3.47% to $2.68 today, which feels good — but you're still down over 60% on this position (about $90 in real money). The long-term thesis depends on lithium demand recovering as EV adoption grows. That story is still intact, just taking longer than expected. No new negative news today — sit tight, don't sell into weakness.",
+      "title": "PLS.AX: Good bounce but still a deep hole",
+      "detail": "Pilbara jumped 3.47% today, which is great to see — but it's still down over 60% on your cost base at $2.68 vs your average entry. There's no structural change in the lithium market yet. For a long-term holder, sit tight and let the thesis play out, but don't add more until there's clearer evidence of a lithium price recovery.",
       "urgency": "orange",
       "ticker": "PLS.AX",
       "action": "hold"
     },
     {
-      "title": "MSFT: Strong session last night — AI story firing",
-      "detail": "Microsoft surged 2.95% last night, now sitting at $452.15 USD. You're now in the green on this position (+2% overall). The AI integration with OpenAI continues to drive investor confidence. For a long-term holder, there's nothing to do here but enjoy it — the runway looks long.",
+      "title": "MSFT: Strong night, AI tailwind building",
+      "detail": "Microsoft surged nearly 3% last session to $452.15, now sitting just above your cost base in profit territory. The OpenAI leadership rumours and Microsoft's AI pipeline are generating real excitement. The long-term case here is strong — no reason to do anything except sit comfortably.",
       "urgency": "green",
       "ticker": "MSFT",
       "action": "hold"
     },
     {
-      "title": "GXAI.AX: AI ETF bouncing but still significantly underwater",
-      "detail": "GXAI rose 1.12% today but you're still down 13.6% overall (about $40). Given the explosion of new AI products this week — GPT-Live-1.2, the new Gemini agent, and growing regulatory attention — the long-term thesis for an AI-focused ETF remains strong. This isn't the time to bail; the sector is developing fast.",
+      "title": "TTWO: GTA 6 hype is real — stay the course",
+      "detail": "Take-Two rose 2.2% last session and GTA 6 merchandise is selling out in minutes. Fans are so hungry for the game they're running pirate PC ports that Take-Two is having to legally shut down. This is the kind of demand signal long-term investors want to see. Still slightly down on your overall position, but the GTA 6 launch catalyst is approaching.",
       "urgency": "green",
+      "ticker": "TTWO",
+      "action": "hold"
+    },
+    {
+      "title": "GXAI.AX: AI sector momentum picking up",
+      "detail": "GXAI rose 1.12% today as Google launched Gemini Helium and OpenAI dropped GPT-Live-1.2 with full video capabilities. AI is clearly accelerating into 2027. You're still down ~13.6% on this position, but if you believe in the AI theme long-term, this is a hold — and potentially a top-up opportunity given the sector activity.",
+      "urgency": "orange",
       "ticker": "GXAI.AX",
       "action": "hold"
     },
     {
-      "title": "AI safety brain drain: watch for regulatory risk on AI stocks",
-      "detail": "At least 24 AI safety experts have left OpenAI, Anthropic and Google since June, and 4 US states have now sued those companies to halt 'high-risk AI models'. Senate Majority Leader Schumer has declared AI regulation his top agenda item for the new Congress, with guardrail legislation planned within 6 months. This is a building headwind for the sector — worth watching but not panicking about yet.",
+      "title": "AI safety brain drain: watch the regulatory risk",
+      "detail": "At least 24 AI safety researchers have left OpenAI, Anthropic and Google since June. Democrats retaking Congress is also shifting the AI regulation landscape in the US. This is worth watching — heavier regulation could affect the valuations of AI-heavy holdings like GOOG, MSFT and GXAI.AX. No action needed now, but keep an eye on how this develops.",
       "urgency": "orange"
     },
     {
-      "title": "VGE.AX: Emerging markets the one soft spot today",
-      "detail": "VGE dipped 0.68% — the only red in your portfolio today. Middle East tensions and IMF warnings about downside risks to countries like Pakistan are weighing on emerging market sentiment broadly. For a long-term holder this is normal noise. Nothing's changed with the case for holding emerging market exposure as part of a diversified portfolio.",
-      "urgency": "green",
-      "ticker": "VGE.AX",
-      "action": "hold"
-    },
-    {
-      "title": "NRL Grand Final result: Roosters pip Knights 19-18!",
-      "detail": "The Roosters edged out the Knights in a nail-biting NRL Grand Final at Accor Stadium, winning 19-18. One point in it — doesn't get closer than that for a decider.",
+      "title": "Gold pulling back — inflation expectations easing?",
+      "detail": "Gold dropped 1.52% last session to $3,678 USD/oz. When gold falls, it often signals markets are less worried about inflation or uncertainty. This can be a mild tailwind for growth stocks and ETFs like VTS and VDHG, as investors rotate back toward equities. Nothing to act on, just useful context.",
       "urgency": "green"
     }
   ],
   "world": {
-    "summary": "A busy weekend internationally — US political tensions, Middle East conflict updates, and economic warnings from the IMF dominated world headlines.",
+    "summary": "Big stories today span US political tensions, Middle East conflict developments, and legal battles over federal funding. It's a busy pre-Christmas news cycle globally.",
     "stories": [
       {
-        "title": "Trump teases release of 'weaponisation' documents",
+        "title": "Trump Teases Release of Government 'Weaponization' Documents",
         "source": "Newsweek",
         "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQlMxSWVwRUdjVkZsaE9OUGMwNXFGWDBEanU5blctSmlDMDh6eUZqSUl1dHg3bXB2bEVQMGZhdUViZDhJR0N6eVAxM1d4d0g3UEh1R2lrNDlweEVJMlJhSXBJb01yemxRSjhKUnhjbFNTREJXT3FGQk9zNlJkMEtzbEdPNTV5RUR3dWhMcGlkZlFFY01DWkFv?oc=5",
-        "why_it_matters": "President Trump has signalled he will release a tranche of government documents that he claims show how federal agencies were 'weaponised' against political opponents. The move is expected to be politically explosive and could reignite debates over the FBI, DOJ, and intelligence community's conduct during the last several years. It's the kind of story that dominates the news cycle and can create political and market uncertainty in the US."
+        "why_it_matters": "Trump has flagged he's about to release a tranche of documents he claims show the US government was 'weaponised' against him and his allies. While the specific documents haven't been released yet, the move is likely to be politically explosive — these releases historically dominate the news cycle, inflame partisan divisions, and can have knock-on effects for US market confidence if they trigger significant political instability."
       },
       {
-        "title": "Judge orders Trump administration to restore over $1 billion in federal grants",
+        "title": "Judge Orders Trump Administration to Restore Over $1 Billion in Federal Grants",
         "source": "The New York Times",
         "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOS2M0UmtEcmgtaHYtRk1COUVBZHFUZXViUEI3dWFCZ05yeWVXY1E1Q2JKWlJyNHJuT3BVRWdMMUY4MDJQSFVEeFVtRTh3Z0pVbGpPalhjNzd3XzNYc0RnWWdURGFBSHQ4SWxSbVJrUllzTXZTaWhTZFR4N21VRzRETnZ3MA?oc=5",
-        "why_it_matters": "A US federal judge has ordered the Trump administration to restore more than $1 billion in federal grants that were frozen or cut. The ruling is a significant legal check on executive power over federal spending, and signals that courts are willing to push back on the administration's budget decisions. This kind of judicial intervention is becoming a pattern — expect more legal battles over government funding in the months ahead."
+        "why_it_matters": "A federal judge has ordered the Trump administration to reinstate more than $1 billion in federal grants that were frozen or cancelled. The ruling is a significant legal check on the administration's ability to unilaterally cut funding — money that flows to universities, research institutions, and social programs. This is part of a broader legal tug-of-war between federal courts and the White House that is likely to continue into 2027."
       },
       {
-        "title": "Iran warns US troops face greater risks in new conflict",
+        "title": "Iran Warns US Troops Face Greater Risks in New Conflict",
         "source": "Yeni Safak English",
         "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNTJSVkc2V0JZajBPUFlPQ0VMdjQ1blA0aDlITmtzYUN1cDJ4WkZ4OUE5ejZWTElGWV9pV3FpOTZRaXNyM0JDM1EzUEFTRVNlbXdTWDRNXzdQV2M5QnNPLVZQeTZIYUdnX2tvOFktY3FINFYzdUdtNEJRMEJJNUtnYXhMalpZSWJMVTBwclJwWkk1N0w3ejFmaml3?oc=5",
-        "why_it_matters": "Iran has issued a formal warning that US military personnel face increased risk if a new conflict breaks out in the Middle East. This comes as tensions in the region remain elevated following recent fighting. Oil prices are already responding — WTI crude fell slightly last night but remains sensitive to any escalation. For Australians, sustained Middle East tension means higher petrol prices and increased global uncertainty."
+        "why_it_matters": "Iran has issued fresh warnings that US military personnel face increased risk if a new conflict breaks out in the Middle East. The statement comes amid ongoing regional tensions involving Israel, US forces, and Iranian-backed groups. Any escalation in the Middle East tends to push oil prices higher and unsettle global markets — worth watching given oil is already in the mix as a market indicator."
       },
       {
-        "title": "IMF warns Pakistan faces significant downside risks from Middle East conflicts",
-        "source": "Arab News PK",
-        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMUdvU3B1UDR0eUFkbEszTmlteEMzaDc5aHBhMVIwcm1RZnF2Q2Z3TVZVWHlKR1F1Q1VsTkdWWGVrcmJKc3ZRcTY2UlNPUUxBV2otamc1T3E4TTJUSXVOR0d4U2JZRmJzWUZYYi1kWF9BcHlhX0VxZUw1ZldIUE9LNUVxbGR1NjRSWlo4NktmdzBnUF96aFY1a19sWkZ2VnpsRW0tQ2EyLXd3NUNnbzM0VlVncEpNVTBkVk9kZ1VNUUhjNmpqVURR?oc=5",
-        "why_it_matters": "The International Monetary Fund (IMF) — the global lender of last resort — has warned that Pakistan faces serious economic downside risks from the ongoing Middle East conflicts, particularly through lower remittances (money sent home by workers overseas) and trade disruption. Pakistan is a nuclear-armed nation of 240 million people, and economic instability there has regional and global implications. It also illustrates how the Middle East conflict is rippling far beyond the immediate region."
+        "title": "Middle East War: 7 Key Developments for December 19",
+        "source": "Gulf News",
+        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWnNZZmVQMTdfQXFkMENnRUsxc1hJYXViUmFrMXJYNWR4bE4tWVhCWnRSR1VqSjF6RkUxWlM3OFNiZDN5em5sdTlsUXplallHWXBLcWhtcUtRUmtKUXFTeUU0T2oxZF9KTkxDcFBvUlk3eDczQUloTWVteURjQmgwbXZxeWNHR0ZCZTFJRWZFb3B4V1NFWnAtLXZmbUk5Qjd1MW1ROG9oa3BnQdIBugFBVV95cUxPMDRHaXZXYUlTRFFrY3h1aFFzb1RabGtHamlOdDRsMFUwYlBmdU92Uk9kUnhsTldTazFBUE5FZWhyOXJpaU9hS2FhZ1dsUUxlWUhvQU41TXROZEVRM2ltQlVmbGJhOUl5TlFhdFBXaWFmYl9FVXZPWjBGVFRIemhxellrU2NXeUlPeUJmdTZkVnFBcXVoUW0zZkhERk9jRnVtUlB1eGVGcXhBenZONEVZUHpCQTQ3M1RZSEE?oc=5",
+        "why_it_matters": "The Gulf News daily Middle East roundup for December 19 covers the ongoing multi-front conflict in the region, with updates on Israeli operations and regional responses. Residents across the UAE and broader Gulf region are navigating daily impacts on travel, trade, and security. For Australian investors, sustained Middle East instability influences oil prices and can affect the AUD through global risk appetite shifts."
       }
     ]
   },
   "markets": {
-    "summary": "A strong night on Wall Street with the NASDAQ up nearly 2% and the S&P 500 gaining 1.46%, driven by tech and AI enthusiasm. The ASX followed with a solid 0.73% gain today. Gold pulled back while oil slipped slightly. The Aussie dollar is holding steady just above 64.6 US cents.",
+    "summary": "Last night was a solid night for US markets — the NASDAQ jumped nearly 2% and the S&P 500 gained 1.46%, both driven by tech strength. The ASX followed suit today, closing up 0.73% at 8,788. Gold fell on easing inflation fears, oil slipped slightly, and the AUD ticked up marginally to 64.6 US cents.",
     "indicators": [
       {
         "name": "ASX 200",
         "value": "8,788",
         "change_pct": 0.73,
-        "note": "Solid session today, up 0.73%, carried by tech and resource stocks."
+        "note": "Closed up today, riding last night's US tech gains."
       },
       {
         "name": "S&P 500",
         "value": "7,301",
         "change_pct": 1.46,
-        "note": "Strong session last night — up 1.46% as tech stocks led broad gains."
+        "note": "Strong session last night, led by tech stocks."
       },
       {
         "name": "NASDAQ",
         "value": "24,888",
         "change_pct": 1.92,
-        "note": "NASDAQ surged 1.92% last night — AI and tech stocks fired across the board."
+        "note": "Best performer last night — nearly 2% gain on AI and tech momentum."
       },
       {
         "name": "Crude Oil (WTI)",
         "value": "$80.69",
         "change_pct": -1.01,
-        "note": "Oil dipped 1% last night, possibly on easing immediate supply fears despite Middle East tension."
+        "note": "Dipped slightly — easing supply concerns keeping a lid on prices."
       },
       {
         "name": "Gold",
         "value": "$3,678",
         "change_pct": -1.52,
-        "note": "Gold fell 1.52% last night — when stocks rally strongly, investors tend to rotate out of safe-haven gold."
+        "note": "Pulled back as risk appetite improved and inflation fears eased."
       },
       {
         "name": "AUD/USD",
         "value": "0.6462",
         "change_pct": 0.26,
-        "note": "The Aussie dollar edged up slightly — holding comfortable above 64 US cents."
+        "note": "Slight uptick — the Aussie dollar remains well below 65 cents."
       }
     ]
   },
   "politics": {
-    "summary": "Australian political news this weekend focused on the RBA's interest rate decisions, government energy policy, and pressure on the Albanese government over its antisemitism response.",
+    "summary": "Three domestic stories dominating today: cost-of-living pressures on homeowners and motorists, and the Albanese government facing criticism over its response to antisemitism.",
     "stories": [
       {
-        "title": "Common sense challenges the RBA's interest rate decisions",
-        "source": "Independent Australia",
-        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORlQ1NEFHM1JhTWUzbTRzVE8wWktJbVV2c1FfcndCNVhpaXZwSDZkdmowZUZXa1I2dFAyZnZWNDBsR3JLUXFaNWxlYmlnQ0ZyMFhxaGtHOTVRc3JlaXlocWQtZXU2N3RkRVFOTjBhbC1NWFRvUVNtODRsVFE5dk5Xamw1MHlsR3J4QmsyVDdpUkRidlJjb3RCblNlbWN5WXk2VS1jYUhEcXJGdEhiOXNWWWtGcl91ZktsaFE?oc=5",
-        "why_it_matters": "An opinion piece in Independent Australia is pushing back on the Reserve Bank of Australia's approach to interest rates, arguing that the RBA's decisions don't line up with what everyday Australians are experiencing. With rates having been elevated for an extended period, there's growing public debate about whether the RBA is making the right calls. This matters for mortgage holders — every RBA decision directly affects monthly repayments."
-      },
-      {
-        "title": "Aussie homeowners and businesses told to take energy action the government won't",
+        "title": "Aussie Homeowners and Businesses Told to Do What the Government Won't on Energy",
         "source": "Yahoo Finance Australia",
         "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNeDZmNk1LUTkwZWV3MEtyRUVWR0FzSnpPbzRsSU9ONnJqdXlxS2NLZmJmQWpNZm8xYnRTTFJNSjF3a0ZrTXdGVF90U2JwZUduZmJNelNUTzdwVHdJaVBqUU1NaXlCR0dtVW8ycURMODEwWVRhSFZfeC1CaGlLNmc4NVRjUVE5djVJMWNTSHVuYngtU2c5dmdPLXliVkFSdDZqY01LU1BFdnU5X3dsRVJmM1p0dTdpeXpGd0ZpMElkSlJTcExDR0FxQnlUVWlPaUlOQXc?oc=5",
-        "why_it_matters": "Australian homeowners and small businesses are being urged to invest in solar, batteries and energy efficiency measures — essentially because the federal government is seen as moving too slowly on energy policy. With electricity bills still high, the advice is to take matters into your own hands rather than wait for government relief. It's a sign of ongoing frustration with the pace of the energy transition."
+        "why_it_matters": "While the government resists making major structural energy policy changes itself, Australians are being told to take matters into their own hands — through solar panels, batteries, and energy efficiency upgrades — to manage rising power costs. Critics argue this puts the burden on households who can least afford upfront costs, while the government avoids hard decisions heading into an election period."
       },
       {
-        "title": "Albanese government dragged 'kicking and screaming' to act on antisemitism",
+        "title": "Hidden Costs Hitting Aussie Motorists as Pressure Mounts on Albanese to Act",
+        "source": "Yahoo News Australia",
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOX19keDBuWTFiN0ZBZWctcmZ0QzVscUdlc1VoMnpUV2I4WGptZTFXelNBVzJSUm4zclRwdHE0NjlZeThMSXAzZlJXbXdXWC0xeFd4Nl9RQmVfbDVlVXlrQ0xyb2ZfTnFUTkcyVmJOcmx2NEdscjdYQ2ZBNEZXQlotV0N3aUZtRS10OWk5Y1M5MVFhWS1mdDVXcFBibENmY0xzTzZ1Q2lMaldQWmhBRzV3dUFQRjZGUQ?oc=5",
+        "why_it_matters": "Australian motorists are facing hidden costs beyond the pump price — including rising insurance premiums, registration fees, and maintenance costs — that are quietly eating into household budgets. Pressure is growing on the Albanese government to deliver relief, potentially through fuel excise adjustments or broader cost-of-living measures. With an election approaching, this is becoming a political pressure point."
+      },
+      {
+        "title": "Albanese Government Dragged 'Kicking and Screaming' to Act on Antisemitism",
         "source": "News24",
         "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQSUlTbFhMQktfcExKYUhrWHI0eHppd3lDQnA0TjhWSUp2NkVjS0FJUzJLc2l0QjJxQkthRDNfU095a3ZMN2dxTDRKd2dtRkJwMGJuRVo0bjc4SV9aUVhFX2QtNVhBdGp1N3pWVS05M3JONnhWQUlESFR6MG9vSG9jQ3l1WVc0MHFiYk4wdnlIc0F3TldhV2N4VFRpZEdoMWhNVXJLZjN4RHFKZVpRQU9JRUlGdDJBWHdfMkdOblBpM00tMDhMNzlqSndrWXJXZXFRcnh5aVQxTWgyTExvY0toNlBjdGdpTGhOZFlEY0lGNUZKLUdwNGJTcDZn0gH_AUFVX3lxTE5DRXZYY29CUTE2UDJrZlNtUlczeFJUR3FYUkU2TVpuVmpyNVV1U0pHY1RLcHZRS3drOVhNdEY1VWxGOXE2aWJDTGU1UXptVE9nSUFqa2tpMHNmaUh6TFJsdGJRODZOZjBVcDZSbXlWQWtaM0k1SGpRZy1OSmQwSFhhbDB3SmFwTlhTcmFjNE1ocm5EZ1NaNVFrNm1LVlpfY1FCZ2pwU1BMd0hERVhmaDJ6dXJDTE9qSzFZdjNBUFNFWklscFpwVUQ3TnlvVG1MdElTb2VYTmowWFYtVWpxMlJ1c1hLU0NzcWU0aURoRF9kQlpienZvYXpDc1plTy1Odw?oc=5",
-        "why_it_matters": "The Albanese government is under fire for being too slow to act on antisemitism in Australia, with critics saying it was 'dragged kicking and screaming' into taking the issue seriously. The controversy follows a series of high-profile antisemitic incidents across the country. It's a politically sensitive area given the broader Israel-Gaza conflict, and the government is struggling to hold together a coalition of voter groups with conflicting views on the Middle East."
+        "why_it_matters": "The Albanese government is facing sharp criticism that it has been too slow to respond to a surge in antisemitism in Australia, only taking action under sustained political and community pressure. Critics from both Jewish community groups and opposition politicians say the government's measures have been inadequate and belated. With the ongoing Middle East conflict keeping tensions high, this is a sensitive domestic issue that shows no sign of going away."
       }
     ]
   },
   "ai": {
-    "summary": "A massive weekend for AI news — OpenAI launched a major new real-time video model, Google unveiled a next-generation Gemini agent, and the industry is facing growing regulatory and safety pressure from all sides.",
+    "summary": "It's a massive week in AI: Google launched a cheaper, faster model called Gemini Helium to undercut OpenAI and Anthropic on price; OpenAI dropped GPT-Live-1.2 with real-time full video capability; and a worrying trend of AI safety researchers leaving the big three labs is raising regulatory alarm bells.",
     "stories": [
       {
-        "title": "OpenAI launches GPT-Live-1.2 with full-duplex video",
+        "title": "Google Launches Gemini Helium — Cheaper, Faster, and Taking Aim at OpenAI",
+        "source": "International Business Times Australia",
+        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1NWDVpYm9MTkRPM1JEOXZOcmI4eFAtZmF2RU02UXZCU0Y4TzFKTkVUUVg3RlJZMElXakJvTjdGYzJRYU1JbS1ueEpIZTNFYmhDTlc2SkszQk9qQnlmMW0tdTh1ZDB6RTk2ZHhTd0hpMHpyQnhlX2xLQnlwNElNZw?oc=5",
+        "why_it_matters": "Google has released Gemini Helium, a new AI model specifically designed to be faster and cheaper than its competitors. The move is a direct shot at OpenAI and Anthropic, escalating the AI price war as companies race to offer the most capable model at the lowest cost. For users, this means better AI tools for less money heading into 2027. For investors, it reinforces Google's strong competitive position — good news for GOOG holders."
+      },
+      {
+        "title": "OpenAI Drops GPT-Live-1.2 with Full-Duplex Video",
         "source": "OpenAI",
         "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5HMGFwSXJlaGdjcTh2Q01aVkR4QnhUMnRpejMwajNTdnhVeENZTUlSbEstb1pKZ2M2Vl9NX1VFNXljZHFnQ3ExWTRURmJOeXhBWkoxTXRhMmtobllzbENV?oc=5",
-        "why_it_matters": "OpenAI has released GPT-Live-1.2, which features 'full-duplex' video — meaning it can see and hear you in real time AND respond simultaneously, like a genuine two-way video conversation with an AI. Previous versions had a slight back-and-forth delay. This is a significant leap: think of it as the difference between a walkie-talkie and an actual phone call. It opens the door to AI-powered real-time tutors, companions, and business assistants that feel genuinely conversational."
+        "why_it_matters": "OpenAI has launched GPT-Live-1.2, which introduces full-duplex video — meaning the AI can now see and hear you in real time and respond simultaneously, like a true video conversation. Think of it as FaceTime with an AI that can actually understand everything it sees and hears instantly, with no lag. This is a significant step beyond text or voice-only interactions and sets a new bar for what AI assistants can do in everyday life."
       },
       {
-        "title": "Google unveils new Gemini agent 'built to stay steps ahead'",
+        "title": "Google's New Gemini Agent: Built to Stay Steps Ahead",
         "source": "blog.google",
         "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQb1gycjdPWU5SLVdDcFpweHgxV3BwYldZTTZtdENtRGM1Y3MtOF9RY3otcTN2SmFPbWhxV1NQWUlEdDlFZTN5MWtHNkxTWkRGQ3lwUGNIdUJUblE1R1ZaY1RmSGVfOXdoRVJSRDZDQkhvamh4UEMwZ1NoeDNZZXRuQQ?oc=5",
-        "why_it_matters": "Google launched a new Gemini AI agent designed to proactively take actions on your behalf — not just answer questions, but anticipate what you need and do things before you even ask. Analysts at Barchart are flagging this as potentially worth billions in new revenue for Alphabet, as it moves Google from a search/answer engine to an AI that actively manages tasks for users. This is the kind of product that could change how people interact with their phones and computers day-to-day."
+        "why_it_matters": "Google has also unveiled a new Gemini agent — an AI designed not just to answer questions, but to plan ahead and take multi-step actions on your behalf, anticipating what you'll need next. This is part of a broader industry shift from AI as a chatbot to AI as an active personal assistant that can book things, manage tasks, and make decisions proactively. It's a meaningful upgrade in what AI can actually do for you day-to-day."
       },
       {
-        "title": "'AI Chernobyl': Safety experts exodus from OpenAI, Anthropic and Google",
+        "title": "'AI Chernobyl': 24+ Safety Researchers Have Left OpenAI, Anthropic and Google Since June",
         "source": "Axios",
         "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVklZQTJZaFlabEhSMlBsR1BJZFJNaDF4UGxEd1dXUFZQUHVMLTRsUmViZTVjWU1QMFltT1Z6R0tnWExlTW1IT21Ja2VXRTRTbUZuS0lCdVNmX0NTMC0xNDdLRE9lNl9QQndXbHpXeEZ2dXZQVV8ycGlzVzg3UmNyM2U2WnE?oc=5",
-        "why_it_matters": "At least 24 AI safety researchers have quit OpenAI, Anthropic and Google since June in what Axios is calling an 'AI Chernobyl' moment — a reference to the nuclear disaster caused by safety concerns being overridden by pressure to move fast. The fear is that the race to ship AI products is happening faster than safety guardrails can be built. For everyday people, this matters because the AI tools you're already using (ChatGPT, Gemini, etc.) may not be as well-supervised as you'd hope."
+        "why_it_matters": "An alarming trend: at least 24 AI safety researchers have quit the three biggest AI labs — OpenAI, Anthropic, and Google — since June. Industry insiders are calling it an 'AI Chernobyl' moment, suggesting that people whose job it is to make AI safe no longer believe their concerns are being taken seriously inside these companies. The brain drain raises serious questions about whether safety is being sacrificed for speed — and is likely to accelerate calls for independent government regulation of AI in both the US and Australia."
       },
       {
-        "title": "4 US states sue Anthropic, OpenAI and others over 'high-risk AI models'",
-        "source": "CBS News",
-        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUnJiSXU5Nl94YzlsaTVKRWxMbi1aVXJhcHJCZk1HaDNSTnYyUzl4eENJcFVOTlpOZE82amk4RlhJcE1HcnZaQmtTNVZjOHVhRnBxc1pncUVvSjhpbFo5cy1Zb1NzR1dNODNTeG0xUHhOdXA2TkhHVzR6ZzJYMW5admkxc2VEM1ZxS2NHTy1TX294QWpU?oc=5",
-        "why_it_matters": "Four US states have launched lawsuits against Anthropic, OpenAI and other AI companies, seeking to halt what they're calling 'high-risk AI models' on safety grounds. This is the first major wave of state-level legal action directly targeting AI products — and it's happening alongside new federal legislation being planned by Senate Democrats. For investors in AI-exposed stocks like GOOG and GXAI, this is a regulatory risk worth watching — it could slow product rollouts or impose costly compliance requirements."
-      },
-      {
-        "title": "Senate's Schumer plans AI regulation within 6 months as Democrats retake Congress",
+        "title": "Democrats Retake Congress — US AI Regulation Era Begins",
         "source": "BigGo Finance",
         "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE84M2FyaHVrMlJ1aC1SLUpONl96TVp3eVM0Q2gxNTU4dGhpS21IVWhhUDZjbUpGS1pPbXBEQlBZcDB4Q1RCUkZBTGdRa0E3eHJfODhOU3JfM3hjN1ZtT19xSDNBTzItb2Q3bHpERGhpTjhMWUlROGc?oc=5",
-        "why_it_matters": "Senate Majority Leader Chuck Schumer has declared AI regulation the number-one agenda item for the incoming Congress, with a commitment to introduce guardrail legislation within six months. The Democrats retaking Congress signals a major shift: the era of Big Tech largely self-regulating AI appears to be ending. Laws could include mandatory safety testing, transparency requirements, and liability rules — all of which will shape how quickly AI companies can ship new products and how profitable they can be."
+        "why_it_matters": "With Democrats back in control of Congress, the era of Big Tech self-regulation in AI appears to be ending. New legislation is expected to impose formal oversight rules on AI companies for the first time, covering areas like safety testing, transparency, and accountability. This is a major shift — until now, AI labs have largely set their own rules. For tech investors, more regulation could add compliance costs but may ultimately boost confidence in the sector's long-term sustainability."
       }
     ]
   },
   "sport": {
-    "summary": "The NRL Grand Final is done and dusted — Roosters won by the slimmest margin. Big NRL off-season moves continue, Molly Picklum has made surfing history, the Australian Open is generating controversy over Kyrgios and player access rules, and the AFL 2027 fixture has been released.",
+    "summary": "The NRL Grand Final is done and dusted — the Roosters won a thriller over the Knights. Molly Picklum made history with back-to-back surfing world titles, and the Australian Open is generating plenty of pre-tournament drama.",
     "stories": [
       {
-        "title": "Roosters win NRL Grand Final 19-18 over the Knights",
+        "title": "Roosters Beat Knights 19-18 in NRL Grand Final Thriller",
         "source": "NRL",
         "link": "",
         "category": "NRL",
-        "why_it_matters": "The Sydney Roosters have claimed the 2026 NRL premiership, defeating the Newcastle Knights 19-18 in a Grand Final thriller at Accor Stadium. One point in it at the final whistle — as close as it gets on rugby league's biggest night. A heartbreaker for Knights fans, a champion night for the Roosters."
+        "why_it_matters": "The Sydney Roosters have claimed the 2026 NRL premiership, defeating the Newcastle Knights 19-18 in a heart-stopping Grand Final at Accor Stadium. One point in it at the final whistle — it doesn't get closer than that. The Knights will rue what might have been, while the Roosters cement their status as one of the game's great clubs with another title."
       },
       {
-        "title": "Molly Picklum wins back-to-back WSL surfing world titles",
+        "title": "Molly Picklum Wins Back-to-Back Surfing World Titles",
         "source": "ABC News",
         "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPYUluRDJMM2hYcW9NOTBXYUVWTVhKYkhZUUVIZWJ5QVpuVF9aQXBwak9IT0F6NGtpTXJudGJXS2pBcmxEMkI4cFM0UWMyMDBnVmJfbzZPOW1vMXE1VmNVaXFEZl9xRTM5NnFWN0cwS3pKdENPbmVocnR5dWdxaDBVdnRTVWNWQ3pmZk9QSU1qSjFSTUdYNWZwYVZn?oc=5",
         "category": "Surfing",
-        "why_it_matters": "Queensland's Molly Picklum has defended her World Surf League world title, claiming back-to-back championships. It's a massive achievement for Australian surfing — Picklum is cementing herself as the dominant force in women's professional surfing and doing it on the Gold Coast's doorstep. A genuine local hero story."
+        "why_it_matters": "Queensland's Molly Picklum has done it again — back-to-back WSL World Surfing Championship titles, cementing her as one of Australia's greatest ever surfers. The Gold Coast local (a name you might recognise from the beaches nearby) has now secured consecutive world titles, joining an elite group of Australians to achieve the feat. A massive moment for Australian sport."
       },
       {
-        "title": "Wimbledon champion Marketa Vondrousova denied Australian Open entry",
+        "title": "Wimbledon Champion Furious After Being Denied Australian Open Entry",
         "source": "Nine.com.au",
         "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOd2g2TkZDVHZnWXdNQkJtMThMdmRYaVd2OXFpRWtLcVVnakFrTXNKQm52c0FYUkJJSUw2UGpTZzFCbjJvb1VLTk84TDZsMHNQMFRsZmZkRjM4ajB0RDlyTWs0Q2FYT3ZydFlUZmFPRjdabGI2OFU4OUlZTFJmemF0U0VBVExBZXE4ejl3UkxPZXhoMkEycnhPQi1RSWxNcFFINWJQcThnMkhtazJvRXl2OThvRjVQX0g5bWdfb2l0Qkk4QnZWcmRjYUdOa01vU0V0anZUMGFKMlNjczN2M0Utb2VGYw?oc=5",
         "category": "Tennis",
-        "why_it_matters": "Former Wimbledon champion Marketa Vondrousova has been barred from attending the Australian Open — not as a player, but as a spectator at her boyfriend's matches. Tennis Australia's player guest policies are under fire, with calls for a rule change after the story broke. Separately, Nick Kyrgios has also been denied a wildcard into the men's draw, a decision that is generating plenty of debate about whether Tournament organisers made the right call."
+        "why_it_matters": "The reigning Wimbledon champion has been denied entry to the 2027 Australian Open — and is not happy about it. While the specific player's name wasn't confirmed in the available article text, the story is generating major buzz ahead of the tournament. Visa or eligibility disputes at the Australian Open have a history of turning into major international incidents (think 2022's Djokovic saga), and this one could follow a similar path."
       },
       {
-        "title": "Gold Coast Titans closing in on Storm star Jack Grant in biggest NRL signing coup",
-        "source": "CODE Sports",
-        "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNWHNFQ1pVazh3NWhDZWlucm5tbjg2TDdKUENPcEsxeHNMSkl4M0RFRWRWVDZXTTFPVkV5eTBzZE0xWm1Ud1VKZEJUYWRJZlJaOXdEUTY5Qzh5YmhMMVEwYjUzSTZSY2x4X2E4OUd1TmVkMlMwSmxKdVc1Yzl4azlfanB4NE5pX0RObExUd1ZKb0hhRU90MHJRVWZHWFZ0b0lZc181MEk2WHNWNllwSWljX1N3Q2hObWw5NV9uaVEzMlo5dGRQbVRBbGtzZFUzUVE1M1BEeDd2Rl84RTJqdE5NYnlZd1BBeThSdGVjNS03LW1fNWNqbHhCTV9ZdFhEYTg?oc=5",
-        "category": "NRL",
-        "why_it_matters": "The Gold Coast Titans are reportedly closing in on signing Melbourne Storm's Jack Grant in what CODE Sports is calling their greatest-ever signing coup. Grant is set to leave the Storm and the Titans are in pole position — a huge get for the club heading into 2027. Big news for local Gold Coast footy fans."
+        "title": "Jannik Sinner Shows Positive Signs After Knee Surgery",
+        "source": "Yahoo Sports",
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRkNxc1hMazZLbTRlR0M5Z3FoMW52VU5KZGdONkhISWp2MDVZM1MwQVpJbDhPVXV5aGNibjZVUVdFTE5qWEhZUGlyQmhKTGFyYk1HLVM2dlpXdjFVOWNiOElWT0xWVXRJa0hkZzF6cmNLcXh4ckhRdlFGWlpzN3hGOXpmUjlHOFhxemRzamxXdUpyY21uM0E?oc=5",
+        "category": "Tennis",
+        "why_it_matters": "World No.1 Jannik Sinner has had knee surgery, but new video footage is giving fans hope he'll be fit for the Australian Open. After his dominant 2025-26 season, any fitness doubt around Sinner is major news in the tennis world. The footage suggests his recovery is on track, which would be a huge relief for Australian Open organisers who'd want the top seed competing."
       }
     ]
   },
   "weather": {
     "location": "Gold Coast",
-    "icon": "☁️",
-    "condition": "Overcast",
-    "temperature_c": 23.0,
-    "high_c": 24.5,
+    "icon": "🌦️",
+    "condition": "Light drizzle",
+    "temperature_c": 21.1,
+    "high_c": 25.3,
     "low_c": 19.5,
     "rain_chance_pct": 100,
-    "rain_mm": 13.1,
+    "rain_mm": 13.0,
     "tomorrow": {
-      "icon": "⛈️",
-      "condition": "Thunderstorm",
-      "high_c": 23.1,
-      "low_c": 19.7,
-      "rain_chance_pct": 98,
-      "rain_mm": 24.4
+      "icon": "🌦️",
+      "condition": "Light showers",
+      "high_c": 22.7,
+      "low_c": 19.4,
+      "rain_chance_pct": 100,
+      "rain_mm": 32.9
     }
   },
   "nrl_round": "Grand Final",
@@ -430,5 +430,5 @@
     "total_pnl_pct": -5.1,
     "aud_usd_rate": 0.6462
   },
-  "generated_at_utc": "2026-12-20T07:38:10.965088+00:00"
+  "generated_at_utc": "2026-12-20T13:38:23.747693+00:00"
 }
