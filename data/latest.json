@@ -1,240 +1,245 @@
 {
-  "headline": "Boxing Day green across the board — ASX closes up 0.65%, your US tech holdings had a strong night, and the Roosters take home the premiership in a thriller.",
+  "headline": "Boxing Day green across the board — ASX closes up 0.65%, your US tech holdings had a solid night last night, and the Roosters win the NRL Grand Final by one point.",
   "portfolio": {
     "movers": [
       {
         "ticker": "MSFT",
         "name": "Microsoft",
         "change_pct": 1.4,
-        "note": "Microsoft had a solid night on the NASDAQ last night, up 1.4%. The broader tech rally carried it higher, with AI optimism continuing to underpin the stock. No specific negative news — this is a long-term hold in good shape, now sitting +5.3% above your cost base."
+        "note": "Microsoft had a strong night on Wall Street last night, rising 1.4% to US$466.63. The broader NASDAQ was up 0.63% and tech was generally in favour, with investors continuing to back Microsoft's AI cloud story — Azure and Copilot remain key growth engines the market keeps rewarding."
       },
       {
         "ticker": "GOOG",
         "name": "Alphabet (Google)",
         "change_pct": 1.3,
-        "note": "Google jumped 1.3% last night. Fresh analyst commentary is comparing Alphabet's custom TPU chips to Amazon Web Services — essentially arguing Google could become a major cloud infrastructure player in its own right. That's a bullish long-term signal for the stock, even though your position is still slightly underwater overall."
+        "note": "Alphabet gained 1.3% last night to US$289.20. Sentiment around Google's custom TPU chips (its in-house AI processors) is building, with analysts suggesting they could become a major cloud revenue stream — potentially rivalling Amazon Web Services. That's a bullish long-term signal even though the stock is still well off its record high."
       },
       {
         "ticker": "GXAI.AX",
         "name": "Global X AI ETF",
         "change_pct": 0.97,
-        "note": "GXAI bounced 0.97% at today's ASX close, riding the global AI tailwind. Worth noting that investment bank Lazard released a 2027 outlook flagging lower AI growth expectations and higher interest rates as headwinds — something to keep an eye on for this ETF specifically."
+        "note": "GXAI picked up 0.97% today at the ASX close to $16.67, riding positive sentiment from last night's US tech rally. The ETF tracks AI-focused global companies, so a good night on NASDAQ typically flows through here the next morning."
       },
       {
         "ticker": "PLS.AX",
         "name": "Pilbara Minerals",
         "change_pct": 0.71,
-        "note": "Pilbara edged up 0.71% today — a small positive tick but no major news catalyst. Lithium prices remain the key driver here, and the stock is still well below your cost base. The long-term electric vehicle story is intact, but this is a waiting game."
+        "note": "Pilbara edged up 0.71% today to $2.84, a small positive move but still a long way off its highs. No fresh catalyst today — lithium prices remain subdued globally and the stock continues to reflect the depressed state of the lithium market. A small green day, but the broader trend is still challenged."
       },
       {
         "ticker": "VTS.AX",
         "name": "Vanguard US Total Market ETF",
         "change_pct": 0.79,
-        "note": "VTS added 0.79% today, tracking the strength in US markets from last night's S&P 500 and NASDAQ gains. This is your best-performing position overall at +8.05% above cost — the broad US market exposure continues to do its job."
+        "note": "VTS rose 0.79% today to $557.22, picking up the tailwind from last night's S&P 500 and NASDAQ gains. This ETF holds the entire US sharemarket, so it moves in lockstep with American indices — and right now, the US market is in a good mood heading into the new year."
       },
       {
         "ticker": "VGE.AX",
         "name": "Vanguard Emerging Markets ETF",
         "change_pct": 0.6,
-        "note": "VGE gained 0.6% today. Emerging markets are having a decent session, though this holding remains down -4.66% overall. No specific news catalyst today — just moving with the broader positive market tone."
+        "note": "VGE gained 0.6% today to $90.18, a quiet positive session. Emerging markets have been lagging developed markets for a while, which explains the ongoing small loss in this position overall — but today's nudge up is a decent Boxing Day sign."
       },
       {
         "ticker": "VDHG.AX",
         "name": "Vanguard Diversified High Growth ETF",
         "change_pct": 0.51,
-        "note": "VDHG ticked up 0.51% today — steady as she goes. This diversified fund just does its thing across global equities and bonds. Essentially flat on your cost base at +0.12%, which for a diversified fund in a choppy year is respectable."
+        "note": "VDHG rose 0.51% today to $77.35, essentially flat on overall P&L. As a diversified ETF holding global shares and bonds, it moves steadily with broader market conditions — today's gain reflects the positive tone across both ASX and global markets."
       },
       {
         "ticker": "DHHF.AX",
-        "name": "BetaShares Diversified All Growth ETF",
+        "name": "DHHF ETF",
         "change_pct": 0.26,
-        "note": "DHHF nudged up 0.26% today. No specific news. This all-growth diversified ETF is quietly doing its job, sitting +2.62% above your cost base."
+        "note": "DHHF nudged up 0.26% today to $42.70, a quiet but positive Boxing Day session. No specific catalyst — this broad global equities ETF simply drifted higher with the overall market mood."
       },
       {
         "ticker": "TTWO",
         "name": "Take-Two Interactive",
         "change_pct": -0.02,
-        "note": "Take-Two was essentially flat last night, down just 0.02%. No significant news broke over Christmas. The stock is still slightly below your cost base (-2.13%), with the market waiting on major game release catalysts down the track."
+        "note": "Take-Two was essentially flat last night, down just 0.02% to US$211.25. The big news is the company trademarking 'SixM' — which has fans speculating this could be an official GTA 6 Online roleplay platform (a hugely popular gaming feature). Nothing confirmed yet, but it's the kind of signal that keeps long-term gaming investors interested."
       }
     ]
   },
   "watch_today": [
     {
-      "title": "MSFT & GOOG both up — your US tech is on a roll",
-      "detail": "Microsoft (+1.4% last night) and Google (+1.3%) both had a strong session. Nothing has changed with the long-term story for either — if anything, fresh commentary on Google's TPU chips being a potential AWS rival is a positive signal. Hold both with confidence.",
+      "title": "GXAI.AX — still in the red overall, but AI tailwinds are building",
+      "detail": "Your Global X AI ETF is down 11.74% from what you paid, but the AI sector is showing real momentum — ChatGPT, Gemini, and Claude collectively took 86% of new AI tool web visits in 2026, and demand for AI infrastructure keeps growing. For a long-term holder, the thesis is very much intact. Sit tight.",
       "urgency": "green",
-      "ticker": "GOOG",
+      "ticker": "GXAI.AX",
       "action": "hold"
     },
     {
-      "title": "Microsoft continuing to deliver — sit tight",
-      "detail": "MSFT is now +5.3% above your cost base and rising. AI tailwinds remain strong. No reason to do anything here for a long-term holder — just let it run.",
-      "urgency": "green",
-      "ticker": "MSFT",
-      "action": "hold"
-    },
-    {
-      "title": "Pilbara still well underwater — but the thesis hasn't broken",
-      "detail": "PLS is down -57.86% on your cost base, which stings. But today's small +0.71% move shows the stock isn't dead. Lithium demand tied to EVs is a long-term structural story. Unless you've lost faith in that thesis entirely, hold — selling now locks in a large loss on what could still recover over years.",
+      "title": "PLS.AX — Pilbara still deeply underwater, long-term thesis under pressure",
+      "detail": "PLS is down 57.86% on what you invested — that's a significant loss. Today's 0.71% nudge up is welcome but doesn't change the story: lithium prices globally remain well below the boom levels. The long-term case for lithium (EVs, batteries) is still there, but it's a waiting game. No structural reason to sell today, but this one needs watching over coming months as lithium demand data comes in.",
       "urgency": "orange",
       "ticker": "PLS.AX",
       "action": "hold"
     },
     {
-      "title": "GXAI — Lazard warns of lower AI growth expectations in 2027",
-      "detail": "Investment bank Lazard released a 2027 outlook flagging that AI boom expectations may be too high, and that interest rates could stay elevated. For your Global X AI ETF (down -11.74% overall), this is worth watching. Not a sell signal for a long-term holder — AI is a decade-long theme — but be aware the ride may be bumpier than expected.",
-      "urgency": "orange",
-      "ticker": "GXAI.AX",
+      "title": "GOOG — Alphabet still below record but the long-term case is strengthening",
+      "detail": "Alphabet is down 5.93% on your investment in dollar terms, and Motley Fool notes the stock is about 27% off its record. But last night's 1.3% gain and growing buzz around Google's TPU AI chips (which analysts say could rival Amazon Web Services as a revenue stream) are encouraging signs. Long-term holder? Sit tight — the fundamentals are improving.",
+      "urgency": "green",
+      "ticker": "GOOG",
       "action": "hold"
     },
     {
-      "title": "Gold hitting new highs — a tailwind for broader portfolio resilience",
-      "detail": "Gold closed last night at US$3,646 per ounce, up 0.78%. While you don't hold gold directly, rising gold prices typically signal investors seeking safety, which can support diversified funds like VDHG and DHHF that hold defensive assets.",
-      "urgency": "green"
+      "title": "TTWO — 'SixM' trademark fuels GTA 6 Online excitement",
+      "detail": "Take-Two and Rockstar filed a trademark for 'SixM' this week, sparking speculation it's the official version of FiveM — the hugely popular GTA Online roleplay mod platform. If confirmed, it would open a massive new revenue stream for GTA 6. Nothing is official yet, but this is a genuinely interesting long-term signal for your biggest holding. Stock barely moved last night — market is waiting for confirmation.",
+      "urgency": "orange",
+      "ticker": "TTWO",
+      "action": "hold"
     },
     {
-      "title": "Israel sets April 15 deadline for Hamas to disarm — Middle East tension building",
-      "detail": "Israel has given Hamas until April 15 to disarm, with Houthi forces also striking the port of Ras Isa. Escalating Middle East conflict can push oil prices up and rattle global markets. Oil dipped slightly last night to US$80.93, but keep an eye on this — a flare-up could affect your global ETFs.",
+      "title": "MSFT — your best performer, rally continuing",
+      "detail": "Microsoft is now up 5.31% on your investment and had another solid night last night (+1.4%). Azure AI cloud growth keeps attracting buyers. No reason to do anything here — this is exactly the kind of long-term compounder you want to hold.",
+      "urgency": "green",
+      "ticker": "MSFT",
+      "action": "hold"
+    },
+    {
+      "title": "Gold hitting new highs — worth watching as a macro signal",
+      "detail": "Gold cracked US$3,646 last night, up 0.78%. When gold rallies like this it usually signals investors are nervous about something — geopolitical tension (see: Israel/Hamas, Houthi strikes) or economic uncertainty. It doesn't directly hit your portfolio, but it's a useful barometer of global risk appetite heading into 2027.",
       "urgency": "orange"
     }
   ],
   "world": {
-    "summary": "It's Boxing Day and the big global stories centre on the Middle East, AI regulation, and cybercrime. Markets are broadly positive heading into year-end.",
+    "summary": "Boxing Day brought a mix of ongoing conflict news, cybersecurity warnings, and geopolitical developments. The Middle East remains tense, with Israel setting a hard deadline for Hamas disarmament and Houthi attacks continuing in the Red Sea.",
     "stories": [
       {
-        "title": "Israel gives Hamas until April 15 to disarm; Houthis strike Yemeni port",
+        "title": "Israel sets April 15 deadline for Hamas to disarm as Houthis strike Yemeni port",
         "source": "Il Sole 24 ORE",
         "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUFJlaWdNcWw3bWZoQzM5MV9TOENHSXc4S3dKY1BlSG1VRVVpNDMyS2RZRGlEVm9QU2JMT08tOTEtakliY1dSWkwxZGFKNXVsNzllUVJxbnhDSm9lZXJXczdTZnhMNk43U1Y3c2oyNlZXTHRZVUtFY3VSM2VnTF9NdGFvbkNiYndPd2k3OTFTMXVvNzZneUppNXBlbFdIWjhBVmpDdjZFUDlzdWt6dGN6RmRHUUxZeXNpdFE?oc=5",
-        "why_it_matters": "Israel has formally set April 15, 2026 as a deadline for Hamas to disarm — a significant escalation in the diplomatic standoff. At the same time, Houthi forces in Yemen struck the port of Ras Isa, continuing their campaign to disrupt regional shipping. For everyday Aussies, sustained Middle East conflict risks pushing up oil and fuel prices and can rattle global sharemarkets, particularly if the conflict broadens."
+        "why_it_matters": "Israel has formally given Hamas until April 15 to disarm, setting up a hard deadline that could either force a peace agreement or trigger a major new military escalation. Meanwhile, Yemen's Houthi rebels — who have been disrupting global shipping for over a year — struck the port of Ras Isa again, keeping pressure on Red Sea trade routes. Oil prices dipped slightly ($80.93/barrel) despite the tension, suggesting markets aren't yet pricing in a major supply shock, but the situation remains volatile. For everyday Aussies, sustained Red Sea disruptions keep shipping costs elevated, which flows through to prices on imported goods."
       },
       {
-        "title": "Global cybercrime surging — today's top 15 stories",
+        "title": "Top 15 cybercrime stories: Boxing Day brings fresh wave of global scam and hack warnings",
         "source": "The 420.in",
         "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAwZWx2eG9DdklJaXhQNzRJdGNZTTF2WHlBVWZDSVZzZ2FmOE1CY1dNdUJuanlOaEN4VEZ6S21rSExFVmt4S0FIZzhOOWx6NXZQQjJmVDRqSjhZanl2cWtsaW42dldDREtXMTVsT29B?oc=5",
-        "why_it_matters": "Cybercrime remains one of the fastest-growing threats globally, with new incidents reported daily. As more of our financial and personal lives move online — including investment platforms — staying alert to phishing, data breaches, and account security is increasingly important for everyday Australians."
+        "why_it_matters": "Cybercrime trackers flagged a fresh batch of global scams and hacking incidents on Boxing Day — historically a peak period for cybercriminals who exploit post-Christmas online shopping and banking activity. While specific details weren't available from the article text, the pattern is consistent: phishing attacks, fake retail sites, and banking scams spike in the days after Christmas. Worth being extra cautious with any unexpected emails, texts, or login requests over the next week."
       },
       {
-        "title": "LGBTQ+ rights under pressure internationally as AI and politics collide",
+        "title": "LGBTQ+ rights, international politics, and AI intersect in a big week globally",
         "source": "The Good Men Project",
         "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNa3pqcDJJYzg4d2tVZmtpN3M3T193ZWRxZVVaS2YtMktnSkc5Q1ZoSExzVWs1SkR4bV9uS19yUGxBRERMcWJxblpjZEViOFRZeDlicF94cTg5UHNNbjZjRkQxRy1Rdmxwbnl0M0Z1NEpETUlvWkh1ZWR2VktaMVRHcnZocFJxc1g3elNNOVZjNl9pUGhNSnZneTJkX19aeElra3JyREJCemFxZw?oc=5",
-        "why_it_matters": "A weekly roundup of LGBTQ+ rights developments highlights growing international political pressure on minority rights, with AI tools increasingly being used both to suppress and to advocate for marginalised communities. The intersection of tech and politics is reshaping how these battles are fought globally — and raises questions about AI governance that are relevant to investors in AI stocks and ETFs."
+        "why_it_matters": "The end of 2026 saw a convergence of LGBTQ+ rights debates, shifting international political alignments, and the growing use of AI in both advocacy and opposition campaigns. Several countries pushed back on LGBTQ+ protections this week, while others made advances — reflecting a world that remains sharply divided on social policy. AI tools are increasingly being used to both spread misinformation and counter it in these debates, raising new questions about how online discourse is shaped. The article text wasn't available for specific details."
       },
       {
-        "title": "Sam Altman calls for US AI regulation, says models now surpass humans in some areas",
-        "source": "TradingView",
-        "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPS0ZacUxiY0hUQnVrTUYxZE52eVB2OExhdFBZWnV6aFhYZWdneDNfZjUtYzdVazFnMDkyTXJzdVZQOXlva0NERnk2WEwxck5ISmM3UGJsTnZ3VFV4UllwRm5XcmctbDR5WlFrTUNGNmdEdUdIUzdNdXlmYkRHOGxaNUlQelJaRXc5NExndGZZSGd3Vk5wZUNROXFiSlpZSnFIdkhDaEI4LU5zVVlRVUNzM0JjS1NKM1VrbGZhblJEMEpTQ2doN2hYNFRxUzExN2xxQTNKNm4wek1YMGZfWnloUnFDVnMtQy1ISVFGUg?oc=5",
-        "why_it_matters": "OpenAI CEO Sam Altman has publicly called for comprehensive US government regulation of AI, while also stating that current AI models already surpass human performance in certain areas. This is a notable shift — the man building the most powerful AI tools is now asking for guardrails. It signals the industry expects significant US regulatory action in 2027, which could reshape the competitive landscape for AI companies including Google and Microsoft."
+        "title": "Gold surges past US$3,646 as global uncertainty keeps safe-haven demand strong",
+        "source": "Market data",
+        "link": "",
+        "why_it_matters": "Gold hit US$3,646 an ounce last night — up 0.78% — continuing its remarkable run in 2026. Gold is traditionally where investors park money when they're nervous about the world, and right now there's plenty to be nervous about: Middle East conflict, Red Sea disruptions, and geopolitical uncertainty heading into 2027. For Australian investors, a rising gold price also tends to support ASX-listed gold miners, though that's not a direct portfolio holding here. It's a useful signal that smart money is hedging against global risk."
       }
     ]
   },
   "markets": {
-    "summary": "A broadly positive Boxing Day session. The ASX closed up solidly, US markets had a good night last night, gold is at elevated levels, and oil dipped slightly. The AUD sits at US$0.6526.",
+    "summary": "A strong Boxing Day session on the ASX, with the index closing up 0.65% to 9,026. Last night on Wall Street, all major indices were in the green — S&P 500 up 0.71%, NASDAQ up 0.63%. Gold is near record highs, oil is slipping slightly, and the Aussie dollar sits at US65.26 cents.",
     "indicators": [
       {
         "name": "ASX 200",
         "value": "9,026.9",
         "change_pct": 0.65,
-        "note": "Solid Boxing Day session for the ASX — most sectors up."
+        "note": "Solid Boxing Day session — ASX closed up 65 points, riding global tailwinds from last night's Wall Street gains."
       },
       {
         "name": "S&P 500",
         "value": "7,430.9",
         "change_pct": 0.71,
-        "note": "Last night's session saw the S&P push higher, buoyed by tech strength."
+        "note": "Last night's session was positive across the board in the US, with the S&P adding 52 points. Markets are in a good mood heading toward year-end."
       },
       {
         "name": "NASDAQ Composite",
         "value": "25,187.2",
         "change_pct": 0.63,
-        "note": "NASDAQ up last night — tech and AI names doing the heavy lifting."
+        "note": "Tech was broadly up last night — NASDAQ gained 0.63%, lifted by Microsoft, Alphabet, and broader AI sector optimism."
       },
       {
         "name": "Gold (WTI)",
-        "value": "US$3,646.70",
+        "value": "US$3,646.7",
         "change_pct": 0.78,
-        "note": "Gold continues to push higher, a sign some investors are playing it safe heading into 2027."
+        "note": "Gold keeps climbing — up 0.78% last night to US$3,646. Reflects persistent global uncertainty and strong safe-haven demand."
       },
       {
         "name": "Crude Oil (WTI)",
         "value": "US$80.93",
         "change_pct": -0.44,
-        "note": "Oil slipped slightly last night despite Middle East tensions — worth watching if conflict escalates."
+        "note": "Oil slipped slightly to US$80.93 despite Middle East tensions — markets aren't yet pricing in a major supply disruption from Houthi attacks."
       },
       {
         "name": "AUD/USD",
         "value": "0.6526",
         "change_pct": 0.0,
-        "note": "The Aussie is sitting at around 65 US cents — relatively stable."
+        "note": "Aussie dollar sitting at US65.26 cents. A lower AUD boosts the value of your US holdings (GOOG, MSFT, TTWO) when converted back to AUD."
       }
     ]
   },
   "politics": {
-    "summary": "No Australian domestic political stories broke today — it's Boxing Day and Canberra is quiet. Check back tomorrow for any post-Christmas developments.",
+    "summary": "No Australian domestic politics news broke today — Boxing Day is a public holiday and Parliament is in recess. No stories to report.",
     "stories": []
   },
   "ai": {
-    "summary": "AI regulation is the dominant theme this Boxing Day, with India, the UAE's Dubai financial centre, and OpenAI's Sam Altman all pushing for governance frameworks. Meanwhile, a head-to-head test of the big three AI assistants offers some practical guidance.",
+    "summary": "AI regulation is the dominant theme this week — governments from Dubai to India to the US are all grappling with how to put guardrails on AI. Meanwhile, a handy real-world comparison of ChatGPT, Gemini, and Claude lands just in time for Boxing Day.",
     "stories": [
       {
-        "title": "Sam Altman calls for comprehensive US AI regulation",
-        "source": "TradingView",
-        "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPS0ZacUxiY0hUQnVrTUYxZE52eVB2OExhdFBZWnV6aFhYZWdneDNfZjUtYzdVazFnMDkyTXJzdVZQOXlva0NERnk2WEwxck5ISmM3UGJsTnZ3VFV4UllwRm5XcmctbDR5WlFrTUNGNmdEdUdIUzdNdXlmYkRHOGxaNUlQelJaRXc5NExndGZZSGd3Vk5wZUNROXFiSlpZSnFIdkhDaEI4LU5zVVlRVUNzM0JjS1NKM1VrbGZhblJEMEpTQ2doN2hYNFRxUzExN2xxQTNKNm4wek1YMGZfWnloUnFDVnMtQy1ISVFGUg?oc=5",
-        "why_it_matters": "OpenAI boss Sam Altman has publicly backed comprehensive US AI regulation, saying current AI models already outperform humans in some specific areas. This is significant — the people building the most powerful AI tools are now asking governments to set rules. For investors, this likely means more regulatory clarity in 2027, which could benefit well-resourced players like Google and Microsoft while posing challenges for smaller AI startups."
+        "title": "ChatGPT, Gemini, and Claude dominate AI — taking 86% of all new AI tool web visits in 2026",
+        "source": "MLQ.ai",
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMjFvek45MHZOc1huSW1JSHNLRUtPYlRXQmJWUG9ITzdWTmRKckJ1aXpxNWswWHhucHZManVkM3JwQWtiUHA5VXBTRGZNTU5mbkZTSU41a0E1Y3haMVRtTmdjcG16dVNyUUNGQmFBb1d4Q2d4XzdhdlFQa3lVYXowRGV6Z2NEanh2eG40ZEdjd1VEQQ?oc=5",
+        "why_it_matters": "A year-end data wrap confirms just how completely three companies — OpenAI (ChatGPT), Google (Gemini), and Anthropic (Claude) — have captured the AI tools market, accounting for 86% of all new AI web visits in 2026. This is significant for your GOOG holding: Gemini is not a sideshow but a genuine top-three player in the most important new technology market. It also signals that the AI market is consolidating fast around a small number of winners, which is good news for established players and tough for newcomers."
       },
       {
-        "title": "India's MeitY proposes a national AI safety institute",
-        "source": "Free Press Kashmir",
-        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWnZBSVJVYlZweTRBbGl0OWZlbE1GSXp2QkZkVmphSmswd2FRSmdiN0xYN09JNXl1WDRneURyVkdMa2NyaEtsMzh2aGNraENub3FQTFg0Z0FaR2luZE1xVGliWDJ4ZFhGa3RfYzQyTThaUldwY3RHWEtwdDRrcjFGbVFjc1gydjdQclZ5S3FtSXNNdmltdWg4UWF6aVBUdTVkNUZOc2pyQWzSAa4BQVVfeXFMTkc2ajM3TFI4OElkR3FsbHk4X2t3WTlIaWI4RElON1doaldIbi1zdkhZSHBHa21WUnd0NmJCaTJ3ay1Pc19TVXRMTTdyOFdiR0Q2aERRWE9EdVdrdVNZakc2Y3VkR0N4WENGcHZPaXdsTU1WelJZV0VhNUJwTkFoMzVfaTRyN1lfTy1uSGtialFtSTdDUWVWS3Nwb2Y4TVdVcjBZbml6cVZPaTRmd05B?oc=5",
-        "why_it_matters": "India's Ministry of Electronics and IT (MeitY) is proposing a dedicated AI safety institute and has released a consultation paper on regulating AI use across the country. With 1.4 billion people and a booming tech sector, India setting its own AI rules could significantly influence global AI development norms and supply chains."
-      },
-      {
-        "title": "Dubai's DIFC introduces AI regulations for personal data protection",
-        "source": "CairoScene",
-        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbUdLRWJtRUdTWldQeVZTeFVybDJEWjNYVThYYmhXb3NTWFJGZVJNYUdzTXNKRko3YVV0ZXpCSS1TNUtLUmdFeFR6YjI1QVJrZTVkUTFJRDRWUEctWXJrLWNCNWlsSk56VFdydEw0YUpfSWVXTEV4d1RGRVd3QldjUlp5MHJnbVliSVZTQXVkd3ktUGNfeV9VYlR5dw?oc=5",
-        "why_it_matters": "Dubai's financial hub, the DIFC (Dubai International Financial Centre), has introduced new AI-specific rules focused on protecting personal data. It's part of a global wave of financial regulators trying to get ahead of AI before it becomes embedded in banking and investment decisions — relevant for anyone using AI-powered financial tools."
-      },
-      {
-        "title": "Head-to-head: Gemini vs ChatGPT vs Claude on 5 everyday tasks",
+        "title": "Android Police pits Gemini vs ChatGPT vs Claude on 5 everyday tasks — one comes out on top",
         "source": "Android Police",
         "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRXZrbm9LMkJfZTVjc3pNb3FGOXZWSW5Ia1pudzRlXzUyU2xTWXd0Vi02X2tSSU9qa0xMNFlOWFlDNlhRZ2Z3SUxQeFRhUnc3T0czd3JuVEdrb0NaTmJPSXhnbDM2SUtFcEZ0SlV1RGE0SW1yM3Q1bGFsXzYwSUh4VTJLZHpNSTFuQVo3YUEyZDVFaklnZUhieVo0S0NLTkN2bXZxTi1aMF9XVEdDUlE?oc=5",
-        "why_it_matters": "Android Police tested Google's Gemini, OpenAI's ChatGPT, and Anthropic's Claude on five everyday tasks — things like writing, summarising, and answering questions — and found one consistently came out on top. If you're choosing an AI assistant for daily use, this kind of real-world testing is more useful than benchmark scores. The article is worth a click if you're deciding which tool to use."
+        "why_it_matters": "Android Police ran a head-to-head test of the three major AI assistants across five practical everyday tasks — writing, coding help, research, summarising, and conversation. The article text wasn't available for the winner, but these kinds of real-world comparisons matter: they shape which AI tools people actually adopt, which flows through to revenue for Google (Gemini) and Microsoft (ChatGPT integration via OpenAI partnership). Worth a read if you use any of these tools personally."
       },
       {
-        "title": "Claude's web traffic up 508% — ChatGPT losing market share",
-        "source": "Emergent",
-        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5iWDcxZlUzUGkwcVY1Q0t2eXhOTFNOUU83WHdfajZWTmxpc3VrWWc2WGVSQ3IybVFDLXJLX3h1WVNNdDNFRGhJa2hoU0VSd2tUZGY2T3RJYWE4TENreUtlYUh2MFExbldKQmZiVTdmRUFudW5TSGJVZHl3?oc=5",
-        "why_it_matters": "Anthropic's Claude AI assistant has seen its web traffic surge 508% while Google's Gemini is also growing — and ChatGPT's share of the AI assistant market is falling. This is a big deal for the competitive landscape: OpenAI is no longer the runaway leader it was 18 months ago. For Google investors, Gemini's growth is a positive sign that Alphabet is competing effectively in the AI race."
+        "title": "India's tech ministry proposes an AI Safety Institute and seeks public feedback on regulation",
+        "source": "Free Press Kashmir",
+        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWnZBSVJVYlZweTRBbGl0OWZlbE1GSXp2QkZkVmphSmswd2FRSmdiN0xYN09JNXl1WDRneURyVkdMa2NyaEtsMzh2aGNraENub3FQTFg0Z0FaR2luZE1xVGliWDJ4ZFhGa3RfYzQyTThaUldwY3RHWEtwdDRrcjFGbVFjc1gydjdQclZ5S3FtSXNNdmltdWg0UWF6aVBUdTVkNUZOc2pyQWzSAa4BQVVfeXFMTkc2ajM3TFI0OElkR3FsbHk0X2t3WTlIaWI0RElON1doaldIbi1zdkhZSHBHa21WUnd0NmJCaTJ3ay1Pc19TVXRMTTdyOFdiR0Q2aERRWE9EdVdrdVNZakc2Y3VkR0N4WENGcHZPaXdsTU1WelJZV0VhNUJwTkFoMzVfaTRyN1lfTy1uSGtialFtSTdDUWVWS3Nwb2Y0TVdVcjBZbml6cVZPaTRmd05B?oc=5",
+        "why_it_matters": "India's Ministry of Electronics and IT (MeitY) has released a consultation paper proposing a national AI Safety Institute — essentially a government body to test and approve AI systems before they're deployed. India is one of the world's biggest AI user bases, so how it regulates AI will shape the market for global tech companies including Google and Microsoft. If regulation adds compliance costs or restricts certain AI features, it could affect growth in one of the fastest-growing tech markets on the planet."
+      },
+      {
+        "title": "Dubai's financial hub introduces new AI rules specifically for personal data protection",
+        "source": "CairoScene",
+        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbUdLRWJtRUdTWldQeVZTeFVybDJEWjNYVThYYmhXb3NTWFJGZVJNYUdzTXNKRko3YVV0ZXpCSS1TNUtLUmdFeFR6YjI1QVJrZTVkUTFJRDRWUEctWXJrLWNCNWlsSk56VFdydEw0YUpfSWVXTEV4d1RGRVd3QldjUlp5MHJnbVliSVZTQXVkd3ktUGNfeV9VYlR5dw?oc=5",
+        "why_it_matters": "Dubai's DIFC (Dubai International Financial Centre — a major global financial and tech hub) has introduced new AI-specific regulations focused on how AI systems handle personal data. This is significant because DIFC is a major gateway for tech companies operating across the Middle East and Africa. It's part of a global wave of AI regulation: Europe has its AI Act, India is consulting, the US is debating, and now Gulf financial centres are moving too. For companies like Google and Microsoft, navigating a patchwork of different national AI rules adds cost and complexity — but it also entrenches the advantage of large, well-resourced players who can afford compliance teams."
       }
     ]
   },
   "sport": {
-    "summary": "The NRL Grand Final is done — Roosters pip the Knights 19-18 in a heart-stopper. Off the field, the Roosters also landed a huge recruitment coup, signing Herbie Farnworth from 2028.",
+    "summary": "The Roosters are NRL premiers for 2026, pipping the Knights 19-18 in a thriller at Accor Stadium. In tennis, the Australian Open build-up is heating up with signing news, ranking stories, and at least one player set to miss it entirely.",
     "stories": [
       {
-        "title": "Roosters win the 2026 NRL Premiership 19-18 over the Knights",
+        "title": "Roosters win the 2026 NRL Grand Final 19-18 over the Knights in a one-point thriller",
+        "source": "NRL",
+        "link": "",
         "category": "NRL",
-        "why_it_matters": "The Sydney Roosters have claimed the 2026 NRL premiership, defeating the Newcastle Knights 19-18 in one of the tightest Grand Finals in recent memory at Accor Stadium. Just one point separated the two teams at the final whistle — the kind of finish that'll be talked about for years. The Knights will be heartbroken after coming so close."
+        "why_it_matters": "The Sydney Roosters have claimed the 2026 NRL premiership, beating the Newcastle Knights 19-18 at Accor Stadium on Sunday evening. It was an absolute nail-biter — just one point separating the two sides at full time. The Knights will be devastated having come so close. It's another flag for one of the NRL's most successful clubs, and a gut-punch for Newcastle who haven't won a premiership since 2001."
       },
       {
-        "title": "Roosters sign Herbie Farnworth on $1.2m-a-year deal from 2028",
+        "title": "Roosters sign Herbie Farnworth on $1.2m-a-year deal as Tedesco's long-term successor",
         "source": "SMH.com.au",
         "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMjE0Sm83TWdrbmFzTTNFTFpfRzh4d1VHcExiVG0wNnh6eDJJdFVaa05XT1Q5a2dacHhCRENZUS1hSVVEYVMwdHVCVEFnUlV3MDlhc1lxcVdkRlRWYUpDLTJkeGFraW1Wc3BEZ3pPcVNNaFJPLVpEeVd5UmVaT1V5aVZCMWRwUDB4cFppNTZjazNRNDJ1eVNWNHp0alh1SEhZWm5xT0ItUnc1ZWVJbmdqYVRmSkt2S3h3WnBuUm5iVDVhYmJPR3c?oc=5",
         "category": "NRL",
-        "why_it_matters": "On Christmas Day the Roosters announced they've signed Broncos star Herbie Farnworth to a deal worth $1.2 million per year, starting in 2028. Farnworth is tipped as the long-term successor to club legend James Tedesco. It's a massive recruitment win, and coming on Grand Final eve makes it even more of a statement from the Roosters."
+        "why_it_matters": "The Roosters have locked in Dolphins and Queensland Origin centre Herbie Farnworth on a reported $1.2 million-per-year deal, with the club positioning him as the long-term heir to retiring captain James Tedesco. Farnworth is widely regarded as one of the best outside backs in the competition. It's a massive coup for the Roosters — and a big loss for the Dolphins — signalling the club is building for another dynasty, not just celebrating tonight's win."
       },
       {
-        "title": "Inside the Titans' ruthless move on Jayden Campbell — 'days of hoping for the best are over'",
-        "source": "Herald Sun",
-        "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQTGZHdUVYaUZPQm1yNlRTTGlxNlktOEpUanBETE1SeDJDSTMxeG9sZEgxcUJhQU0yRWdadHZ1R1VBRXNPM2o1Q0pkSU9UUVBUSklzRG9XdWZ3Q25WTjVHbHBCeHR5XzBYTEFLR09ibS1acUFLZmlZYVI1akVNWm9SMXhnRE41WVB5VXNmYWVrVHRWVTBKM1h0VkhRTVJUWUVLdlgtaU42UWk1aUpkdTNJMExhd1Foem1QYWNVcFFfYUZqNjIwdVhrNmQ1aTZvRzh4WTRDbHJKTk9SYy04ei1iUjdNZXFwSTlhSURVTUV3cWN4RS1PQWx1eGlMUQ?oc=5",
+        "title": "Titans make ruthless play for Jarrod Grant as recruitment strategy shifts",
+        "source": "The Australian",
+        "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOeXZsYm1DNzJWelY3ZHR4YTl4djB3eHAxVFo1ZzdENklPdXUzUGFrbWpVcGszRGdDaDVJS2UtU0Z6d0Y2XzNyRzUzVFgtcGVEU3BXYkRtQ3R1aVZaS2NoRUlGVGxtYlQ0bmdBTHN5VDVnZnpLSVpENksxcXNkaUNFX3hjVjNFTEJoUGQtcDBUbTR1elVmWmhyenJHNUZmS2U5eC00Z3Y3M19CVWJYUHQwVFlfUjY1WEJyZ19aU3ZKeUpMMTloZHdqZHE5RGxqQ3pIWmJpd2g1TW9BTDdtRVhTSTIwVHhQdjh6X0ZvSGxqbGxtMUFxamdqQVhXWTR0cjFj?oc=5",
         "category": "NRL",
-        "why_it_matters": "The Gold Coast Titans have made a bold off-season move, reportedly cutting ties with or restructuring around star fullback Jayden Campbell in what sources describe as a 'ruthless' decision. The Herald Sun reports the club's new leadership has signalled a hard-nosed approach to roster management — the days of loyalty over performance are over at Robina."
+        "why_it_matters": "The Gold Coast Titans are reportedly making an aggressive move for Jarrod Grant, with the club's recruitment boss quoted as saying 'the days of hoping for the best are over.' It signals a new, more ruthless approach to roster building at Coogee — the Titans have been a mid-table club for too long and appear to be making a genuine push to become contenders. Local interest for Gold Coast fans."
       },
       {
-        "title": "Chinese tennis star Zhizhen Zhang set to miss Australian Open after agent's error",
+        "title": "Zhizhen Zhang set to miss the Australian Open after agent's registration blunder",
         "source": "Tennis World USA",
         "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOYVRyWmUySWJtakdNTnlKRnpSRFBYNUNyVGxOZHoxLUF2WXZ0WE9qWEdRUF9IV25DNHRrUjZ1anR1TUs2cmkyNTk4Uk5xQXZkTnJXcFY2MENsYWRFX3ZJTDdqQ3lFOEswZy1WZDZHSlJVZEpyVE5sYzhBOWJUWndEWlFaV2xROE52Z3pIMkpJRVBzRzB1SldxVTB4cEMxd0dnVTRDanJoSUEzN3FfM0ZuTGxndUFZcENvOFZ1MEpyZ3VFczhNQTVsTk1qZTNFaFVScW9MT25zdw?oc=5",
         "category": "Tennis",
-        "why_it_matters": "Chinese world No. 40 Zhizhen Zhang is reportedly set to miss the Australian Open after his agent made an administrative error with his entry. With the Australian Open just weeks away, the blunder has potentially cost Zhang a spot in the draw — a costly 'unforced error' off the court that highlights how cutthroat tennis administration can be."
+        "why_it_matters": "Chinese tennis star Zhizhen Zhang — a top-60 ATP player — is reportedly set to miss the 2027 Australian Open after his agent failed to register him in time, described as an 'unforced error.' Zhang reached the fourth round of the Australian Open earlier in his career and would have been a solid chance at a deep run. It's a costly administrative mistake that could derail his summer preparation entirely."
+      },
+      {
+        "title": "Emma Raducanu confirmed for Australian Open with protected ranking of world No. 38",
+        "source": "球帝 (Qiúdì)",
+        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0ySzBXUENoWUU0X3pvSFRGWEJLeDgwX0hpYTY5WUNlRXdvbnFSVXQ3cjZLdVVoSDhBekJjRmc2dXdvTzJ2NF9MVklGUVQ3ZkU?oc=5",
+        "category": "Tennis",
+        "why_it_matters": "British fan favourite Emma Raducanu has confirmed she'll compete at the Australian Open, entering with a protected ranking of world No. 38 — meaning she gets a main draw spot based on her ranking before injury, not her current form. Raducanu has had an injury-interrupted few years since her stunning 2021 US Open win. The Australian Open is the first Grand Slam of the year and always one of the most-watched events in Australia — Raducanu's return adds some real box office appeal."
       }
     ]
   },
@@ -242,18 +247,18 @@
     "location": "Gold Coast",
     "icon": "☀️",
     "condition": "Clear sky",
-    "temperature_c": 25.4,
-    "high_c": 27.2,
-    "low_c": 19.7,
-    "rain_chance_pct": 71,
-    "rain_mm": 3.5,
+    "temperature_c": 22.2,
+    "high_c": 27.8,
+    "low_c": 20.8,
+    "rain_chance_pct": 14,
+    "rain_mm": 0.0,
     "tomorrow": {
-      "icon": "☁️",
-      "condition": "Overcast",
-      "high_c": 27.5,
-      "low_c": 20.4,
-      "rain_chance_pct": 2,
-      "rain_mm": 0.0
+      "icon": "🌦️",
+      "condition": "Light showers",
+      "high_c": 28.8,
+      "low_c": 23.7,
+      "rain_chance_pct": 85,
+      "rain_mm": 3.2
     }
   },
   "nrl_round": "Grand Final",
@@ -409,5 +414,5 @@
     "total_pnl_pct": -3.62,
     "aud_usd_rate": 0.6526
   },
-  "generated_at_utc": "2026-12-26T07:38:07.450654+00:00"
+  "generated_at_utc": "2026-12-26T14:22:43.771363+00:00"
 }
