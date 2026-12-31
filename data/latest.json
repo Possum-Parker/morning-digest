@@ -1,279 +1,391 @@
 {
-  "headline": "Markets end 2026 on a soft note as Iran tensions and year-end profit-taking weigh on US and ASX, with the Roosters edging the Knights 19-18 in a Grand Final thriller.",
+  "headline": "Markets end 2026 in the red as Iran tensions flare and tech stocks slide — but your long-term holdings remain intact heading into 2027.",
   "portfolio": {
     "movers": [
       {
-        "ticker": "TTWO",
-        "name": "Take-Two Interactive",
-        "change_pct": -1.46,
-        "note": "Take-Two slipped last night, weighed down by ongoing GTA 6 legal noise — an actor named Boobie Ike has sued Rockstar alleging his likeness was used without permission, and Rockstar has now formally responded to the lawsuit. This is relatively minor legal noise for a company of this size, and the GTA 6 PC demo dropping has actually been getting attention. The long-term story — GTA 6 as a blockbuster franchise — remains intact."
-      },
-      {
-        "ticker": "GOOG",
-        "name": "Alphabet (Google)",
-        "change_pct": -1.19,
-        "note": "Google slipped about 1.2% last night in a broad year-end tech selloff. No company-specific bad news — this looks like general profit-taking as the year winds down. The AI competition narrative continues with Anthropic, OpenAI and Google models dominating the AI speed-intelligence frontier rankings, which is actually a positive signal for Google's positioning."
+        "ticker": "MSFT",
+        "name": "Microsoft",
+        "change_pct": -1.12,
+        "note": "Microsoft slipped last night as investors grow cautious ahead of its January 27 earnings report. There's uncertainty around whether its heavy AI spending is actually translating into revenue growth — the market is in a 'show me the money' mood heading into results season."
       },
       {
         "ticker": "VTS.AX",
         "name": "Vanguard US Total Market ETF",
         "change_pct": -0.98,
-        "note": "VTS closed down about 1% today on the ASX, tracking weakness in US markets from last night's session. The S&P 500 fell 0.84% last night on year-end profit-taking and jitters around potential new US strikes on Iran. Nothing structurally wrong here — this is normal end-of-year noise for a broad US market ETF."
+        "note": "VTS tracks the entire US share market, so today's dip mirrors last night's broad US selloff (S&P 500 down 0.81%, NASDAQ down 1.02%). Year-end profit-taking and Iran tension nerves dragged Wall Street lower — nothing specific to the fund itself."
       },
       {
         "ticker": "DHHF.AX",
-        "name": "BetaShares Diversified All Growth ETF",
+        "name": "DHHF (BetaShares Diversified All Growth ETF)",
         "change_pct": -0.91,
-        "note": "DHHF dipped about 0.9% at today's close, broadly in line with the ASX 200 falling 0.9%. Global market softness from last night's US session flowed through. This diversified ETF is doing exactly what it's supposed to — holding steady through short-term wobbles."
+        "note": "DHHF holds global shares across all markets, so it followed the ASX and broader global weakness lower today. The ASX 200 fell 0.9% at today's close — DHHF moved in lockstep. No specific fund news."
       },
       {
         "ticker": "VDHG.AX",
         "name": "Vanguard Diversified High Growth ETF",
         "change_pct": -0.73,
-        "note": "VDHG eased 0.73% today, again tracking the broader market dip. With a tiny overall P&L of just -$0.52 from cost base, this holding is essentially flat overall — the dip today is just market noise heading into the new year."
+        "note": "VDHG eased today alongside the broader ASX selloff. As a diversified multi-asset fund it held up slightly better than a pure equities fund — its bond allocation provides a small buffer on down days."
       },
       {
         "ticker": "VGE.AX",
-        "name": "Vanguard FTSE Emerging Markets ETF",
+        "name": "Vanguard Emerging Markets ETF",
         "change_pct": -0.37,
-        "note": "VGE slipped a modest 0.37% today. Emerging markets continue to face headwinds from a firmer US dollar and geopolitical uncertainty around China-related trade tensions in biotech and other sectors. The AUD/USD is barely moved so currency isn't the culprit today."
+        "note": "VGE dipped modestly today. Emerging market assets are under a mild cloud as the US dollar stays firm and global risk appetite cools heading into the new year. China's ongoing economic uncertainty also weighs on the index."
+      },
+      {
+        "ticker": "GOOG",
+        "name": "Alphabet (Google)",
+        "change_pct": -0.66,
+        "note": "Google edged lower last night in a broad tech selloff. No specific bad news for Alphabet — this looks like year-end repositioning across the NASDAQ. The long-term AI and search advertising story remains solid."
       },
       {
         "ticker": "GXAI.AX",
-        "name": "Global X Artificial Intelligence ETF",
+        "name": "Global X AI ETF",
         "change_pct": -0.18,
-        "note": "GXAI barely moved today, down just 0.18%. The AI sector overall is busy — with over 70 new models released in 2026 from OpenAI, Anthropic and Google — but the ETF is in consolidation mode. The holding is down 12% overall from cost, reflecting the volatile ride AI-focused ETFs have had this year."
+        "note": "GXAI barely moved today, holding steady despite broader market weakness — a small positive sign for AI-focused stocks on the ASX. The fund tracks global AI companies, so US tech sentiment overnight is the main driver."
       },
       {
         "ticker": "PLS.AX",
         "name": "Pilbara Minerals",
         "change_pct": 0.35,
-        "note": "PLS managed a small 0.35% gain today — a rare bright spot in an otherwise soft session. However, the broader lithium story remains challenging, with reports of lithium prices crashing on supply fears. PLS is down nearly 58% from your average buy price, so today's tick up is a small positive in a tough long-term situation."
+        "note": "PLS nudged up slightly today — a rare green day for the beleaguered lithium miner. The broader lithium market remains under severe pressure with prices crashing on oversupply fears, so this small move is a blip rather than a trend change."
       },
       {
-        "ticker": "MSFT",
-        "name": "Microsoft",
-        "change_pct": 0.07,
-        "note": "Microsoft was essentially flat last night, up a tiny 0.07%. The stock is holding up well relative to peers. Watch for the January 27 earnings report — analysts note there's uncertainty around AI investment costs and whether returns are meeting expectations, which could move the stock either way."
+        "ticker": "TTWO",
+        "name": "Take-Two Interactive",
+        "change_pct": -0.1,
+        "note": "Take-Two was essentially flat last night. There's some legal noise around a lawsuit over GTA 6 character likeness (actor 'Boobie Ike' vs. Rockstar/Take-Two), but Rockstar has responded and this type of litigation is common in the gaming industry — unlikely to be a material financial threat."
       }
     ]
   },
   "watch_today": [
     {
-      "title": "PLS.AX — Lithium price rout continues, long-term pain",
-      "detail": "Pilbara Minerals is up a fraction today but remains down nearly 58% from your cost base. A new report highlights lithium prices crashing on supply fears, with the market flooded as new supply came online faster than EV demand grew. The long-term EV transition thesis is still intact, but recovery could take years. This is a 'hold and wait' situation — selling now locks in a large loss with no near-term catalyst to do so.",
-      "urgency": "orange",
-      "ticker": "PLS.AX",
-      "action": "hold"
-    },
-    {
-      "title": "TTWO — GTA 6 lawsuit noise, but long-term story unchanged",
-      "detail": "Take-Two fell 1.46% last night partly on continued GTA 6 likeness lawsuit headlines. Rockstar has now formally responded to the suit. These kinds of IP disputes are common in the gaming industry and rarely derail blockbuster releases. GTA 6 as a franchise driver is still the core long-term thesis. Nothing here warrants selling — sit tight.",
-      "urgency": "orange",
-      "ticker": "TTWO",
-      "action": "hold"
-    },
-    {
-      "title": "MSFT — Earnings report January 27 is a key watch",
-      "detail": "Microsoft reports quarterly earnings on January 27 US time. Analysts warn it could trigger a share price move either way, as the market will be scrutinising AI investment spending versus actual revenue returns. MSFT is up 4.3% from your cost base and sitting steady. No action needed now, but flag the date — it could be a buying opportunity if the stock overreacts to any short-term miss.",
+      "title": "Microsoft earnings on Jan 27 — key date for your MSFT holding",
+      "detail": "Microsoft reports earnings on January 27 US time (Jan 28 AEST). The market is watching closely to see if AI investment is actually paying off in revenue. Last night's -1.12% dip partly reflects pre-earnings nerves. As a long-term holder, don't sweat the volatility — but be aware results could move the stock sharply either way. The long-term AI infrastructure thesis remains strong.",
       "urgency": "orange",
       "ticker": "MSFT",
       "action": "hold"
     },
     {
-      "title": "GXAI.AX — AI sector consolidating, hold for the long term",
-      "detail": "Your AI ETF is down 12% from cost, which stings, but the underlying trend — AI model capabilities expanding rapidly, with Google, Anthropic and OpenAI dominating the frontier — is very much intact. 2026 saw over 70 major AI models released. This ETF captures that long-term shift. Hold and let the story play out.",
-      "urgency": "green",
+      "title": "PLS continues its painful slide — but thesis is very long-term",
+      "detail": "Pilbara Minerals is down nearly 58% from your average buy price — that stings. Lithium prices are crashing on a global supply glut, and there's no clear near-term catalyst for recovery. That said, the EV transition is a decade-long story and PLS is one of the world's top lithium producers. If you believe in that long-term thesis, sitting tight makes sense. Only add more if you're comfortable with more short-term pain.",
+      "urgency": "orange",
+      "ticker": "PLS.AX",
+      "action": "hold"
+    },
+    {
+      "title": "GXAI down 12% from your cost — AI regulation risk building",
+      "detail": "Your Global X AI ETF is sitting 12% below what you paid for it. The fund tracks global AI companies, and there's growing regulatory pressure — five US Democratic governors are now calling for state-level AI laws, and China is tightening AI legislation too. These headwinds are real but shouldn't derail the long-term AI growth story. Hold and keep watching how regulation shapes up in early 2027.",
+      "urgency": "orange",
       "ticker": "GXAI.AX",
       "action": "hold"
     },
     {
-      "title": "Iran tensions — watch for oil price spike risk",
-      "detail": "The US is reportedly weighing major new strikes against Iran, and Iranian vessels have already been seizing ships in the region. If military action escalates, oil prices could spike sharply, which flows through to inflation and can rattle markets globally. No oil data came through tonight but this is a risk worth watching into the new year.",
+      "title": "Iran-US tension spiking — watch oil and global markets",
+      "detail": "Trump is reportedly considering a new wave of strikes on Iran, and Iran is warning of a 'painful' wider Middle East war. This kind of geopolitical flare-up can spike oil prices and spook global share markets fast. You don't hold oil directly, but a big escalation would hit your US and global ETFs (VTS, VDHG, DHHF). Keep an eye on this over the next few days.",
       "urgency": "orange"
     },
     {
-      "title": "RBA rate outlook — good news for Aussie borrowers",
-      "detail": "New analysis suggests the Reserve Bank risks pushing Australia into recession if it waits too long to cut rates. Markets are now doubting further RBA rate hikes, and the AFR reports the RBA may be breaking from global peers by pivoting earlier. If the RBA cuts in early 2027, that's good for growth assets like your ETFs and potentially a boost for the Aussie dollar.",
+      "title": "TTWO GTA 6 lawsuit — noise, not a crisis",
+      "detail": "An actor is suing Rockstar/Take-Two claiming his likeness was used without permission in GTA 6. Rockstar has already responded. These kinds of suits are routine in the games industry and rarely result in material financial damage for the company. Your TTWO position barely moved last night (-0.1%). Long-term GTA 6 sales story is unchanged — hold.",
+      "urgency": "green",
+      "ticker": "TTWO",
+      "action": "hold"
+    },
+    {
+      "title": "RBA rate cut debate heating up — good news for Aussie shares",
+      "detail": "AFR is reporting that economists are warning the RBA risks pushing Australia into recession if it delays cutting interest rates. Rate cuts are good for shares generally — they reduce borrowing costs and make stocks more attractive versus savings accounts. If the RBA moves in early 2027, your ASX-exposed holdings (DHHF, VDHG) could get a tailwind.",
       "urgency": "green"
     }
   ],
   "world": {
-    "summary": "The big global story heading into New Year's Eve is rising US-Iran tensions, with reports Trump is weighing new major strikes. Meanwhile, 2026 wraps up as a year that reshaped global politics — from Washington to Beijing to Kyiv.",
+    "summary": "The big global story heading into New Year's Eve is rising US-Iran tension, with Trump reportedly mulling fresh military strikes and Iran warning of a wider regional war. Markets are also taking stock of a choppy 2026 as the world enters 2027.",
     "stories": [
       {
-        "title": "Trump reportedly weighing major new strikes against Iran",
-        "source": "The New York Times",
-        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5manBFTmdFQXo4V1h0Q3IzZF9rVmZ6TUVIZTl3MDgyV0lsWnFWS0dHRC1RVHBxT196MjVRXzc2NGR3N0pISFFKSGhfRzJoWHJKaWpfV3F5blV2X0tBTndMQ2xKa0tQS3d1THRDWnUyTVFsbmptMVNSeEt3?oc=5",
-        "why_it_matters": "The New York Times reports that Donald Trump is actively considering a new round of major military strikes against Iran as 2026 closes. This follows earlier strikes this year and comes amid reports that Iran made a critical strategic mistake that reshaped the conflict — secret plans were reportedly exposed. Iranian authorities have also seized two smuggling vessels and an oil tanker is on fire in the region. For everyday people, the concern is simple: an escalation in the Middle East could spike oil prices, rattle global markets and add to inflation pressure worldwide heading into 2027."
+        "title": "Trump mulls new strikes on Iran — Tehran warns of 'painful' wider war",
+        "source": "Reuters / CNN / NBC News",
+        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4",
+        "why_it_matters": "The Trump administration is reportedly weighing a fresh round of military strikes against Iran as tensions in the Middle East continue to escalate. Iran responded by warning that any new US attack would threaten the 'entire region' and that it is ready to return to war. Multiple outlets including Reuters, CNN and NBC confirmed the reports on New Year's Eve. For everyday Australians, a broader Middle East conflict risks spiking oil prices (hitting petrol costs) and rattling global share markets — worth watching closely as 2027 kicks off."
       },
       {
-        "title": "The UN faces an uncertain future as major powers remain deeply divided",
-        "source": "Belize News and Opinion on www.breakingbelizenews.com",
-        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPblNnZnlhbVlFWmdrSHo4WFRyYWU0dmFxN3BKYjRsTWpjZXRPWll4YjVEdVJxVHBGdF96S284QTFxYm9WR2NYVGVpX092YzAtZWRZNmszanlNM1BMalVUaG1oMlRycXVKdVFSY0Rac1pmQTc0RHhHZ1JnMUpXN2pVdlViQWdDWHJJRkh4WTVRVEdENThSS3l3YVNyRUdnaTJiMzhtamJJcjhXWVhEdjFqVVdMNXprc3pKYzllQ0lqYXp0dw?oc=5",
-        "why_it_matters": "Analysis published today highlights growing concern about the United Nations' ability to function, with the US, China and Russia increasingly at loggerheads on almost every major issue. With major powers vetoing each other's resolutions and pursuing competing agendas on Ukraine, the Middle East and Taiwan, the UN's ability to act as a global peacekeeper is at its weakest in decades. This matters because without effective multilateral cooperation, conflicts fester longer and economic disruptions — trade, sanctions, shipping — become more common."
+        "title": "World politics in review: Washington, Beijing, Tehran and Kyiv shaped 2026",
+        "source": "TodayPress.tv",
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOV2E2clRCdVVfUWg2RXY1WlItTnZzZExpVVdEM0pfUHZwYTRvMHZzX0NfemFMaW14YUVCd1hsZnZKRExNempobWZXQlFwYXh5eTZBVGU3RFgxOTFRc3dkQUoyLVNNZWwwcjFEbjRnZ3BYejByUHo5dzgzWG84M09VTTFUMmgwQ004SklHLWVkaGRSeUZ6cVVQcFI0OVNmN0MwR1pITWRn",
+        "why_it_matters": "As 2026 wraps up, analysts are reflecting on a year defined by US-China trade friction, the ongoing Russia-Ukraine war, Iran nuclear tensions, and shifting alliances across the Middle East. These macro geopolitical currents set the stage for what investors and citizens face in 2027 — particularly around trade policy, energy security, and global economic growth."
       },
       {
-        "title": "Europe and China's biotech partnership fracturing under geopolitical pressure",
-        "source": "Asia Times",
-        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdE1ybVR0ZUR3VlRFWXBxLWNKdlRFSUVJSURjZVhfbkxrQXpkNHV5R1hHR0MyRDZDcVROVGhCVUp3aENoQkZ4Qm4yU2txaUd0akFZUHJuR3AwWlRyUUV2ZUFLTXBoV1oySUx6UGIzQVhjWVpoZ05NUmIySm1TRkh5a3FNQlptS2ZNeU9fUVdtc2Zia19h?oc=5",
-        "why_it_matters": "The long-standing research and commercial bridge between European pharmaceutical and biotech companies and their Chinese counterparts is buckling under geopolitical strain. US pressure on allies to restrict technology and investment flows to China is forcing European firms to choose sides, disrupting drug development pipelines and supply chains. For Australian investors, this matters because it's another sign that the global economy is fragmenting into blocs — adding costs, disrupting supply chains and creating uncertainty for companies with global exposure."
+        "title": "Global economic growth outlook for 2027: what to watch",
+        "source": "kalkine.ca",
+        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOHI4a2o1ckdYZXlFcHQ4MWVqd3F6TWdRMnVQdHBmdUR4R2pSbWpWc0xXb2d6WmlieFJIR3pmSjVhdGJPM2tDYk5Mdy1lOFhXWmpWYnMxSGpIeGNQaFdMRlZHX1FoWVhEVjBRLTVYNUVvRkxkeUcxVUt4a0ZjYkV0TnhtcWFwcjRzY0RRMTVyTFZBc21yeFdPNGxFRjZMYUtUNjFlTVdvNlV2WGFobEc4MlBKOXRTYk9iN09r",
+        "why_it_matters": "Economic forecasters are flagging several key risks for 2027: persistent inflation in some regions, the pace of AI-driven productivity gains, central bank policy divergence (different countries moving rates in different directions), and geopolitical supply chain disruptions. For Australian investors, the key variables are US growth, Chinese demand (critical for our resources sector), and what the RBA does with rates."
       },
       {
-        "title": "2026 year in review: Middle East conflict, global power shifts and a world reshaped",
-        "source": "NST Online",
-        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNeEsxdWFkYzRHMXRmUkNFN1VGcFdheERfSklFbGwwVHNzYndFNzJFRm5taUgtN2JnY2tiTF9mY0tKQjNKZ2hqcGs5SmNCTDlUOEd4LXdZYTNVUTNQQmFOWURhSU5LdDNMR1VKX0pHdFBjVVN5TDFFdFdRTXo2Tkk1OC1yX2dlTXZGSWNMWEZ2RHJ4YzNlUEpHZTNNVDRPSnFQTUxtVHBKOGI0eUN5RGVRaXEtbzNGWG9DcHfSAb8BQVVfeXFMT3IxOVRSTlNzYllZbWZyekRVNFV6VHZoNFRZak1YYzdGdDN2S0JxdUhWeEg1Z0FQRGE1TEo3dG5xZ2wteVdFRHlUZjVTb20yalBaclBCZzFTTUhNNy1jTUhqUzc0NDEwYk5UQ1o3Ym1JbllYakJtVHZZeVRvZGlNaXZCSV90cjF5ODVzMy1HXy1zTFhYNzl6cnVqZUYxWS1mSUJjU1RUT0Q1bjQ0MnlGT19xaXN4amUySkFTZmdldlE?oc=5",
-        "why_it_matters": "As 2026 draws to a close, analysts are reflecting on a year that saw war continue in Ukraine and the Middle East, China flex its muscles in Asia, and the US under Trump pursue an increasingly unilateral foreign policy. The world in 2027 looks more fragmented than it did 12 months ago — with trade tensions, military conflicts and political polarisation all elevated. For investors, this backdrop means more volatility is the new normal, and geographic diversification in a portfolio is more important than ever."
+        "title": "Trump signs Major Richard Star Veterans Act",
+        "source": "The Daily Scrum News",
+        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUWF1U0tUNFZ5X1FtQTVlalY4dmx4RjZNRkNzU0VObDFzMFRQd3lYMHh3VXBlTksyVnNnVWFMdnB2WEdXNzRHRGF0cVN5X0d1cEFVZzE5ZXJRTWl0S1JFMWZ1cmpLOXU0RzY0V2VKQ2ZUU3V3YTZpMkRoak5qNlZmN3g0UWJ1MFJOZ2pmblk2NGVlbFozaEk?oc=5",
+        "why_it_matters": "President Trump has signed the Major Richard Star Veterans Act into law. The legislation is designed to improve benefits and recognition for veterans — specifically those who were discharged under circumstances that previously disqualified them from receiving full military benefits. While largely a domestic US matter, it signals the administration's continued focus on veterans' affairs heading into the new year."
       }
     ]
   },
   "markets": {
-    "summary": "It was a soft close to the year across the board. The ASX 200 dropped 0.9% today, dragged down by global sentiment and year-end selling. Last night on Wall Street, the S&P 500 fell 0.84% and the NASDAQ lost 0.83% — both markets giving back some gains as traders locked in profits and Iran tensions unsettled sentiment. The Aussie dollar is barely changed at US 64.9 cents.",
+    "summary": "A rough end to 2026 for global markets. Last night the S&P 500 fell 0.81% and the NASDAQ dropped 1.02% — a broad year-end selloff driven by Iran tensions and pre-earnings caution on big tech. The ASX 200 followed suit today, closing down 0.9% to 8,994. The Aussie dollar is holding near US$0.649, essentially flat. Oil and gold data wasn't available today.",
     "indicators": [
       {
         "name": "ASX 200",
         "value": "8,994.5",
         "change_pct": -0.9,
-        "note": "Down 81 points today — year-end selling and global risk-off mood weighed on the local market."
+        "note": "ASX closed down 0.9% today — broad-based selloff mirroring Wall Street's weak finish last night."
       },
       {
         "name": "S&P 500",
-        "value": "7,331.4",
-        "change_pct": -0.84,
-        "note": "Last night's session saw the S&P drop as profit-taking and Iran war fears hit sentiment."
+        "value": "7,271.95",
+        "change_pct": -0.81,
+        "note": "Last night's session: S&P fell 0.81% on year-end repositioning and rising Middle East tension."
       },
       {
         "name": "NASDAQ Composite",
-        "value": "24,729.8",
-        "change_pct": -0.83,
-        "note": "Tech sold off mildly last night — no single catalyst, just broad year-end de-risking."
+        "value": "24,476.55",
+        "change_pct": -1.02,
+        "note": "Last night's session: NASDAQ dropped over 1% as big tech faced pre-earnings caution and AI uncertainty."
       },
       {
         "name": "AUD/USD",
-        "value": "0.6491",
-        "change_pct": -0.07,
-        "note": "The Aussie dollar barely moved — sitting just under US 65 cents. RBA rate-cut expectations are keeping it from rallying."
+        "value": "0.6489",
+        "change_pct": -0.1,
+        "note": "The Aussie dollar is barely changed — holding just under US$0.65. RBA rate cut expectations are keeping a lid on any rally."
       }
     ]
   },
   "politics": {
-    "summary": "Australian financial headlines into the new year are dominated by one theme: will the Reserve Bank cut rates soon enough to avoid a recession? Experts are split, and the debate matters for every Aussie with a mortgage or an investment portfolio.",
+    "summary": "The Reserve Bank of Australia is under growing pressure to cut interest rates, with economists warning that delays risk tipping the economy into recession. The Aussie dollar's near-term outlook is mixed as the RBA appears likely to diverge from global peers.",
     "stories": [
       {
-        "title": "Economists warn: waiting too long on rate cuts could tip Australia into recession",
+        "title": "Waiting to cut rates could push Australia into recession — AFR",
         "source": "AFR",
-        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZlFPRlBscHB0ZWd0UXRodVJoMDBDd0FyV3R2RmZPcDRKWld5dGd2OVNjc3liRzRsTm15cDAxQnBBZVdKUVJhYlR1ejk2OXBlaDNZbzRwY0twYmhQSVdXWkJtZ0llaGswc21Bd3NBYUhsM3lPQWJBNlpEdm1KZWhuV1hHendRNWozV3NXYlZMakt4SnJWSjU0VFp4MVRxb0JaR01zal8zSXVNWGp6UGc?oc=5",
-        "why_it_matters": "The AFR reports that leading economists are warning the Reserve Bank of Australia (the RBA — Australia's central bank that sets interest rates) risks triggering a recession if it holds rates too high for too long. With consumer spending under severe pressure and mortgage holders stretched thin, any delay in cutting rates from their current elevated levels could cause the economy to contract. For everyday Aussies, this debate is crucial — a recession means job losses, falling house prices and tighter credit. Markets are watching the RBA's first 2027 meeting closely."
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZlFPRlBscHB0ZWd0UXRodVJoMDBDd0FyV3R2RmZPcDRKWld5dGd2OVNjc3liRzRsTm15cDAxQnBBZVdKUVJhYlR1ejk2OXBlaDNZbzRwY0twYmhQSVdXWkJtZ0llaGswc21Bd3NBYUhsM3lPQWJBNlpEdm1KZWhuV1hHendRNWozV3NXYlZMakt4SnJWSjU0VFp4MVRxb0JaR01zal8zSXVNWGp6UGc",
+        "why_it_matters": "AFR is reporting that prominent economists are warning the Reserve Bank of Australia that it risks engineering a homemade recession if it holds rates too high for too long. With household budgets already stretched by previous rate hikes, the argument is that the RBA needs to start cutting soon. For everyday Aussies, this matters: rate cuts mean lower mortgage repayments and cheaper borrowing. For investors, rate cuts are generally positive for shares and property."
       },
       {
-        "title": "Australian dollar recovery stalls as RBA rate hike doubts grow",
+        "title": "Aussie dollar recovery stalls as RBA rate hike doubts linger",
         "source": "FXStreet",
-        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVElBbkJFV3Q2Q0ROdW1CRGxFQ0VZcXg1MUE2Ri00RFBvSmJDa1RpU0NaTmRJVFVTS0V0NXhzYWo3OVhtS3NvRkVOX3h4cnJCQWhuemVuVkNYR251T1pYNkgxZXpGcXVYV1FsMl8yRHVQRkEzQmUwQl92Yk1sUlZWOFRaM3VQMzdESGJyZ1FxS1VLNWZOOHFLZ1ltWHFYaUtxMWJIWmJQbVJ5YVBuMmhKUXBsOUtuRDV6WnRaM3NB?oc=5",
-        "why_it_matters": "The Australian dollar has stalled its recovery against the US dollar, sitting just under US 65 cents. Traders are increasingly betting the RBA won't raise rates further — in fact, cuts look more likely in early 2027. A weaker Aussie dollar makes imports more expensive (think electronics, petrol, overseas travel) but it's a mild tailwind for Australian exporters and for the unhedged value of overseas investments like VTS.AX and VDHG.AX."
+        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVElBbkJFV3Q2Q0ROdW1CRGxFQ0VZcXg1MUE2Ri00RFBvSmJDa1RpU0NaTmRJVFVTS0V0NXhzYWo3OVhtS3NvRkVOX3h4cnJCQWhuemVuVkNYR251T1pYNkgxZXpGcXVYV1FsMl8yRHVQRkEzQmUwQl92Yk1sUlZWOFRaM3VQMzdESGJyZ1FxS1VLNWZOOHFLZ1ltWHFYaUtxMWJIWmJQbVJ5YVBuMmhKUXBsOUtuRDV6WnRaM3NB",
+        "why_it_matters": "The Australian dollar has been struggling to build a recovery, sitting just under US$0.649. Currency traders are uncertain whether the RBA will raise rates further or start cutting — that uncertainty is keeping the Aussie range-bound. A weaker AUD is a mixed bag: it makes your US-denominated holdings (GOOG, MSFT, TTWO) worth more in Aussie dollar terms, but it also makes imports and overseas travel more expensive."
       },
       {
-        "title": "AFR: RBA may break from global peers with an earlier pivot",
+        "title": "Dollar to rebound even as RBA breaks with global peers — AFR",
         "source": "AFR",
-        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdGVwR3lLWWFYRGxTeWFnbE9OTzRVMjJuTVBMNG5aT0pUYlNkT2h2TjRZUmoyQTNrTDlVdGd2bjFoandaOVJ0YWRQTHBmUjdHbkNzMjZYNnc2M3M4dGZ2NXBUdWRHOVAwcEdPSlM1cnJjaU9PTlJiUnRWb1Z4UGJGT2FhcW1LMzd5a0k4MWpxdVFUREl1Xy0xbXJlVEk0ZzhfNmxJNlVBdVlpWU5EQVVfdHNYQ0t0Zw?oc=5",
-        "why_it_matters": "The AFR reports that the RBA is likely to diverge from the US Federal Reserve and other central banks, cutting rates earlier as Australia's economy shows more strain than peers. If this happens, the Australian dollar could actually rebound later in 2027 as the economy stabilises — though in the near term it may drift lower. For long-term investors, an RBA rate cut would be broadly positive for growth assets like shares and ETFs."
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdGVwR3lLWWFYRGxTeWFnbE9OTzRVMjJuTVBMNG5aT0pUYlNkT2h2TjRZUmoyQTNrTDlVdGd2bjFoandaOVJ0YWRQTHBmUjdHbkNzMjZYNnc2M3M4dGZ2NXBUdWRHOVAwcEdPSlM1cnJjaU9PTlJiUnRWb1Z4UGJGT2FhcW1LMzd5a0k4MWpxdVFUREl1Xy0xbXJlVEk0ZzhfNmxJNlVBdVlpWU5EQVVfdHNYQ0t0Zw",
+        "why_it_matters": "Despite the RBA potentially moving in a different direction to the US Federal Reserve and other central banks, AFR analysts believe the Australian dollar could still rebound in 2027. The argument is that Australia's relatively strong commodity exports and improving trade balance could support the currency even if our interest rates fall. For investors with US holdings, a stronger AUD down the track would reduce the AUD value of those positions — worth keeping in mind for the year ahead."
       }
     ]
   },
   "ai": {
-    "summary": "The AI industry is wrapping up 2026 with a bang — Google, Anthropic and OpenAI are locked in an arms race at the cutting edge, over 70 models were released this year alone, and regulators worldwide are scrambling to catch up. The big question heading into 2027: who actually governs this stuff?",
+    "summary": "AI regulation is the big theme to close out 2026 — the US and China are both moving to tighten the rules around AI, while a lively debate continues about whether frontier AI models are actually getting better or worse. Your GXAI.AX holding is worth watching in this context.",
     "stories": [
       {
-        "title": "Google, Anthropic and OpenAI dominate the AI frontier — 70+ models released in 2026",
-        "source": "Chosunbiz",
-        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9MRWZsUDB2cXljaUttbTlyb0loaXcwRUllSHJNSnRmVVZ4U2RremVWc1g3TXZzU28tTXZjREVSbnpiZ3F5S1JMNTZlSy0zdkFQY21XbHVQLTlhNEhnSk4tU2pNZW5HUnlxOTZnMkEwQ3k0QVV4d3RlYW530gGOAUFVX3lxTFBpX3hONTUyM2FsaXZTT1dMZi01S2Vra3VmalZadlRhLURVUndIdDA0QjNGU2xGeEJtVEhVRVctWTV1S0d5TFh4ZmdxaHpCWmV1QkNBVkVURzFGRTJIRjZhcmR6NW5fV0d4b1VBbng3V05XeXE1T3loTEZZOUFiY1AxOXk2bThFTElMUFpNWmc?oc=5",
-        "why_it_matters": "OpenAI, Anthropic (maker of Claude) and Google collectively released more than 70 AI models in 2026 — an extraordinary pace — despite calls from safety researchers to slow down. An independent analysis by Artificial Analysis found these three companies' models now almost completely dominate the 'speed-intelligence frontier' — meaning the fastest and smartest AI models all come from this trio. For investors in GOOG or GXAI.AX, this confirms Google remains a genuine leader in the AI race, not just a follower."
+        "title": "Anthropic, OpenAI and Google near-sweep the AI speed-intelligence frontier — Artificial Analysis",
+        "source": "Crypto Briefing",
+        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE82dkFWME5BNmhSTGs4RmJhV2p3QldkamJtVXpabGk5cTBJMWxvNzFEcXFSMFJ6Rk1sclZNYkN5dFBNczE5eGY5VHp6aEpGM0lOcnVCaVowOFh0RjdtbFlwV1A3U19uc216OVc0Q2puLTFTM2J2cTVMckVUY1g",
+        "why_it_matters": "According to AI benchmarking firm Artificial Analysis, the leading AI models from Anthropic (Claude), OpenAI (ChatGPT/GPT-6) and Google (Gemini) are dominating the 'speed-intelligence frontier' — meaning they're both the fastest and the smartest at the same time. This is a big deal because historically you had to trade one for the other. For investors in GXAI.AX (which holds global AI companies including Alphabet/Google), this is a positive sign that the major players are pulling ahead of the pack."
       },
       {
-        "title": "Musk, Altman and Zuckerberg to face Congress over AI regulation",
-        "source": "Mashable SEA",
-        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeXdyTTk1cFNVdnEtZkRJMUFmR3dCSThJR0x4UVZJZVB6bF9fR3Nab3dmWFRnbnd6SWtFbW5jTHlKLU81aUs2ZHNJRjVVS0VMOWJ3aWQtWXdVNGE5WXRXQTljSEMwMVZIVFQzc2NEMkplekN6Vmo0dU54anVaYm13Q0pnNHZwS2lXbU42bEFseGFlb3pHVVNnY01jdFhPU3hfMXV2QkxwRlZIYTgxU1l0MFA1dWxOTjVHNHc?oc=5",
-        "why_it_matters": "Elon Musk (xAI), Sam Altman (OpenAI) and Mark Zuckerberg (Meta) are all heading to the US Congress to testify about AI regulation. This is a big deal — it signals that lawmakers are finally getting serious about setting rules for an industry that has largely operated without guardrails. The outcome could shape what AI companies are allowed to do, how they must handle data, and whether certain high-risk AI applications get restricted. Any heavy regulation could affect the growth trajectory of AI-focused companies and ETFs."
+        "title": "Five US Democratic governors call for state-level AI regulation",
+        "source": "Fox Business / The Business Journals",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAwMnl2Zmd3OUVsUV93bWxLai1oUi0zdWRkeHdBeXBOQnhtR3BBSlUzZHZ2VDNuXzJqYUNUb0lSdkxhWnRxU0JId2JCbUVhTXhkeDJtVERIVFdlMmc",
+        "why_it_matters": "Pennsylvania Governor Josh Shapiro has joined four other Democratic governors pushing for US states to introduce their own AI regulations, since the federal government hasn't passed national AI laws. This is a growing patchwork approach that could create a complicated compliance environment for AI companies — different rules in different states. For investors in AI-focused funds like GXAI.AX, more regulation means more compliance costs, but it also legitimises the industry and could weed out smaller players."
       },
       {
-        "title": "Five US Democratic governors push for state-level AI regulation as federal rules lag",
-        "source": "The Business Journals",
-        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZWlERGxHTVd0dE9aM2o0bzBTTm1NS0VmWVBza1dXZmQwTkVkYVVTeVc1OVIwQlVNcWxxaThJbFo0WjlmeXJrenVSeGhsWktvM0lsTFBDZXpwOGpDTXhNemJhWkwyZldqSUVfMjI4Zmp3SzlHSTA0bXE5UTltMHgzLXZmVEpPRU1NZTRwdkVENDI2ZTJhVUVJWlY0VkZndUZNYjRSZkdR?oc=5",
-        "why_it_matters": "Pennsylvania Governor Josh Shapiro has joined four other Democratic state governors calling on US states to pass their own AI safety laws, frustrated that the federal government is moving too slowly. This creates a patchwork of rules — different standards in different states — which is exactly the kind of regulatory uncertainty that makes tech companies nervous and can add compliance costs. If you hold GXAI.AX or individual US tech stocks, this fragmented regulatory environment is worth monitoring."
+        "title": "China tightens AI laws and expands counter-espionage rules to cover AI and data offences",
+        "source": "36Kr / MLex",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBUY1FBcUZEOTVIa28zNTRFVjFBQzZsSE81ZXRYbVRXRlNxQWlRbUo3eTBheWYyZWpKUHhQeTNTSHgycG0tY2ZaZ010eWVndmRoMl9J",
+        "why_it_matters": "China is set to pass new AI legislation that places strict requirements on AI companies operating in the country, covering everything from data handling to algorithm transparency. Beijing has also expanded its counter-espionage laws to explicitly cover AI and data-related offences — meaning sharing certain AI data with foreign entities could now be treated as a national security matter. This creates real headwinds for Western AI companies trying to operate in China, and adds risk to any AI ETF with Chinese tech exposure."
       },
       {
-        "title": "Indonesia defends Nvidia chip use as it prepares national AI computing rules",
-        "source": "MLex",
-        "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQQTVZWGtKWWVodGpjM2RTeGlmMVlzbUJGNVlraGR2R0VJNkpLeFEzeWpadWM1Qk9KMlRCRkpnSjB6RGFCUWQwUV91MHllRlBPUnlnQjRpU1psQ3F3dHZ0VC15VUszczEtX0dWR1NZZHd1U3hhNi1ZTkxhZ0Nodk9CdXRaSHZ0c3JMdm5KelRiaFVvMDA0UDViU1l5TEh5akJlclp6U3diWXFvU3ZmUUNQaDJ1TER3alNQcjlLWjJGQmlFRDI0LWJ6WHc3aS1JcXRXWmNwem9wRGxRUmNoeFBpQ1ZHc9IBWkFVX3lxTE9fd0FQVGNVSnlITk51MF9Yakw1QzVOYVJod0xRcjZldTFCVmhNeW5vMlNVeG5Qc0JzaGc5QmVFUGN4VGRycW55SWNTaDNFcXRQMzYyRTM0bFgydw?oc=5",
-        "why_it_matters": "Indonesia is building out its own national AI computing rules and is defending its decision to use Nvidia chips despite US export restrictions aimed at limiting China's access to advanced semiconductors. This is part of a broader global trend of nations trying to build sovereign AI capacity — meaning their own AI infrastructure rather than relying on US or Chinese platforms. For investors, this signals that AI chip demand from emerging markets like Indonesia is robust, which is a tailwind for companies like Nvidia and AI-focused ETFs."
+        "title": "Are frontier AI models getting dumber? Users report quality drops in GPT, Gemini and Claude",
+        "source": "Wccftech",
+        "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNWlJrSEF1SjIyM3ZTZFhEajZJa2hENGM5aXhWbXd4aWlobGZscGdheWhqdXJhZ2FIdjdCWWhaS05VdjdqQmNEWHhLSlpfRS1DRGNoV1d6bUE0UFRPaDBiR2hWRklLTXh3a3BxNGZNaHJGNkIyMERpdWVLYnRuSTZPclpId1lMcXNHWVBQNVRqY0VpRm9JZjJERlZkRUxyMFhBMnpQTkJfdmRTMDJ2R09tNUdrbVAzYkNLSlVpb3ZQMVBFNFR0eW1FdnFLZGJ5VFRxVjF2SmRFd3Rqb0lPaDFiTFN0UW1PVFM1R09weWZMTDcxQdIB9wFBVV95cUxNNFprc3owTUNPV0lBNTRpN1RSa0JpNkoxU0dmTkt2THBqLUZ0UkNKVkJpbV9RVllUeFppTUNaMkwzcWtvODU2VjRfcFdPbHVMVzNENE1Hclh4UkxseVJNbm9hSjRsdWE2OE5COFB5ZjVZZHFCUWNBSFpZUE4wUEdOdms3TTM4U2FLaTd2Wkd4UU5rd1NPWVVQUXFKZmtmQzQxc0xZd0NzNngxZ1RwZUtUMXY3TmtZNDdaOFQwMElsZVdpR0ZoV045Q2p2YkFzZ3ZjSjFnUkZTN3JvSnA3UjBXT0pnVEJPQzhiNThWS00yUEtRcW5rSUlz",
+        "why_it_matters": "An interesting counterpoint to the AI hype: many users of leading AI tools like GPT-6.3, Gemini Neon and Claude are reporting noticeable drops in response quality, and there's some data to back them up. The theory is that companies may be quietly making models cheaper to run (by reducing compute) at the expense of quality. This is a reminder that AI investing carries real execution risk — market leaders can stumble — and benchmarks alone don't tell the whole story."
       }
     ]
   },
   "sport": {
-    "summary": "The NRL Grand Final is done — Roosters pip the Knights 19-18 in one of the tightest deciders in years. AFL is in mourning after the death of a Hawks player. And tennis is gearing up for the Australian Open with plenty of storylines.",
+    "summary": "NRL 2027 season hype is building with bold predictions doing the rounds, while tennis heats up ahead of the Australian Open with Djokovic, Alcaraz and Rybakina leading the storylines.",
     "stories": [
       {
-        "title": "Roosters beat Knights 19-18 in a Grand Final classic",
-        "source": "ABC News",
-        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUkExVHA4WWpycGxNaXEyZUlSMERFM1p1bUIxVnZxM2RNZTI4RDNPMTFUUFEtbk5Rc2tndU5KU2V2RjUxX2FldFZsX0lleFp6WW1IcXd0OVk0OENuLVVoaUo2VW02YVZMejRZT0tJSi1qUlBSQXZCemdqTWZsQ2hldGVmX2ljUUtmaTlESjlHUmtQdXhx?oc=5",
-        "category": "NRL",
-        "why_it_matters": "The Sydney Roosters won the 2026 NRL Grand Final, defeating the Newcastle Knights 19-18 at Accor Stadium in a nail-biting finish. One point separated the two sides at full time, making it one of the tightest Grand Finals in recent memory. The Knights had a remarkable season — described by the Newcastle Herald as one 'we'll never forget' — but fell agonisingly short on the biggest stage."
-      },
-      {
-        "title": "AFL in mourning: Hawthorn's Jarman Impey has died",
-        "source": "Yahoo News Australia",
-        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPTVQ2T3Z6cXFGbXRzYno4cHJBaGV0bXljQUx4OGJVWFZtVG1fTzNZLUUzWkZnTjhOcUN2eDhIc2R6VFVva0p5VHhwazllMTRGb3hzTGszWS1rc2k1dThxWkJZUm9VY1N3WVozWGdrWlpBeEVyLWs3Q0NkdjJvVml0RDVLMG1RRVJlT1A3NDhndXpDanhvUWhncndZUW13RmhMbGlsYXp3alRaZzNSUEpwUHZGSmF6ejVpNXA3MEN3ei1uVlAxUTV2d2p4Zw?oc=5",
-        "category": "AFL",
-        "why_it_matters": "The AFL world is in shock following the death of Hawthorn Hawks player Jarman Impey. Coach Sam Mitchell has spoken about the tragedy, revealing a touching personal detail about Impey in the aftermath. Tributes have poured in from across the football community. Impey had been a consistent performer for the Hawks and his passing is a devastating loss for his family, teammates and fans. No further details on the cause of death have been confirmed publicly."
-      },
-      {
-        "title": "Fox Sports bold NRL predictions for 2027: Broncos disaster deepens, Tigers shock call",
+        "title": "Bold NRL predictions for 2027: Broncos disaster deepens, shock Tigers call",
         "source": "Fox Sports",
-        "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQVFNITVdNY0R5T1FlZjF0SUc4VWFFcGRRbldHS0FCMEl6X2NHUEt1RDRGQ3doS012enBfZm1POVRGX3p1d2V3RjB6b3dPeUZ1ZDctYTRhclVUdVhyRlJmaTRtTjJYamZfc012b0Mxa040d253UjI5amhvM3dXbFdaSnhMY21BdEFVZEpSZDVEX0FtamRRTHcyVHlZdWlJcU9XRFk1bzQ5TDY4NWtPMXhLSWd6UHZ6ZGhQZDBIek5LSU9GUlY0S09HSG1rdjNMRkVPZzdwbkFR?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQVFNITVdNY0R5T1FlZjF0SUc4VWFFcGRRbldHS0FCMEl6X2NHUEt1RDRGQ3doS012enBfZm1POVRGX3p1d2V3RjB6b3dPeUZ1ZDctYTRhclVUdVhyRlJmaTRtTjJYamZfc012b0Mxa044d253UjI5amhvM3dXbFdaSnhMY21BdEFVZEpSZDVEX0FtamRRTHcyVHlZdWlJcU9XRFk1bzQ5TDY4NWtPMXhLSWd6UHZ6ZGhQZDBIek5LSU9GUlY0S09HSG1rdjNMRkVPZzdwbkFR",
         "category": "NRL",
-        "why_it_matters": "Fox Sports has published its bold predictions for the 2027 NRL season. Among the calls: the Brisbane Broncos' struggles are set to deepen further, and there's a shock prediction involving the Wests Tigers — suggesting a potential turnaround or controversial roster move. The piece looks at which clubs are set to rise and fall after a 2026 season capped by the Roosters' Grand Final win."
+        "why_it_matters": "Fox Sports has dropped its bold NRL predictions for 2027, flagging the Brisbane Broncos' woes continuing as a key storyline and tipping a shock development for the Wests Tigers. The piece flags potential surprise packets and 'unfortunate casualties' — classic pre-season hot takes as clubs finalise rosters and fans get excited. The Titans are also in the mix for Gold Coast fans to watch come the Vegas opener."
+      },
+      {
+        "title": "The 2026 rugby league year in headlines — ESPN year in review",
+        "source": "ESPN",
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNXzg5SGlGdnhUTkJtWk5IcHhEemJiWnp0MnpQVC1sbmhWWVlZVEx3R1c4R0NxLVlhNlVJMkI5QUs0ZzlhNmd6amd3Tmxvakd6a01LckJOWjhDaXhLamJZMGxVekZIVjlHaktUeFhXVzZXM1BPNG9DbVFmeHJheG9tX3lPVlVycUQ0b2NrV2VSYnN0UXVaUGc",
+        "category": "NRL",
+        "why_it_matters": "ESPN has published its 2026 NRL year in review, recapping the season's biggest moments, controversies and headlines. A good read for any league fan wanting to relive the year that was before Round 1 of 2027 kicks off in Vegas on February 28 — Titans v Eels at Allegiant Stadium at 12:15pm."
       },
       {
         "title": "Djokovic's 'interesting' decision before Australian Open has former Wimbledon champion intrigued",
         "source": "Tennis365",
-        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdVJLX3ZCVVhaUEdLdWY3X2I2Uzg2bHU4RWFpRkZ0TTVjV2tYUHg4TG5MVEpPUlpqbWdEWkhodXctWmlXNTUzWTREYm5QcU5KdFBFSHhjYkxKVUVzNXJXNUFmcTQyTUFYRzREQUNiX19ITnZrVFpXdE1oOThjdEZ5ZEh5bm94YlBud1hKc1JCSlJmaGdCOEhhVHJTTi1TS3hXVzFHQTUyeVg3MFA5cW5MaGVlSzJPMFBGRWc?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdVJLX3ZCVVhaUEdLdWY3X2I2Uzg2bHU4RWFpRkZ0TTVjV2tYUHg4TG5MVEpPUlpqbWdEWkhodXctWmlXNTUzWTREYm5QcU5KdFBFSHhjYkxKVUVzNXJXNUFmcTQyTUFYRzREQUNiX19ITnZrVFpXdE1oOThjdEZ5ZEh5bm94YlBud1hKc1JCSlJmaGdCOEhhVHJTTi1TS3hXVzFHQTUyeVg3MFA5cW5MaGVlSzJPMFBGRWc",
         "category": "Tennis",
-        "why_it_matters": "Novak Djokovic has made a pre-Australian Open decision that's raised eyebrows among tennis insiders — a former Wimbledon champion has described it as 'interesting', suggesting it could affect his preparation or seeding. With the Australian Open approaching, Djokovic's fitness and form are under scrutiny. The article doesn't name the specific decision but hints it relates to his lead-up tournament schedule. The Australian Open is always a massive event on the Gold Coast's doorstep."
+        "why_it_matters": "Novak Djokovic has made an unspecified pre-Australian Open decision that is raising eyebrows among tennis insiders — a former Wimbledon champion described it as 'interesting.' The Australian Open is just weeks away, making any Djokovic news significant for tournament storylines. No further details are available from the article text, but it's one to watch as AO draws closer."
+      },
+      {
+        "title": "Carlos Alcaraz and Elena Rybakina lead charge into 2027 tennis season",
+        "source": "thenational.co.za",
+        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYndCeE90V1c4dXdsSU16MnpZM1Q0WlQ0azBDRnctX3pYUjFnNzRfQnQ1SzZHcWFMNTdvVUVlMzNZUFBXUVE2VGhKT0xDUGp6Q1BtQ0M2NzhwaFNvaDMtUTFma2NLRkdQZWxqZTFHeXJ5Y2pPZ3Jnc2wzZnFJaF9OMG1GZWZvMWZBRkkzbzVZd2YwNnBldDNKQkg5QWo0UTFsdVVLQjBjWEVKQU9IQXJGNkZRZndMbzhZVjFLcVRB",
+        "category": "Tennis",
+        "why_it_matters": "World number one Carlos Alcaraz and hard-court specialist Elena Rybakina are being tipped as the players to beat heading into the 2027 tennis season. Alcaraz is given a 39% chance of winning at least two Grand Slams in 2027. With the Australian Open kicking off the season, both are in prime form and expected to be strong contenders in Melbourne."
       }
     ]
   },
   "weather": {
     "location": "Gold Coast",
-    "icon": "☁️",
-    "condition": "Overcast",
-    "temperature_c": 29.4,
-    "high_c": 33.4,
-    "low_c": 22.3,
-    "rain_chance_pct": 100,
-    "rain_mm": 19.2,
+    "icon": "⛅",
+    "condition": "Partly cloudy",
+    "temperature_c": 25.4,
+    "high_c": 29.8,
+    "low_c": 21.9,
+    "rain_chance_pct": 87,
+    "rain_mm": 1.5,
     "tomorrow": {
-      "icon": "🌦️",
-      "condition": "Drizzle",
-      "high_c": 30.0,
-      "low_c": 21.8,
-      "rain_chance_pct": 100,
-      "rain_mm": 1.0
+      "icon": "⛅",
+      "condition": "Partly cloudy",
+      "high_c": 27.4,
+      "low_c": 20.8,
+      "rain_chance_pct": 20,
+      "rain_mm": 0.0
     }
   },
-  "nrl_round": "Grand Final",
+  "nrl_round": "Round 1",
   "nrl_draw": [
     {
-      "home": "Roosters",
-      "away": "Knights",
-      "home_badge": "https://www.nrl.com/.theme/roosters/badge.svg",
-      "away_badge": "https://www.nrl.com/.theme/knights/badge.svg",
-      "home_score": 19,
-      "away_score": 18,
-      "completed": true,
+      "home": "Eels",
+      "away": "Titans",
+      "home_badge": "https://www.nrl.com/.theme/eels/badge.svg",
+      "away_badge": "https://www.nrl.com/.theme/titans/badge.svg",
+      "home_score": null,
+      "away_score": null,
+      "completed": false,
       "live_label": null,
-      "day": "Sun 04 Oct",
-      "time": "6:30 pm",
-      "venue": "Accor Stadium",
-      "datetime_iso": "2026-10-04T18:30:00+10:00"
+      "day": "Sun 28 Feb",
+      "time": "12:15 pm",
+      "venue": "Allegiant Stadium",
+      "datetime_iso": "2027-02-28T12:15:00+10:00"
+    },
+    {
+      "home": "Storm",
+      "away": "Wests Tigers",
+      "home_badge": "https://www.nrl.com/.theme/storm/badge.svg",
+      "away_badge": "https://www.nrl.com/.theme/wests-tigers/badge.svg",
+      "home_score": null,
+      "away_score": null,
+      "completed": false,
+      "live_label": null,
+      "day": "Sun 28 Feb",
+      "time": "2:30 pm",
+      "venue": "Allegiant Stadium",
+      "datetime_iso": "2027-02-28T14:30:00+10:00"
+    },
+    {
+      "home": "Roosters",
+      "away": "Broncos",
+      "home_badge": "https://www.nrl.com/.theme/roosters/badge.svg",
+      "away_badge": "https://www.nrl.com/.theme/broncos/badge.svg",
+      "home_score": null,
+      "away_score": null,
+      "completed": false,
+      "live_label": null,
+      "day": "Thu 04 Mar",
+      "time": "7:00 pm",
+      "venue": "Allianz Stadium",
+      "datetime_iso": "2027-03-04T19:00:00+10:00"
+    },
+    {
+      "home": "Warriors",
+      "away": "Bulldogs",
+      "home_badge": "https://www.nrl.com/.theme/warriors/badge.svg",
+      "away_badge": "https://www.nrl.com/.theme/bulldogs/badge.svg",
+      "home_score": null,
+      "away_score": null,
+      "completed": false,
+      "live_label": null,
+      "day": "Fri 05 Mar",
+      "time": "5:00 pm",
+      "venue": "Go Media Stadium",
+      "datetime_iso": "2027-03-05T17:00:00+10:00"
+    },
+    {
+      "home": "Dragons",
+      "away": "Cowboys",
+      "home_badge": "https://www.nrl.com/.theme/dragons/badge.svg",
+      "away_badge": "https://www.nrl.com/.theme/cowboys/badge.svg",
+      "home_score": null,
+      "away_score": null,
+      "completed": false,
+      "live_label": null,
+      "day": "Fri 05 Mar",
+      "time": "7:00 pm",
+      "venue": "St George Venues Jubilee Stadium",
+      "datetime_iso": "2027-03-05T19:00:00+10:00"
+    },
+    {
+      "home": "Dolphins",
+      "away": "Sharks",
+      "home_badge": "https://www.nrl.com/.theme/dolphins/badge.svg",
+      "away_badge": "https://www.nrl.com/.theme/sharks/badge.svg",
+      "home_score": null,
+      "away_score": null,
+      "completed": false,
+      "live_label": null,
+      "day": "Sat 06 Mar",
+      "time": "4:30 pm",
+      "venue": "Kayo Stadium",
+      "datetime_iso": "2027-03-06T16:30:00+10:00"
+    },
+    {
+      "home": "Knights",
+      "away": "Panthers",
+      "home_badge": "https://www.nrl.com/.theme/knights/badge.svg",
+      "away_badge": "https://www.nrl.com/.theme/panthers/badge.svg",
+      "home_score": null,
+      "away_score": null,
+      "completed": false,
+      "live_label": null,
+      "day": "Sat 06 Mar",
+      "time": "6:35 pm",
+      "venue": "McDonald Jones Stadium",
+      "datetime_iso": "2027-03-06T18:35:00+10:00"
+    },
+    {
+      "home": "Bears",
+      "away": "Sea Eagles",
+      "home_badge": "https://www.nrl.com/.theme/perth-bears/badge.svg",
+      "away_badge": "https://www.nrl.com/.theme/sea-eagles/badge.svg",
+      "home_score": null,
+      "away_score": null,
+      "completed": false,
+      "live_label": null,
+      "day": "Sun 07 Mar",
+      "time": "3:05 pm",
+      "venue": "Optus Stadium",
+      "datetime_iso": "2027-03-07T15:05:00+10:00"
+    },
+    {
+      "home": "Raiders",
+      "away": "Rabbitohs",
+      "home_badge": "https://www.nrl.com/.theme/raiders/badge.svg",
+      "away_badge": "https://www.nrl.com/.theme/rabbitohs/badge.svg",
+      "home_score": null,
+      "away_score": null,
+      "completed": false,
+      "live_label": null,
+      "day": "Sun 07 Mar",
+      "time": "5:15 pm",
+      "venue": "GIO Stadium",
+      "datetime_iso": "2027-03-07T17:15:00+10:00"
     }
   ],
   "nrl_byes": [],
@@ -283,43 +395,43 @@
         "ticker": "GOOG",
         "shares": 0.2277,
         "currency": "USD",
-        "current_price": 278.39,
-        "current_value_native": 63.39,
-        "current_value_aud": 97.65,
+        "current_price": 276.55,
+        "current_value_native": 62.97,
+        "current_value_aud": 97.04,
         "total_invested": 70.0,
-        "total_invested_aud": 107.84,
-        "pnl_native": -6.61,
-        "pnl_aud": -10.19,
-        "pnl_pct": -9.45,
-        "day_change_pct": -1.19
+        "total_invested_aud": 107.87,
+        "pnl_native": -7.03,
+        "pnl_aud": -10.84,
+        "pnl_pct": -10.05,
+        "day_change_pct": -0.66
       },
       {
         "ticker": "MSFT",
         "shares": 0.6319,
         "currency": "USD",
-        "current_price": 462.17,
-        "current_value_native": 292.05,
-        "current_value_aud": 449.92,
+        "current_price": 456.98,
+        "current_value_native": 288.77,
+        "current_value_aud": 445.01,
         "total_invested": 280.0,
-        "total_invested_aud": 431.37,
-        "pnl_native": 12.05,
-        "pnl_aud": 18.56,
-        "pnl_pct": 4.3,
-        "day_change_pct": 0.07
+        "total_invested_aud": 431.5,
+        "pnl_native": 8.77,
+        "pnl_aud": 13.51,
+        "pnl_pct": 3.13,
+        "day_change_pct": -1.12
       },
       {
         "ticker": "TTWO",
         "shares": 4.4474,
         "currency": "USD",
-        "current_price": 205.78,
-        "current_value_native": 915.18,
-        "current_value_aud": 1409.92,
+        "current_price": 205.58,
+        "current_value_native": 914.29,
+        "current_value_aud": 1408.99,
         "total_invested": 960.0,
-        "total_invested_aud": 1478.97,
-        "pnl_native": -44.82,
-        "pnl_aud": -69.05,
-        "pnl_pct": -4.67,
-        "day_change_pct": -1.46
+        "total_invested_aud": 1479.43,
+        "pnl_native": -45.71,
+        "pnl_aud": -70.44,
+        "pnl_pct": -4.76,
+        "day_change_pct": -0.1
       },
       {
         "ticker": "VDHG.AX",
@@ -406,11 +518,11 @@
         "day_change_pct": -0.91
       }
     ],
-    "total_invested_aud": 3404.0,
-    "total_value_aud": 3232.9,
-    "total_pnl_aud": -171.1,
-    "total_pnl_pct": -5.03,
-    "aud_usd_rate": 0.6491
+    "total_invested_aud": 3404.62,
+    "total_value_aud": 3226.43,
+    "total_pnl_aud": -178.19,
+    "total_pnl_pct": -5.23,
+    "aud_usd_rate": 0.6489
   },
-  "generated_at_utc": "2026-12-31T07:38:23.320266+00:00"
+  "generated_at_utc": "2026-12-31T15:36:50.920422+00:00"
 }
